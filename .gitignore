@@ -2,7 +2,6 @@ _site
 .sass-cache
 .jekyll-metadata
 .DS_Store
-.env
 node_modules
 .idea
 output
@@ -13,3 +12,4 @@ processor/bin
 processor/build
 httpsloader/build
 httpsloader/bin
+config.bat
