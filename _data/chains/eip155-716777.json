@@ -1,0 +1,15 @@
+{
+  "name": "GOAL Chain",
+  "chain": "GCM",
+  "rpc": ["https://rpc.goalmanager.io", "https://rpc2.goalmanager.io"],
+  "faucets": [],
+  "nativeCurrency": {
+    "name": "GOAL Chain Manager",
+    "symbol": "GCM",
+    "decimals": 18
+  },
+  "infoURL": "https://goalmanager.io",
+  "shortName": "gcm",
+  "chainId": 716777,
+  "networkId": 716777
+}
