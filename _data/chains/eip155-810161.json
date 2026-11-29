@@ -1,0 +1,31 @@
+{
+  "name": "TataService Blockchain",
+  "chain": "TATA",
+  "icon": "tata",
+  "rpc": [
+    "https://rpctata.duckdns.org/rpc",
+    "https://exploretata.duckdns.org/rpc"
+  ],
+  "faucets": [],
+  "nativeCurrency": {
+    "name": "Tata",
+    "symbol": "TATA",
+    "decimals": 18
+  },
+  "features": [
+    { "name": "EIP155" },
+    { "name": "EIP1559" }
+  ],
+  "infoURL": "https://exploretata.duckdns.org",
+  "shortName": "tata",
+  "chainId": 810161,
+  "networkId": 810161,
+  "explorers": [
+    {
+      "name": "Tata Explorer",
+      "url": "https://exploretata.duckdns.org",
+      "icon": "tata",
+      "standard": "EIP3091"
+    }
+  ]
+}
