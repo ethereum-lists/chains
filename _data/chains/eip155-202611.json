@@ -1,7 +1,7 @@
 {
   "name": "blocLabs Testnet",
   "chain": "BLOC",
-  "rpc": ["https://testnet-rpc.bloclabs.io"],
+  "rpc": ["https://testnet.bloclabs.io"],
   "features": [{ "name": "EIP155" }],
   "faucets": [],
   "nativeCurrency": {
@@ -15,8 +15,8 @@
   "networkId": 202611,
   "explorers": [
     {
-      "name": "blocLabs Explorer",
-      "url": "https://explorer.bloclabs.io",
+      "name": "blocLabs Testnet Explorer",
+      "url": "https://testnet-explorer.bloclabs.io",
       "standard": "none"
     }
   ],
