@@ -11,5 +11,12 @@
   "infoURL": "https://goalmanager.io",
   "shortName": "gcm",
   "chainId": 716777,
-  "networkId": 716777
+  "networkId": 716777,
+  "explorers": [
+    {
+      "name": "GOAL Chain Explorer",
+      "url": "https://scan.goalmanager.io",
+      "standard": "none"
+    }
+  ]
 }
