@@ -1,7 +1,7 @@
 {
   "name": "Incentium",
   "chain": "ICT",
-  "rpc": [],
+  "rpc": ["https://evm.incentium.org"],
   "faucets": [],
   "nativeCurrency": {
     "name": "Incentium",
@@ -11,6 +11,5 @@
   "infoURL": "https://incentium.org",
   "shortName": "ict",
   "chainId": 428428,
-  "networkId": 428428,
-  "status": "incubating"
+  "networkId": 428428
 }
