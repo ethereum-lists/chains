@@ -1,7 +1,7 @@
 {
   "name": "blocLabs Testnet",
   "chain": "BLOC",
-  "rpc": ["https://testnet.bloclabs.io"],
+  "rpc": ["https://testnet-rpc.bloclabs.io"],
   "features": [{ "name": "EIP155" }],
   "faucets": [],
   "nativeCurrency": {
