@@ -24499,7 +24499,7 @@
   "name": "Arc",
   "chain": "Arc",
   "icon": "arcnetwork",
-  "rpc": ["https://rpc.mainnet.arc.io", "https://rpc.blockdaemon.mainnet.arc.io", "https://rpc.drpc.mainnet.arc.io", "https://rpc.quicknode.mainnet.arc.io", "https://rpc.beamrpc.com", "wss://rpc.beamrpc.com", "https://arc.drpc.org", "wss://arc.drpc.org", "https://arc-rpc.blockreq.com/v1/rpc/public"],
+  "rpc": ["https://rpc.mainnet.arc.io", "https://rpc.blockdaemon.mainnet.arc.io", "https://rpc.drpc.mainnet.arc.io", "https://rpc.quicknode.mainnet.arc.io", "https://rpc.beamrpc.com", "wss://rpc.beamrpc.com", "https://arc.drpc.org", "wss://arc.drpc.org", "https://arc-rpc.blockreq.com/v1/rpc/public", "https://arc.nodely.dev", "wss://arc.nodely.dev/ws"],
   "faucets": ["https://apexfaucet.xyz/arc/faucet/"],
   "nativeCurrency": {
     "name": "USDC",
@@ -27882,6 +27882,26 @@
     "url": "https://adilchain-scan.io",
     "standard": "EIP3091"
   }]
+}, {
+  "name": "SkyX Network",
+  "chain": "SKYX",
+  "rpc": ["https://evm-rpc.skytradepro.com", "wss://evm-rpc.skytradepro.com/ws"],
+  "faucets": [],
+  "nativeCurrency": {
+    "name": "SKYX",
+    "symbol": "SKYX",
+    "decimals": 18
+  },
+  "features": [{
+    "name": "EIP155"
+  }, {
+    "name": "EIP1559"
+  }],
+  "infoURL": "https://pro.skytradepro.com",
+  "shortName": "skyx",
+  "chainId": 7599,
+  "networkId": 7599,
+  "icon": "skyx"
 }, {
   "name": "CarrChain Mainnet",
   "chain": "CarrChain Mainnet",
