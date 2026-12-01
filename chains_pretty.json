@@ -21337,6 +21337,29 @@
     "standard": "none"
   }]
 }, {
+  "name": "QuantumAI Blockchain",
+  "chain": "QBC",
+  "rpc": ["https://qvm.qbc.network/jsonrpc"],
+  "faucets": [],
+  "nativeCurrency": {
+    "name": "QBC",
+    "symbol": "QBC",
+    "decimals": 18
+  },
+  "features": [{
+    "name": "EIP155"
+  }],
+  "infoURL": "https://qbc.network",
+  "shortName": "qbc",
+  "chainId": 3303,
+  "networkId": 3303,
+  "status": "active",
+  "explorers": [{
+    "name": "QBC Explorer",
+    "url": "https://qbc.network/explorer",
+    "standard": "none"
+  }]
+}, {
   "name": "Debounce Subnet Testnet",
   "chain": "Debounce Network",
   "icon": "debounce",
@@ -48639,6 +48662,35 @@
     "url": "https://swssscan.swss.io",
     "standard": "EIP3091"
   }]
+}, {
+  "name": "ACE Chain Testnet",
+  "chain": "ACE",
+  "rpc": ["https://testnet.acechain.io/rpc"],
+  "faucets": [],
+  "nativeCurrency": {
+    "name": "ACE",
+    "symbol": "ACE",
+    "decimals": 9
+  },
+  "infoURL": "https://acechain.io",
+  "shortName": "acechain-testnet",
+  "chainId": 122766,
+  "networkId": 122766
+}, {
+  "name": "ACE Chain",
+  "chain": "ACE",
+  "rpc": ["https://rpc.acechain.io"],
+  "faucets": [],
+  "nativeCurrency": {
+    "name": "ACE",
+    "symbol": "ACE",
+    "decimals": 9
+  },
+  "infoURL": "https://acechain.io",
+  "shortName": "acechain",
+  "chainId": 122776,
+  "networkId": 122776,
+  "status": "incubating"
 }, {
   "name": "Gemchain",
   "chain": "Gemchain",

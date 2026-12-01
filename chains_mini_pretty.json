@@ -12882,6 +12882,19 @@
   "faucets": [],
   "infoURL": "https://www.realio.network"
 }, {
+  "name": "QuantumAI Blockchain",
+  "chainId": 3303,
+  "shortName": "qbc",
+  "networkId": 3303,
+  "nativeCurrency": {
+    "name": "QBC",
+    "symbol": "QBC",
+    "decimals": 18
+  },
+  "rpc": ["https://qvm.qbc.network/jsonrpc"],
+  "faucets": [],
+  "infoURL": "https://qbc.network"
+}, {
   "name": "Debounce Subnet Testnet",
   "chainId": 3306,
   "shortName": "debounce-devnet",
@@ -29222,6 +29235,32 @@
   "rpc": ["https://swssrpc.swss.io"],
   "faucets": [],
   "infoURL": "https://swss.io"
+}, {
+  "name": "ACE Chain Testnet",
+  "chainId": 122766,
+  "shortName": "acechain-testnet",
+  "networkId": 122766,
+  "nativeCurrency": {
+    "name": "ACE",
+    "symbol": "ACE",
+    "decimals": 9
+  },
+  "rpc": ["https://testnet.acechain.io/rpc"],
+  "faucets": [],
+  "infoURL": "https://acechain.io"
+}, {
+  "name": "ACE Chain",
+  "chainId": 122776,
+  "shortName": "acechain",
+  "networkId": 122776,
+  "nativeCurrency": {
+    "name": "ACE",
+    "symbol": "ACE",
+    "decimals": 9
+  },
+  "rpc": ["https://rpc.acechain.io"],
+  "faucets": [],
+  "infoURL": "https://acechain.io"
 }, {
   "name": "Gemchain",
   "chainId": 123321,
