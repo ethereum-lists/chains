@@ -2122,7 +2122,7 @@
   "name": "WorldLand Mainnet",
   "chain": "Worldland",
   "icon": "worldland",
-  "rpc": ["https://seoul.worldland.foundation", "https://seoul2.worldland.foundation"],
+  "rpc": ["https://seoul.worldland.foundation"],
   "faucets": [],
   "nativeCurrency": {
     "name": "Worldland",
@@ -23165,7 +23165,7 @@
   "name": "SX Rollup",
   "chain": "SX",
   "icon": "SX",
-  "rpc": ["https://rpc.sx-rollup.gelato.digital"],
+  "rpc": ["https://rpc-rollup.sx.technology"],
   "faucets": [],
   "nativeCurrency": {
     "name": "SX Network",
@@ -63240,14 +63240,14 @@
     "standard": "EIP3091"
   }]
 }, {
-  "name": "STRATO Mainnet",
+  "name": "STRATO",
   "chain": "STRATO",
   "icon": "strato",
   "rpc": ["https://app.strato.nexus/rpc"],
   "faucets": [],
   "nativeCurrency": {
-    "name": "USDST",
-    "symbol": "USDST",
+    "name": "STRATO",
+    "symbol": "STRATO",
     "decimals": 18
   },
   "infoURL": "https://strato.nexus",
@@ -63267,8 +63267,8 @@
   "rpc": ["https://app.testnet.strato.nexus/rpc"],
   "faucets": [],
   "nativeCurrency": {
-    "name": "USDST",
-    "symbol": "USDST",
+    "name": "STRATO",
+    "symbol": "STRATO",
     "decimals": 18
   },
   "infoURL": "https://strato.nexus",

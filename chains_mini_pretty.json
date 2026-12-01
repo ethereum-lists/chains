@@ -1334,7 +1334,7 @@
     "symbol": "WLC",
     "decimals": 18
   },
-  "rpc": ["https://seoul.worldland.foundation", "https://seoul2.worldland.foundation"],
+  "rpc": ["https://seoul.worldland.foundation"],
   "faucets": [],
   "infoURL": "https://worldland.foundation"
 }, {
@@ -13970,7 +13970,7 @@
     "symbol": "SX",
     "decimals": 18
   },
-  "rpc": ["https://rpc.sx-rollup.gelato.digital"],
+  "rpc": ["https://rpc-rollup.sx.technology"],
   "faucets": [],
   "infoURL": "https://www.sx.technology"
 }, {
@@ -37725,13 +37725,13 @@
   "faucets": [],
   "infoURL": "https://astria.org"
 }, {
-  "name": "STRATO Mainnet",
+  "name": "STRATO",
   "chainId": 123354377739506,
   "shortName": "strato",
   "networkId": 123354377739506,
   "nativeCurrency": {
-    "name": "USDST",
-    "symbol": "USDST",
+    "name": "STRATO",
+    "symbol": "STRATO",
     "decimals": 18
   },
   "rpc": ["https://app.strato.nexus/rpc"],
@@ -37743,8 +37743,8 @@
   "shortName": "strato-testnet",
   "networkId": 195049586845898,
   "nativeCurrency": {
-    "name": "USDST",
-    "symbol": "USDST",
+    "name": "STRATO",
+    "symbol": "STRATO",
     "decimals": 18
   },
   "rpc": ["https://app.testnet.strato.nexus/rpc"],
