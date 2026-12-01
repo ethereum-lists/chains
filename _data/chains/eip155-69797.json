@@ -1,0 +1,24 @@
+{
+  "name": "OysBio Chain",
+  "chain": "OYS",
+  "rpc": ["https://rpc.oys.bio", "wss://rpc.oys.bio/ws"],
+  "features": [{ "name": "EIP155" }, { "name": "EIP1559" }],
+  "faucets": [],
+  "nativeCurrency": {
+    "name": "OysBio",
+    "symbol": "OYS",
+    "decimals": 18
+  },
+  "infoURL": "https://oys.bio",
+  "shortName": "oys",
+  "chainId": 69797,
+  "networkId": 69797,
+  "status": "active",
+  "explorers": [
+    {
+      "name": "OysBio Explorer",
+      "url": "https://explorer.oys.bio",
+      "standard": "EIP3091"
+    }
+  ]
+}
