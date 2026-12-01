@@ -28703,7 +28703,7 @@
   "faucets": [],
   "infoURL": "https://stabilityprotocol.com"
 }, {
-  "name": "Xitcoin",
+  "name": "Xitchain",
   "chainId": 101088,
   "shortName": "Xitcoin",
   "networkId": 101088,
@@ -28714,9 +28714,9 @@
   },
   "rpc": [],
   "faucets": [],
-  "infoURL": "https://xitcoin.gitbook.io/guide/"
+  "infoURL": "https://xitcoin.com/chain/"
 }, {
-  "name": "Xitcoin Testnet",
+  "name": "Xitchain Testnet",
   "chainId": 101089,
   "shortName": "xtct",
   "networkId": 101089,
@@ -28725,9 +28725,9 @@
     "symbol": "XTC",
     "decimals": 18
   },
-  "rpc": ["https://evm-rpc-testnet.xitcoin.org"],
-  "faucets": ["https://faucet-testnet.xitcoin.org/"],
-  "infoURL": "https://xitcoin.gitbook.io/guide/"
+  "rpc": ["https://evm-rpc-testnet.xitchain.com"],
+  "faucets": ["https://faucet-testnet.xitchain.com/"],
+  "infoURL": "https://xitcoin.com/chain/"
 }, {
   "name": "Vordium",
   "chainId": 101101,
