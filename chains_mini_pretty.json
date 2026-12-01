@@ -1416,18 +1416,18 @@
   "faucets": [],
   "infoURL": "https://shibariumecosystem.com"
 }, {
-  "name": "Proton Testnet",
+  "name": "SwissLedger",
   "chainId": 110,
-  "shortName": "xpr",
+  "shortName": "swissledger",
   "networkId": 110,
   "nativeCurrency": {
-    "name": "Proton",
-    "symbol": "XPR",
-    "decimals": 4
+    "name": "SWISS",
+    "symbol": "SWISS",
+    "decimals": 18
   },
-  "rpc": ["https://protontestnet.greymass.com/"],
+  "rpc": ["https://swiss-ledger-rpc.noku.io"],
   "faucets": [],
-  "infoURL": "https://protonchain.com"
+  "infoURL": "https://ledger.swiss"
 }, {
   "name": "EtherLite Chain",
   "chainId": 111,
