@@ -5,7 +5,8 @@
   "chain": "ETH",
   "rpc": [
     "https://rpc.soneium.org",
-    "https://rpc.swiftnodes.io/rpc/soneium?key=${SWIFTNODES_API_KEY}"
+    "https://rpc.swiftnodes.io/rpc/soneium?key=${SWIFTNODES_API_KEY}",
+    "https://api.willow.tech/v1/rpc/1868/${WILLOW_API_KEY}"
   ],
   "faucets": [],
   "nativeCurrency": {
