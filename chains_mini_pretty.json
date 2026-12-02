@@ -11569,6 +11569,19 @@
   "faucets": ["https://faucet.somanetwork.io"],
   "infoURL": "https://somanetwork.io"
 }, {
+  "name": "MCN Blockchain",
+  "chainId": 2325,
+  "shortName": "mcn",
+  "networkId": 2325,
+  "nativeCurrency": {
+    "name": "MCN",
+    "symbol": "MCN",
+    "decimals": 18
+  },
+  "rpc": ["https://rpc.mcnblockchain.com"],
+  "faucets": [],
+  "infoURL": "https://mcnblockchain.com"
+}, {
   "name": "Altcoinchain",
   "chainId": 2330,
   "shortName": "alt",
