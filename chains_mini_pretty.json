@@ -3830,9 +3830,9 @@
     "symbol": "VBC",
     "decimals": 18
   },
-  "rpc": ["https://rpc.digitalregion.jp"],
+  "rpc": ["https://rpc.virbicoin.com"],
   "faucets": [],
-  "infoURL": "https://vbc.digitalregion.jp"
+  "infoURL": "https://www.virbicoin.com"
 }, {
   "name": "Telos zkEVM Testnet",
   "chainId": 331,
@@ -6963,8 +6963,8 @@
     "symbol": "HYPE",
     "decimals": 18
   },
-  "rpc": ["https://api.hyperliquid-testnet.xyz/evm"],
-  "faucets": [],
+  "rpc": ["https://rpc.hyperliquid-testnet.xyz/evm", "https://api.hyperliquid-testnet.xyz/evm"],
+  "faucets": ["https://faucet.chainstack.com/hyperliquid-testnet-faucet", "https://faucet.quicknode.com/hyperliquid"],
   "infoURL": "https://hyperfoundation.org/"
 }, {
   "name": "Wanchain Testnet",

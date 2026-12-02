@@ -6325,21 +6325,21 @@
 }, {
   "name": "VirBiCoin",
   "chain": "VBC",
-  "rpc": ["https://rpc.digitalregion.jp"],
+  "rpc": ["https://rpc.virbicoin.com"],
   "faucets": [],
   "nativeCurrency": {
     "name": "VBC",
     "symbol": "VBC",
     "decimals": 18
   },
-  "infoURL": "https://vbc.digitalregion.jp",
+  "infoURL": "https://www.virbicoin.com",
   "shortName": "virbicoin",
   "chainId": 329,
   "networkId": 329,
   "icon": "vbc",
   "explorers": [{
     "name": "VirBiCoin Explorer",
-    "url": "https://explorer.digitalregion.jp",
+    "url": "https://explorer.virbicoin.com",
     "icon": "vbc",
     "standard": "EIP3091"
   }],
@@ -11581,13 +11581,13 @@
 }, {
   "name": "Hyperliquid EVM Testnet",
   "chain": "HYPE",
-  "rpc": ["https://api.hyperliquid-testnet.xyz/evm"],
+  "rpc": ["https://rpc.hyperliquid-testnet.xyz/evm", "https://api.hyperliquid-testnet.xyz/evm"],
   "features": [{
     "name": "EIP155"
   }, {
     "name": "EIP1559"
   }],
-  "faucets": [],
+  "faucets": ["https://faucet.chainstack.com/hyperliquid-testnet-faucet", "https://faucet.quicknode.com/hyperliquid"],
   "nativeCurrency": {
     "name": "HYPE",
     "symbol": "HYPE",
@@ -11597,6 +11597,7 @@
   "shortName": "hype-evm-testnet",
   "chainId": 998,
   "networkId": 998,
+  "slip44": 1,
   "explorers": [],
   "redFlags": ["reusedChainId"]
 }, {
