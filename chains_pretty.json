@@ -7639,6 +7639,22 @@
     }]
   }
 }, {
+  "name": "Synergy Mainnet-beta",
+  "chain": "SNRG",
+  "rpc": [],
+  "faucets": [],
+  "nativeCurrency": {
+    "name": "Synergy Coin",
+    "symbol": "SNRG",
+    "decimals": 9
+  },
+  "infoURL": "https://synergy-network.io",
+  "shortName": "snrg",
+  "chainId": 469,
+  "networkId": 469,
+  "icon": "synergy-network",
+  "status": "incubating"
+}, {
   "name": "zkXPLA Testnet",
   "chain": "zkXPLA",
   "rpc": ["https://testnet-rpc.zkxpla.io"],
@@ -7902,21 +7918,21 @@
 }, {
   "name": "DotOne Smart Chain",
   "chain": "DOTO",
-  "rpc": ["https://rpc.dotone.network"],
+  "rpc": ["https://rpc.dotone.online"],
   "faucets": [],
   "nativeCurrency": {
     "name": "Doto",
     "symbol": "DOTO",
     "decimals": 18
   },
-  "infoURL": "https://dotone.network",
+  "infoURL": "https://dotone.online",
   "shortName": "doto",
   "chainId": 505,
   "networkId": 505,
   "icon": "dotonechain",
   "explorers": [{
     "name": "DotOne Smart Chain Explorer",
-    "url": "https://explorer.dotone.network",
+    "url": "https://dotscan.one",
     "icon": "dotonechain",
     "standard": "EIP3091"
   }]
@@ -31771,6 +31787,22 @@
     "url": "https://testnet.uxer.network",
     "standard": "none"
   }]
+}, {
+  "name": "Synergy Testnet",
+  "chain": "SNRG",
+  "rpc": [],
+  "faucets": [],
+  "nativeCurrency": {
+    "name": "Testnet Synergy Coin",
+    "symbol": "tSNRG",
+    "decimals": 9
+  },
+  "infoURL": "https://synergy-network.io",
+  "shortName": "tsnrg",
+  "chainId": 9969,
+  "networkId": 9969,
+  "icon": "synergy-network",
+  "status": "incubating"
 }, {
   "name": "Mind Smart Chain Testnet",
   "chain": "tMIND",
