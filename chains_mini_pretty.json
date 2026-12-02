@@ -22580,6 +22580,19 @@
   "faucets": [],
   "infoURL": "https://www.hertz-network.com"
 }, {
+  "name": "ANT CHAIN",
+  "chainId": 26800,
+  "shortName": "antchain",
+  "networkId": 26800,
+  "nativeCurrency": {
+    "name": "ANT",
+    "symbol": "ANT",
+    "decimals": 18
+  },
+  "rpc": ["https://rpc.antchain.tech"],
+  "faucets": [],
+  "infoURL": "https://antchain.tech"
+}, {
   "name": "OasisChain Mainnet",
   "chainId": 26863,
   "shortName": "OAC",

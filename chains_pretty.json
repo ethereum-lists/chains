@@ -6719,6 +6719,10 @@
     "name": "otterscan",
     "url": "https://otter.pulsechain.com",
     "standard": "EIP3091"
+  }, {
+    "name": "369scanner",
+    "url": "https://369scanner.com",
+    "standard": "EIP3091"
   }]
 }, {
   "name": "Consta Testnet",
@@ -23364,6 +23368,10 @@
     "url": "https://explore.tempo.xyz",
     "icon": "tempo",
     "standard": "EIP3091"
+  }, {
+    "name": "Codex Scan",
+    "url": "https://scan.codex.io/tempo",
+    "standard": "EIP3091"
   }]
 }, {
   "name": "GenLayer Testnet",
@@ -37407,6 +37415,33 @@
     "standard": "EIP3091"
   }]
 }, {
+  "name": "ANT CHAIN",
+  "chain": "ANT",
+  "rpc": ["https://rpc.antchain.tech"],
+  "faucets": [],
+  "nativeCurrency": {
+    "name": "ANT",
+    "symbol": "ANT",
+    "decimals": 18
+  },
+  "infoURL": "https://antchain.tech",
+  "shortName": "antchain",
+  "chainId": 26800,
+  "networkId": 26800,
+  "explorers": [{
+    "name": "ANT CHAIN Explorer",
+    "url": "https://antchain.tech/explorer",
+    "standard": "EIP3091"
+  }],
+  "parent": {
+    "type": "L2",
+    "chain": "eip155-4663",
+    "bridges": [{
+      "url": "https://antchain.tech/bridge/"
+    }]
+  },
+  "status": "active"
+}, {
   "name": "OasisChain Mainnet",
   "chain": "OasisChain",
   "rpc": ["https://rpc1.oasischain.io", "https://rpc2.oasischain.io", "https://rpc3.oasischain.io"],
@@ -42542,6 +42577,10 @@
     "url": "https://explorer.linea.build",
     "standard": "EIP3091",
     "icon": "linea"
+  }, {
+    "name": "Codex Scan",
+    "url": "https://scan.codex.io/linea",
+    "standard": "EIP3091"
   }],
   "status": "active"
 }, {
