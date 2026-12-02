@@ -3548,6 +3548,19 @@
   "faucets": [],
   "infoURL": "https://hedera.com"
 }, {
+  "name": "Yoa Mainnet",
+  "chainId": 299,
+  "shortName": "yoa",
+  "networkId": 299,
+  "nativeCurrency": {
+    "name": "Yoa",
+    "symbol": "YOA",
+    "decimals": 18
+  },
+  "rpc": [],
+  "faucets": [],
+  "infoURL": "https://yoa.network"
+}, {
   "name": "zkSync Sepolia Testnet",
   "chainId": 300,
   "shortName": "zksync-sepolia",
@@ -12556,6 +12569,19 @@
   "rpc": ["https://rpc-testnet.axonfinance.xyz"],
   "faucets": ["https://faucet.axonfinance.xyz"],
   "infoURL": "https://axonfinance.xyz"
+}, {
+  "name": "Yoa Testnet",
+  "chainId": 2990,
+  "shortName": "yoa-testnet",
+  "networkId": 2990,
+  "nativeCurrency": {
+    "name": "Yoa Testnet Yoa",
+    "symbol": "tYOA",
+    "decimals": 18
+  },
+  "rpc": [],
+  "faucets": [],
+  "infoURL": "https://yoa.network"
 }, {
   "name": "BitYuan Mainnet",
   "chainId": 2999,

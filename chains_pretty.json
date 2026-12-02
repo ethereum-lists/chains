@@ -5816,6 +5816,26 @@
   "slip44": 3030,
   "explorers": []
 }, {
+  "name": "Yoa Mainnet",
+  "chain": "YOA",
+  "rpc": [],
+  "features": [{
+    "name": "EIP155"
+  }, {
+    "name": "EIP1559"
+  }],
+  "faucets": [],
+  "nativeCurrency": {
+    "name": "Yoa",
+    "symbol": "YOA",
+    "decimals": 18
+  },
+  "infoURL": "https://yoa.network",
+  "shortName": "yoa",
+  "chainId": 299,
+  "networkId": 299,
+  "status": "incubating"
+}, {
   "name": "zkSync Sepolia Testnet",
   "chain": "ETH",
   "rpc": ["https://sepolia.era.zksync.dev", "https://zksync-sepolia.drpc.org", "wss://zksync-sepolia.drpc.org"],
@@ -20825,6 +20845,27 @@
     "standard": "EIP3091"
   }],
   "icon": "axon"
+}, {
+  "name": "Yoa Testnet",
+  "chain": "YOA",
+  "rpc": [],
+  "features": [{
+    "name": "EIP155"
+  }, {
+    "name": "EIP1559"
+  }],
+  "faucets": [],
+  "nativeCurrency": {
+    "name": "Yoa Testnet Yoa",
+    "symbol": "tYOA",
+    "decimals": 18
+  },
+  "infoURL": "https://yoa.network",
+  "shortName": "yoa-testnet",
+  "chainId": 2990,
+  "networkId": 2990,
+  "slip44": 1,
+  "status": "incubating"
 }, {
   "name": "BitYuan Mainnet",
   "chain": "BTY",
