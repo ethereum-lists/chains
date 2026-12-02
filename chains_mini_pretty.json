@@ -22580,6 +22580,19 @@
   "faucets": [],
   "infoURL": "https://www.hertz-network.com"
 }, {
+  "name": "ANT CHAIN",
+  "chainId": 26800,
+  "shortName": "antchain",
+  "networkId": 26800,
+  "nativeCurrency": {
+    "name": "ANT",
+    "symbol": "ANT",
+    "decimals": 18
+  },
+  "rpc": ["https://rpc.antchain.tech"],
+  "faucets": [],
+  "infoURL": "https://antchain.tech"
+}, {
   "name": "OasisChain Mainnet",
   "chainId": 26863,
   "shortName": "OAC",
@@ -31680,6 +31693,19 @@
   "faucets": [],
   "infoURL": "https://syndr.com"
 }, {
+  "name": "EnteleKRON Mainnet",
+  "chainId": 444777,
+  "shortName": "entelekron",
+  "networkId": 444777,
+  "nativeCurrency": {
+    "name": "EnteleKRON",
+    "symbol": "ENK",
+    "decimals": 18
+  },
+  "rpc": [],
+  "faucets": [],
+  "infoURL": "https://entelekron.org"
+}, {
   "name": "Weelink Testnet",
   "chainId": 444900,
   "shortName": "wlkt",
@@ -35670,6 +35696,19 @@
   "rpc": ["http://174.138.9.169:9650/ext/bc/VUKSzFZKckx4PoZF9gX5QAqLPxbLzvu1vcssPG5QuodaJtdHT/rpc"],
   "faucets": [],
   "infoURL": ""
+}, {
+  "name": "EnteleKRON Testnet",
+  "chainId": 44477701,
+  "shortName": "entelekron-testnet",
+  "networkId": 44477701,
+  "nativeCurrency": {
+    "name": "Test EnteleKRON",
+    "symbol": "tENK",
+    "decimals": 18
+  },
+  "rpc": [],
+  "faucets": [],
+  "infoURL": "https://entelekron.org"
 }, {
   "name": "Stavanger Public Testnet",
   "chainId": 50591822,
