@@ -30172,6 +30172,45 @@
   "faucets": [],
   "infoURL": "https://docs.bitlayer.org/"
 }, {
+  "name": "MMIX Devnet",
+  "chainId": 200934,
+  "shortName": "mmix-devnet",
+  "networkId": 200934,
+  "nativeCurrency": {
+    "name": "MMIX Coin",
+    "symbol": "MMIX",
+    "decimals": 18
+  },
+  "rpc": [],
+  "faucets": [],
+  "infoURL": "https://mmix.io/"
+}, {
+  "name": "MMIX Testnet",
+  "chainId": 200955,
+  "shortName": "mmix-testnet",
+  "networkId": 200955,
+  "nativeCurrency": {
+    "name": "MMIX Coin",
+    "symbol": "MMIX",
+    "decimals": 18
+  },
+  "rpc": [],
+  "faucets": [],
+  "infoURL": "https://mmix.io/"
+}, {
+  "name": "MMIX Mainnet",
+  "chainId": 200989,
+  "shortName": "mmix",
+  "networkId": 200989,
+  "nativeCurrency": {
+    "name": "MMIX Coin",
+    "symbol": "MMIX",
+    "decimals": 18
+  },
+  "rpc": [],
+  "faucets": [],
+  "infoURL": "https://mmix.io/"
+}, {
   "name": "Alaya Mainnet",
   "chainId": 201018,
   "shortName": "alaya",

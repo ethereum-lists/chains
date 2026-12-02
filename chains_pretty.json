@@ -50212,6 +50212,51 @@
     "standard": "EIP3091"
   }]
 }, {
+  "name": "MMIX Devnet",
+  "chain": "MMIX",
+  "rpc": [],
+  "faucets": [],
+  "nativeCurrency": {
+    "name": "MMIX Coin",
+    "symbol": "MMIX",
+    "decimals": 18
+  },
+  "infoURL": "https://mmix.io/",
+  "shortName": "mmix-devnet",
+  "chainId": 200934,
+  "networkId": 200934,
+  "status": "incubating"
+}, {
+  "name": "MMIX Testnet",
+  "chain": "MMIX",
+  "rpc": [],
+  "faucets": [],
+  "nativeCurrency": {
+    "name": "MMIX Coin",
+    "symbol": "MMIX",
+    "decimals": 18
+  },
+  "infoURL": "https://mmix.io/",
+  "shortName": "mmix-testnet",
+  "chainId": 200955,
+  "networkId": 200955,
+  "status": "incubating"
+}, {
+  "name": "MMIX Mainnet",
+  "chain": "MMIX",
+  "rpc": [],
+  "faucets": [],
+  "nativeCurrency": {
+    "name": "MMIX Coin",
+    "symbol": "MMIX",
+    "decimals": 18
+  },
+  "infoURL": "https://mmix.io/",
+  "shortName": "mmix",
+  "chainId": 200989,
+  "networkId": 200989,
+  "status": "incubating"
+}, {
   "name": "Alaya Mainnet",
   "chain": "Alaya",
   "rpc": ["https://openapi.alaya.network/rpc", "wss://openapi.alaya.network/ws"],
