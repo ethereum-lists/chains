@@ -23854,6 +23854,19 @@
   "faucets": [],
   "infoURL": "https://maroo.io"
 }, {
+  "name": "Bluewolfchain Mainnet",
+  "chainId": 41234,
+  "shortName": "bwsc",
+  "networkId": 41234,
+  "nativeCurrency": {
+    "name": "Bluewolfchain",
+    "symbol": "BWSC",
+    "decimals": 18
+  },
+  "rpc": ["https://syncblock.network/evm"],
+  "faucets": [],
+  "infoURL": "https://www.bluewolfchain.com"
+}, {
   "name": "Aleph Zero EVM",
   "chainId": 41455,
   "shortName": "aleph-zero",
