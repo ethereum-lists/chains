@@ -1,0 +1,23 @@
+{
+  "name": "Zebvix Mainnet",
+  "chain": "ZXV",
+  "rpc": ["https://rpc.zebvixchain.com/"],
+  "faucets": [],
+  "nativeCurrency": {
+    "name": "Zebvix",
+    "symbol": "ZXV",
+    "decimals": 18
+  },
+  "infoURL": "https://zebvixchain.com/",
+  "shortName": "zxv",
+  "chainId": 1502,
+  "networkId": 1502,
+  "redFlags": ["reusedChainId"],
+  "explorers": [
+    {
+      "name": "Zebvix Scan",
+      "url": "https://scan.zebvixchain.com",
+      "standard": "none"
+    }
+  ]
+}
