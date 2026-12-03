@@ -24179,6 +24179,21 @@
     "standard": "EIP3091"
   }]
 }, {
+  "name": "DAGREX Mainnet",
+  "chain": "DAGR",
+  "rpc": [],
+  "faucets": [],
+  "nativeCurrency": {
+    "name": "DAGREX",
+    "symbol": "DAGR",
+    "decimals": 18
+  },
+  "infoURL": "https://dagrex.net",
+  "shortName": "dagr",
+  "chainId": 4747,
+  "networkId": 4747,
+  "status": "incubating"
+}, {
   "name": "MEVerse Chain Testnet",
   "chain": "MEVerse",
   "rpc": ["https://rpc.meversetestnet.io"],
@@ -41045,6 +41060,22 @@
     "icon": "fsnscan",
     "standard": "EIP3091"
   }]
+}, {
+  "name": "DAGREX Testnet",
+  "chain": "DAGR",
+  "rpc": [],
+  "faucets": [],
+  "nativeCurrency": {
+    "name": "DAGREX Testnet",
+    "symbol": "tDAGR",
+    "decimals": 18
+  },
+  "infoURL": "https://dagrex.net",
+  "shortName": "dagr-testnet",
+  "chainId": 47470,
+  "networkId": 47470,
+  "slip44": 1,
+  "status": "incubating"
 }, {
   "name": "Neo X Mainnet",
   "chain": "Neo X",

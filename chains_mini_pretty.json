@@ -14533,6 +14533,19 @@
   "faucets": ["https://faucet.iotex.io/"],
   "infoURL": "https://iotex.io"
 }, {
+  "name": "DAGREX Mainnet",
+  "chainId": 4747,
+  "shortName": "dagr",
+  "networkId": 4747,
+  "nativeCurrency": {
+    "name": "DAGREX",
+    "symbol": "DAGR",
+    "decimals": 18
+  },
+  "rpc": [],
+  "faucets": [],
+  "infoURL": "https://dagrex.net"
+}, {
   "name": "MEVerse Chain Testnet",
   "chainId": 4759,
   "shortName": "TESTMEV",
@@ -24685,6 +24698,19 @@
   "rpc": ["https://testnet.fusionnetwork.io", "wss://testnet.fusionnetwork.io"],
   "faucets": [],
   "infoURL": "https://fusion.org"
+}, {
+  "name": "DAGREX Testnet",
+  "chainId": 47470,
+  "shortName": "dagr-testnet",
+  "networkId": 47470,
+  "nativeCurrency": {
+    "name": "DAGREX Testnet",
+    "symbol": "tDAGR",
+    "decimals": 18
+  },
+  "rpc": [],
+  "faucets": [],
+  "infoURL": "https://dagrex.net"
 }, {
   "name": "Neo X Mainnet",
   "chainId": 47763,
