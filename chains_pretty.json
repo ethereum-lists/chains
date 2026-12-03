@@ -44849,6 +44849,21 @@
   "networkId": 77677,
   "icon": "cycle"
 }, {
+  "name": "eCEFACHAIN Mainnet",
+  "chain": "eCEFA",
+  "rpc": [],
+  "faucets": [],
+  "nativeCurrency": {
+    "name": "eCEFA",
+    "symbol": "eCEFA",
+    "decimals": 18
+  },
+  "infoURL": "https://cefa.app",
+  "shortName": "ecefa",
+  "chainId": 77770,
+  "networkId": 77770,
+  "status": "incubating"
+}, {
   "name": "Toronet Mainnet",
   "chain": "Toronet",
   "icon": "toronet",
@@ -53747,6 +53762,21 @@
     "url": "https://devnet.suprascan.io",
     "standard": "EIP3091"
   }]
+}, {
+  "name": "eCEFACHAIN Testnet",
+  "chain": "eCEFA",
+  "rpc": [],
+  "faucets": [],
+  "nativeCurrency": {
+    "name": "tECEFA",
+    "symbol": "tECEFA",
+    "decimals": 18
+  },
+  "infoURL": "https://cefa.app",
+  "shortName": "ecefa-testnet",
+  "chainId": 535618,
+  "networkId": 535618,
+  "status": "incubating"
 }, {
   "name": "OverProtocol Testnet",
   "chain": "OverProtocol",

@@ -26909,6 +26909,19 @@
   "faucets": [],
   "infoURL": "https://www.cyclenetwork.io/"
 }, {
+  "name": "eCEFACHAIN Mainnet",
+  "chainId": 77770,
+  "shortName": "ecefa",
+  "networkId": 77770,
+  "nativeCurrency": {
+    "name": "eCEFA",
+    "symbol": "eCEFA",
+    "decimals": 18
+  },
+  "rpc": [],
+  "faucets": [],
+  "infoURL": "https://cefa.app"
+}, {
   "name": "Toronet Mainnet",
   "chainId": 77777,
   "shortName": "Toronet",
@@ -32238,6 +32251,19 @@
   "rpc": ["https://rpc-devnet.supra.com/rpc/v1/eth", "wss://rpc-devnet.supra.com/rpc/v1/eth"],
   "faucets": [],
   "infoURL": "https://supra.com"
+}, {
+  "name": "eCEFACHAIN Testnet",
+  "chainId": 535618,
+  "shortName": "ecefa-testnet",
+  "networkId": 535618,
+  "nativeCurrency": {
+    "name": "tECEFA",
+    "symbol": "tECEFA",
+    "decimals": 18
+  },
+  "rpc": [],
+  "faucets": [],
+  "infoURL": "https://cefa.app"
 }, {
   "name": "OverProtocol Testnet",
   "chainId": 541764,
