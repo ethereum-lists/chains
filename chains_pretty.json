@@ -6712,7 +6712,7 @@
   "chainId": 369,
   "networkId": 369,
   "infoURL": "https://pulsechain.com/",
-  "rpc": ["https://rpc.pulsechain.com", "https://pulsechain-rpc.publicnode.com", "wss://pulsechain-rpc.publicnode.com", "https://rpc-pulsechain.g4mm4.io", "https://rpc.swiftnodes.io/rpc/pulsechain?key=${SWIFTNODES_API_KEY}"],
+  "rpc": ["https://rpc.pulsechain.com", "https://pulsechain-rpc.publicnode.com", "wss://pulsechain-rpc.publicnode.com", "https://rpc-pulsechain.g4mm4.io", "https://rpc.swiftnodes.io/rpc/pulsechain?key=${SWIFTNODES_API_KEY}", "https://builder.pulsonic.cloud/rpc"],
   "icon": "pulsechain",
   "slip44": 60,
   "features": [{
@@ -46013,6 +46013,7 @@
 }, {
   "name": "PLUS Mainnet",
   "chain": "PLUS",
+  "icon": "plus",
   "rpc": ["https://rpc.plusmain.net", "https://plusmain.net/api/rpc"],
   "faucets": [],
   "nativeCurrency": {
@@ -46026,7 +46027,7 @@
   "networkId": 88088,
   "explorers": [{
     "name": "PLUS Explorer",
-    "url": "https://plusmain.net/scan",
+    "url": "https://scan.plusmain.net",
     "standard": "EIP3091"
   }]
 }, {
