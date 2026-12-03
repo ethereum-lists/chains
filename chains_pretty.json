@@ -30038,6 +30038,32 @@
   "chainId": 8768,
   "networkId": 8768
 }, {
+  "name": "Azore Mainnet",
+  "chain": "AZE",
+  "rpc": ["https://rpc-mainnet.azore.technology"],
+  "features": [{
+    "name": "EIP155"
+  }, {
+    "name": "EIP1559"
+  }],
+  "faucets": [],
+  "nativeCurrency": {
+    "name": "Azore",
+    "symbol": "AZE",
+    "decimals": 18
+  },
+  "infoURL": "https://azorescan.com",
+  "shortName": "aze",
+  "chainId": 8800,
+  "networkId": 8800,
+  "icon": "azore",
+  "explorers": [{
+    "name": "Azorescan",
+    "url": "https://azorescan.com",
+    "icon": "azore",
+    "standard": "EIP3091"
+  }]
+}, {
   "name": "Okto Testnet",
   "chain": "Okto",
   "rpc": ["https://rpc.okto-testnet.zeeve.online"],
@@ -37925,6 +37951,31 @@
     "chain": "eip155-11155111",
     "bridges": []
   }
+}, {
+  "name": "Alpen",
+  "chain": "alpen",
+  "rpc": ["https://alpen.mainnet.alpen.org"],
+  "faucets": [],
+  "nativeCurrency": {
+    "name": "Bitcoin",
+    "symbol": "BTC",
+    "decimals": 18
+  },
+  "features": [{
+    "name": "EIP155"
+  }, {
+    "name": "EIP1559"
+  }],
+  "infoURL": "https://alpen.org",
+  "shortName": "alpen",
+  "chainId": 29032,
+  "networkId": 29032,
+  "explorers": [{
+    "name": "Alpen Explorer",
+    "url": "https://explorer.mainnet.alpen.org",
+    "icon": "blockscout",
+    "standard": "EIP3091"
+  }]
 }, {
   "name": "HYCHAIN Testnet",
   "chainId": 29112,
@@ -45992,6 +46043,33 @@
     "name": "PSYROB Explorer",
     "url": "https://explorer.psyrob.com",
     "standard": "none"
+  }]
+}, {
+  "name": "Azore Testnet Floripa",
+  "chain": "AZE",
+  "rpc": ["https://rpc-testnet.azore.technology"],
+  "features": [{
+    "name": "EIP155"
+  }, {
+    "name": "EIP1559"
+  }],
+  "faucets": ["https://faucet.azorescan.com"],
+  "nativeCurrency": {
+    "name": "Azore",
+    "symbol": "AZE",
+    "decimals": 18
+  },
+  "infoURL": "https://azorescan.com",
+  "shortName": "aze-floripa",
+  "chainId": 88001,
+  "networkId": 88001,
+  "slip44": 1,
+  "icon": "azore",
+  "explorers": [{
+    "name": "Azorescan Floripa",
+    "url": "https://floripa.azorescan.com",
+    "icon": "azore",
+    "standard": "EIP3091"
   }]
 }, {
   "name": "Nautilus Proteus Testnet",

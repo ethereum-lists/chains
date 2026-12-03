@@ -18082,6 +18082,19 @@
   "faucets": ["https://faucet.tmychain.org/"],
   "infoURL": "https://tmychain.org/"
 }, {
+  "name": "Azore Mainnet",
+  "chainId": 8800,
+  "shortName": "aze",
+  "networkId": 8800,
+  "nativeCurrency": {
+    "name": "Azore",
+    "symbol": "AZE",
+    "decimals": 18
+  },
+  "rpc": ["https://rpc-mainnet.azore.technology"],
+  "faucets": [],
+  "infoURL": "https://azorescan.com"
+}, {
   "name": "Okto Testnet",
   "chainId": 8801,
   "shortName": "okto-testnet",
@@ -22879,6 +22892,19 @@
   "faucets": ["https://www.l2faucet.com/boba"],
   "infoURL": "https://boba.network"
 }, {
+  "name": "Alpen",
+  "chainId": 29032,
+  "shortName": "alpen",
+  "networkId": 29032,
+  "nativeCurrency": {
+    "name": "Bitcoin",
+    "symbol": "BTC",
+    "decimals": 18
+  },
+  "rpc": ["https://alpen.mainnet.alpen.org"],
+  "faucets": [],
+  "infoURL": "https://alpen.org"
+}, {
   "name": "HYCHAIN Testnet",
   "chainId": 29112,
   "shortName": "hychain-testnet",
@@ -27610,6 +27636,19 @@
   "rpc": ["https://rpc.psyrob.com"],
   "faucets": [],
   "infoURL": "https://psyrob.com"
+}, {
+  "name": "Azore Testnet Floripa",
+  "chainId": 88001,
+  "shortName": "aze-floripa",
+  "networkId": 88001,
+  "nativeCurrency": {
+    "name": "Azore",
+    "symbol": "AZE",
+    "decimals": 18
+  },
+  "rpc": ["https://rpc-testnet.azore.technology"],
+  "faucets": ["https://faucet.azorescan.com"],
+  "infoURL": "https://azorescan.com"
 }, {
   "name": "Nautilus Proteus Testnet",
   "chainId": 88002,
