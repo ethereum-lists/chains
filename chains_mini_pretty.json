@@ -31771,6 +31771,19 @@
   "faucets": [],
   "infoURL": "https://fastex.com"
 }, {
+  "name": "Incentium",
+  "chainId": 428428,
+  "shortName": "ict",
+  "networkId": 428428,
+  "nativeCurrency": {
+    "name": "Incentium",
+    "symbol": "ICT",
+    "decimals": 18
+  },
+  "rpc": ["https://evm.incentium.org"],
+  "faucets": [],
+  "infoURL": "https://incentium.org"
+}, {
   "name": "Markr Go",
   "chainId": 431140,
   "shortName": "markr-go",
@@ -35553,6 +35566,19 @@
   "rpc": ["https://testnet-rpc.grid-mind.com"],
   "faucets": ["https://testnet-faucet.grid-mind.com"],
   "infoURL": "https://www.grid-mind.com/blockchain"
+}, {
+  "name": "Incentium Testnet",
+  "chainId": 20261118,
+  "shortName": "ict-testnet",
+  "networkId": 20261118,
+  "nativeCurrency": {
+    "name": "Incentium",
+    "symbol": "ICT",
+    "decimals": 18
+  },
+  "rpc": ["https://evm-testnet.incentium.org"],
+  "faucets": ["https://faucet.incentium.org"],
+  "infoURL": "https://incentium.org"
 }, {
   "name": "Hokum Testnet",
   "chainId": 20482050,

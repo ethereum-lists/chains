@@ -31359,6 +31359,10 @@
     "name": "Routescan",
     "url": "https://plasmascan.to",
     "standard": "EIP3091"
+  }, {
+    "name": "Codex Scan",
+    "url": "https://scan.codex.io/plasma",
+    "standard": "EIP3091"
   }]
 }, {
   "name": "Plasma Testnet",
@@ -52928,6 +52932,20 @@
     "standard": "none"
   }]
 }, {
+  "name": "Incentium",
+  "chain": "ICT",
+  "rpc": ["https://evm.incentium.org"],
+  "faucets": [],
+  "nativeCurrency": {
+    "name": "Incentium",
+    "symbol": "ICT",
+    "decimals": 18
+  },
+  "infoURL": "https://incentium.org",
+  "shortName": "ict",
+  "chainId": 428428,
+  "networkId": 428428
+}, {
   "name": "Markr Go",
   "chain": "Unified",
   "icon": "markrgo",
@@ -59455,6 +59473,21 @@
     "standard": "EIP3091"
   }],
   "status": "incubating"
+}, {
+  "name": "Incentium Testnet",
+  "chain": "ICT",
+  "rpc": ["https://evm-testnet.incentium.org"],
+  "faucets": ["https://faucet.incentium.org"],
+  "nativeCurrency": {
+    "name": "Incentium",
+    "symbol": "ICT",
+    "decimals": 18
+  },
+  "infoURL": "https://incentium.org",
+  "shortName": "ict-testnet",
+  "chainId": 20261118,
+  "networkId": 20261118,
+  "status": "active"
 }, {
   "name": "Hokum Testnet",
   "chain": "HokumTestnet",
