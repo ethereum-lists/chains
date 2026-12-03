@@ -1,14 +1,14 @@
 {
   "name": "Aegis Testnet",
   "chain": "AEG",
-  "rpc": ["https://rpc-testnet.crywal.best"],
-  "faucets": ["https://faucet.crywal.best"],
+  "rpc": ["https://rpc-testnet.aegscan.com"],
+  "faucets": ["https://faucet.aegscan.com"],
   "nativeCurrency": {
     "name": "Aegis",
     "symbol": "AEG",
     "decimals": 18
   },
-  "infoURL": "https://crywal.best",
+  "infoURL": "https://testnet.aegscan.com",
   "shortName": "aegis-testnet",
   "chainId": 2000251,
   "networkId": 2000251
