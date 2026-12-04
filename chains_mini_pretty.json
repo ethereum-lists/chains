@@ -30263,6 +30263,19 @@
   "faucets": ["https://faucet-testnet.nitrograph.foundation"],
   "infoURL": "https://docs.nitrograph.com"
 }, {
+  "name": "Aegis",
+  "chainId": 200025,
+  "shortName": "aegis",
+  "networkId": 200025,
+  "nativeCurrency": {
+    "name": "Aegis",
+    "symbol": "AEG",
+    "decimals": 18
+  },
+  "rpc": ["https://rpc.aegscan.com"],
+  "faucets": [],
+  "infoURL": "https://aegscan.com"
+}, {
   "name": "Milkomeda C1 Testnet",
   "chainId": 200101,
   "shortName": "milkTAda",
@@ -34097,6 +34110,19 @@
   "rpc": ["http://testnet.x-phere.com"],
   "faucets": [],
   "infoURL": "https://x-phere.com/"
+}, {
+  "name": "Aegis Testnet",
+  "chainId": 2000251,
+  "shortName": "aegis-testnet",
+  "networkId": 2000251,
+  "nativeCurrency": {
+    "name": "Aegis",
+    "symbol": "AEG",
+    "decimals": 18
+  },
+  "rpc": ["https://rpc-testnet.aegscan.com"],
+  "faucets": ["https://faucet.aegscan.com"],
+  "infoURL": "https://testnet.aegscan.com"
 }, {
   "name": "Jovay Sepolia Testnet",
   "chainId": 2019775,

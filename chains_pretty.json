@@ -50410,6 +50410,20 @@
     "decimals": 18
   }
 }, {
+  "name": "Aegis",
+  "chain": "AEG",
+  "rpc": ["https://rpc.aegscan.com"],
+  "faucets": [],
+  "nativeCurrency": {
+    "name": "Aegis",
+    "symbol": "AEG",
+    "decimals": 18
+  },
+  "infoURL": "https://aegscan.com",
+  "shortName": "aegis",
+  "chainId": 200025,
+  "networkId": 200025
+}, {
   "name": "Milkomeda C1 Testnet",
   "chain": "milkTAda",
   "icon": "milkomeda",
@@ -56963,6 +56977,20 @@
   "chainId": 1998991,
   "networkId": 1998991,
   "explorers": []
+}, {
+  "name": "Aegis Testnet",
+  "chain": "AEG",
+  "rpc": ["https://rpc-testnet.aegscan.com"],
+  "faucets": ["https://faucet.aegscan.com"],
+  "nativeCurrency": {
+    "name": "Aegis",
+    "symbol": "AEG",
+    "decimals": 18
+  },
+  "infoURL": "https://testnet.aegscan.com",
+  "shortName": "aegis-testnet",
+  "chainId": 2000251,
+  "networkId": 2000251
 }, {
   "name": "Jovay Sepolia Testnet",
   "chain": "ETH",
