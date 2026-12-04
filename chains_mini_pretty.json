@@ -23776,6 +23776,19 @@
   "faucets": ["https://www.alchemy.com/faucets/lens-sepolia"],
   "infoURL": "https://www.lens.xyz"
 }, {
+  "name": "UnyKorn Record Chain",
+  "chainId": 37332,
+  "shortName": "unyr",
+  "networkId": 37332,
+  "nativeCurrency": {
+    "name": "UNYR",
+    "symbol": "UNYR",
+    "decimals": 18
+  },
+  "rpc": ["https://proof.unykorn.org/api/evm"],
+  "faucets": [],
+  "infoURL": "https://chain.unykorn.ai"
+}, {
   "name": "ConnectorManager",
   "chainId": 38400,
   "shortName": "cmrpg",
