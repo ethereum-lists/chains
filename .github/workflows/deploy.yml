@@ -1,12 +1,7 @@
 name: Build
-
 on:
   push:
-    branches: [master]
-
-permissions:
-  contents: write
-
+    branches: [ master ]
 jobs:
   deploy:
     runs-on: ubuntu-latest
@@ -40,7 +35,3 @@ jobs:
         with:
           branch: gh-pages
           folder: website/public
-          permissions:
-  contents: write
-  pages: write
-  id-token: write
