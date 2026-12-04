@@ -16771,7 +16771,7 @@
 }, {
   "name": "Rome Rubicon Mainnet",
   "chainId": 7531,
-  "shortName": "rome-palatine",
+  "shortName": "rome-rubicon",
   "networkId": 7531,
   "nativeCurrency": {
     "name": "USDC",
@@ -16779,7 +16779,7 @@
     "decimals": 18
   },
   "rpc": ["https://rubicon.mainnet.romeprotocol.xyz"],
-  "faucets": ["https://app.mainnet.romeprotocol.xyz"],
+  "faucets": [],
   "infoURL": "https://rome.builders"
 }, {
   "name": "Rome Mainnet 0 Aventine",
