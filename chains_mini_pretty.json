@@ -11153,7 +11153,7 @@
   "faucets": [],
   "infoURL": "https://docs.metaplayer.one/"
 }, {
-  "name": "Memento Testnet",
+  "name": "Memento Testnet 2129 (deprecated)",
   "chainId": 2129,
   "shortName": "memento-testnet",
   "networkId": 2129,
@@ -25089,7 +25089,7 @@
   "faucets": ["https://faucet.sardisnetwork.com"],
   "infoURL": "https://mysardis.com"
 }, {
-  "name": "Memento Mainnet",
+  "name": "Memento Mainnet (deprecated)",
   "chainId": 51888,
   "shortName": "memento-mainnet",
   "networkId": 51888,
@@ -27727,6 +27727,19 @@
   "rpc": ["https://rpc.atoshinetwork.xyz", "https://explorer.atoshinetwork.xyz/rpc"],
   "faucets": [],
   "infoURL": "https://explorer.atoshinetwork.xyz"
+}, {
+  "name": "Memento Testnet",
+  "chainId": 88288,
+  "shortName": "memento-sepolia",
+  "networkId": 88288,
+  "nativeCurrency": {
+    "name": "Ether",
+    "symbol": "ETH",
+    "decimals": 18
+  },
+  "rpc": [],
+  "faucets": [],
+  "infoURL": "https://mementoblockchain.com"
 }, {
   "name": "InoAi",
   "chainId": 88559,
@@ -36840,6 +36853,19 @@
   "rpc": ["https://rpc.tau.gateway.fm"],
   "faucets": ["https://faucet.tau.gateway.fm"],
   "infoURL": "https://presto.gateway.fm/rollups/8bd8406f-a64f-484f-b299-046dd5f24a0f"
+}, {
+  "name": "Memento Mainnet",
+  "chainId": 886229927,
+  "shortName": "memento",
+  "networkId": 886229927,
+  "nativeCurrency": {
+    "name": "Ether",
+    "symbol": "ETH",
+    "decimals": 18
+  },
+  "rpc": [],
+  "faucets": [],
+  "infoURL": "https://mementoblockchain.com"
 }, {
   "name": "Ancient8",
   "chainId": 888888888,

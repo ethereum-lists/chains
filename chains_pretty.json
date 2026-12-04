@@ -18444,7 +18444,7 @@
     "standard": "EIP3091"
   }]
 }, {
-  "name": "Memento Testnet",
+  "name": "Memento Testnet 2129 (deprecated)",
   "chain": "Memento",
   "rpc": ["https://rpc.memento.zeeve.online"],
   "faucets": ["https://faucet.memento.zeeve.online"],
@@ -18460,7 +18460,8 @@
   "shortName": "memento-testnet",
   "chainId": 2129,
   "networkId": 2129,
-  "explorers": []
+  "explorers": [],
+  "status": "deprecated"
 }, {
   "name": "BigShortBets Testnet",
   "chain": "BIGSB Testnet",
@@ -41744,7 +41745,7 @@
     "standard": "EIP3091"
   }]
 }, {
-  "name": "Memento Mainnet",
+  "name": "Memento Mainnet (deprecated)",
   "chain": "Memento",
   "rpc": ["https://rpc.mementoblockchain.com"],
   "faucets": [],
@@ -41760,7 +41761,8 @@
   "shortName": "memento-mainnet",
   "chainId": 51888,
   "networkId": 51888,
-  "explorers": []
+  "explorers": [],
+  "status": "deprecated"
 }, {
   "name": "Electroneum Mainnet",
   "chain": "Electroneum",
@@ -46181,6 +46183,28 @@
   "shortName": "atmain",
   "chainId": 88188,
   "networkId": 88188
+}, {
+  "name": "Memento Testnet",
+  "chain": "Memento",
+  "rpc": [],
+  "faucets": [],
+  "nativeCurrency": {
+    "name": "Ether",
+    "symbol": "ETH",
+    "decimals": 18
+  },
+  "features": [{
+    "name": "EIP155"
+  }],
+  "infoURL": "https://mementoblockchain.com",
+  "shortName": "memento-sepolia",
+  "chainId": 88288,
+  "networkId": 88288,
+  "explorers": [],
+  "parent": {
+    "type": "L2",
+    "chain": "eip155-11155111"
+  }
 }, {
   "name": "InoAi",
   "chain": "INOAI",
@@ -61648,6 +61672,28 @@
     "bridges": [{
       "url": "https://bridge.tau.gateway.fm"
     }]
+  }
+}, {
+  "name": "Memento Mainnet",
+  "chain": "Memento",
+  "rpc": [],
+  "faucets": [],
+  "nativeCurrency": {
+    "name": "Ether",
+    "symbol": "ETH",
+    "decimals": 18
+  },
+  "features": [{
+    "name": "EIP155"
+  }],
+  "infoURL": "https://mementoblockchain.com",
+  "shortName": "memento",
+  "chainId": 886229927,
+  "networkId": 886229927,
+  "explorers": [],
+  "parent": {
+    "type": "L2",
+    "chain": "eip155-1"
   }
 }, {
   "name": "Ancient8",
