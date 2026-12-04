@@ -36191,6 +36191,19 @@
   "faucets": ["https://faucet.triangleplatform.com/frame/testnet"],
   "infoURL": "https://www.frame.xyz/"
 }, {
+  "name": "Lumera",
+  "chainId": 76857769,
+  "shortName": "lumera",
+  "networkId": 76857769,
+  "nativeCurrency": {
+    "name": "Lumera",
+    "symbol": "LUME",
+    "decimals": 18
+  },
+  "rpc": ["https://evm-rpc.lumera.io"],
+  "faucets": [],
+  "infoURL": "https://lumera.io"
+}, {
   "name": "Cryptos Testnet Beta",
   "chainId": 77777777,
   "shortName": "cryptos-testnet-beta",

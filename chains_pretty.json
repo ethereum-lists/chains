@@ -58173,12 +58173,7 @@
     "url": "https://vyoscan.com",
     "icon": "valygo",
     "standard": "EIP3091"
-  }],
-  "parent": {
-    "type": "L2",
-    "chain": "eip155-43114",
-    "bridges": []
-  }
+  }]
 }, {
   "name": "VALYGO NFT",
   "chain": "VYO",
@@ -58204,12 +58199,7 @@
     "url": "https://nft.vyoscan.com",
     "icon": "valygo",
     "standard": "EIP3091"
-  }],
-  "parent": {
-    "type": "L2",
-    "chain": "eip155-43114",
-    "bridges": []
-  }
+  }]
 }, {
   "name": "Zora",
   "chain": "ETH",
@@ -60502,6 +60492,27 @@
     "url": "https://explorer.testnet.frame.xyz",
     "standard": "EIP3091"
   }]
+}, {
+  "name": "Lumera",
+  "chain": "LUMERA",
+  "rpc": ["https://evm-rpc.lumera.io"],
+  "features": [{
+    "name": "EIP155"
+  }, {
+    "name": "EIP1559"
+  }],
+  "faucets": [],
+  "nativeCurrency": {
+    "name": "Lumera",
+    "symbol": "LUME",
+    "decimals": 18
+  },
+  "infoURL": "https://lumera.io",
+  "shortName": "lumera",
+  "chainId": 76857769,
+  "networkId": 76857769,
+  "slip44": 60,
+  "icon": "lumera"
 }, {
   "name": "Cryptos Testnet Beta",
   "chain": "CRYPTOS",
