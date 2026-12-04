@@ -23503,6 +23503,19 @@
   "faucets": [],
   "infoURL": "https://muadao.build/"
 }, {
+  "name": "QOM",
+  "chainId": 33303,
+  "shortName": "qomx",
+  "networkId": 33303,
+  "nativeCurrency": {
+    "name": "QOMX",
+    "symbol": "QOMX",
+    "decimals": 18
+  },
+  "rpc": ["https://rpc.qomx.io"],
+  "faucets": [],
+  "infoURL": "https://qomx.io"
+}, {
   "name": "Aves Mainnet",
   "chainId": 33333,
   "shortName": "avs",
