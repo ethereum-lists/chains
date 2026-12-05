@@ -1,10 +1,7 @@
 {
   "name": "L7X Network",
   "chain": "L7C",
-  "rpc": [
-    "https://rpc.l7x.network/rpc",
-    "https://l7c.ai/rpc"
-  ],
+  "rpc": ["https://rpc.l7x.network/rpc", "https://l7c.ai/rpc"],
   "faucets": [],
   "nativeCurrency": {
     "name": "Layer 7 X",
