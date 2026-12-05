@@ -2,7 +2,11 @@
   "name": "Bitnet",
   "chain": "BTN",
   "icon": "bitnet",
-  "rpc": ["https://rpc.bitnetmoney.org", "https://rpc.bitnetmoney.com", "https://rpc.bitnet-community.org"],
+  "rpc": [
+    "https://rpc.bitnetmoney.org",
+    "https://rpc.bitnetmoney.com",
+    "https://rpc.bitnet-community.org"
+  ],
   "faucets": [],
   "nativeCurrency": {
     "name": "Bitnet",
