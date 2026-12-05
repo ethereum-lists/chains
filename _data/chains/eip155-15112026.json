@@ -1,23 +1,23 @@
 {
   "name": "Bleno Network",
   "chain": "BLENO",
-  "rpc": [
-    "https://bleno.com.br/hub/rpc"
-  ],
+  "rpc": ["https://bleno.com.br"],
   "faucets": [],
   "nativeCurrency": {
     "name": "Bleno",
     "symbol": "BLENO",
     "decimals": 18
   },
-  "infoURL": "https://bleno.com.br/hub/welcome.html",
+  "infoURL": "https://bleno.com.br",
   "shortName": "bleno",
   "chainId": 15112026,
   "networkId": 15112026,
+  "icon": "bleno",
   "explorers": [
     {
       "name": "BlenoScan",
       "url": "https://bleno.com.br",
+      "icon": "bleno",
       "standard": "EIP3091"
     }
   ]
