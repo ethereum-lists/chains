@@ -1,0 +1,21 @@
+{
+  "name": "CurveYield",
+  "chain": "CYD",
+  "rpc": [
+    "https://rpc.curveyield.org"
+  ],
+  "faucets": [],
+  "nativeCurrency": {
+    "name": "CurveYield",
+    "symbol": "CYD",
+    "decimals": 18
+  },
+  "infoURL": "https://curveyield.org",
+  "shortName": "cyd",
+  "chainId": 7333,
+  "networkId": 7333,
+  "parent": {
+    "type": "L2",
+    "chain": "eip155-42161"
+  }
+}
