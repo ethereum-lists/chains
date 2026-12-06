@@ -1,0 +1,24 @@
+{
+  "name": "blocLabs Testnet",
+  "chain": "BLOC",
+  "rpc": ["https://testnet-rpc.bloclabs.io"],
+  "features": [{ "name": "EIP155" }],
+  "faucets": [],
+  "nativeCurrency": {
+    "name": "blocLabs Gas",
+    "symbol": "bGAS",
+    "decimals": 18
+  },
+  "infoURL": "https://bloclabs.io",
+  "shortName": "bloclabs-testnet",
+  "chainId": 202611,
+  "networkId": 202611,
+  "explorers": [
+    {
+      "name": "blocLabs Testnet Explorer",
+      "url": "https://testnet-explorer.bloclabs.io",
+      "standard": "none"
+    }
+  ],
+  "status": "incubating"
+}

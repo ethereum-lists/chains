@@ -30562,6 +30562,19 @@
   "faucets": ["https://faucet.roninchain.com/"],
   "infoURL": "https://roninchain.com"
 }, {
+  "name": "blocLabs Testnet",
+  "chainId": 202611,
+  "shortName": "bloclabs-testnet",
+  "networkId": 202611,
+  "nativeCurrency": {
+    "name": "blocLabs Gas",
+    "symbol": "bGAS",
+    "decimals": 18
+  },
+  "rpc": ["https://testnet-rpc.bloclabs.io"],
+  "faucets": [],
+  "infoURL": "https://bloclabs.io"
+}, {
   "name": "Jellie",
   "chainId": 202624,
   "shortName": "twl-jellie",
