@@ -15261,6 +15261,19 @@
   "faucets": [],
   "infoURL": "https://docs.egochain.org/"
 }, {
+  "name": "Arfi Mainnet",
+  "chainId": 5452,
+  "shortName": "arfi",
+  "networkId": 5452,
+  "nativeCurrency": {
+    "name": "ARFI",
+    "symbol": "ARFI",
+    "decimals": 18
+  },
+  "rpc": ["https://rpc.arficoin.com", "wss://rpc.arficoin.com/ws"],
+  "faucets": [],
+  "infoURL": "https://arficoin.com"
+}, {
   "name": "SagaEVM",
   "chainId": 5464,
   "shortName": "sagaevm",
