@@ -32772,6 +32772,19 @@
   "faucets": [],
   "infoURL": "https://play.tiltyard.gg/"
 }, {
+  "name": "PYRAX Forge",
+  "chainId": 710823,
+  "shortName": "pyrax-forge",
+  "networkId": 710823,
+  "nativeCurrency": {
+    "name": "PYRAX",
+    "symbol": "PYRX",
+    "decimals": 18
+  },
+  "rpc": ["https://forge-rpc.pyrax.org"],
+  "faucets": ["https://pyrax-forge.faucet.pyrax.org"],
+  "infoURL": "https://pyrax.org"
+}, {
   "name": "Sei Devnet",
   "chainId": 713715,
   "shortName": "sei-devnet",
