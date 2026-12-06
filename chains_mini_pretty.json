@@ -33032,7 +33032,7 @@
   "faucets": [],
   "infoURL": "https://fuji.lamina1.com/"
 }, {
-  "name": "Ostia DevNet",
+  "name": "Ostia TestNet",
   "chainId": 770101,
   "shortName": "ostia-devnet",
   "networkId": 770101,
@@ -33041,9 +33041,9 @@
     "symbol": "tROME",
     "decimals": 18
   },
-  "rpc": ["https://ostia.devnet.romeprotocol.xyz/rpc"],
-  "faucets": ["https://ostia.devnet.romeprotocol.xyz/faucet"],
-  "infoURL": "https://docs.rome.builders/canton-zk-evm"
+  "rpc": ["https://ostia.testnet.romeprotocol.xyz/rpc"],
+  "faucets": ["https://ostia.testnet.romeprotocol.xyz/faucet"],
+  "infoURL": "https://docs.rome.builders/canton-zk-evm/testnet"
 }, {
   "name": "Modularium",
   "chainId": 776877,
