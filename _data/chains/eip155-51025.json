@@ -1,0 +1,23 @@
+{
+  "name": "FrostBit",
+  "title": "FrostBit Mainnet",
+  "chain": "FB",
+  "rpc": ["https://frostbit.io/rpc"],
+  "faucets": [],
+  "nativeCurrency": {
+    "name": "FrostBit",
+    "symbol": "FB",
+    "decimals": 18
+  },
+  "infoURL": "https://frostbit.io",
+  "shortName": "frostbit",
+  "chainId": 51025,
+  "networkId": 51025,
+  "explorers": [
+    {
+      "name": "FrostBit Explorer",
+      "url": "https://frostbit.io",
+      "standard": "none"
+    }
+  ]
+}
