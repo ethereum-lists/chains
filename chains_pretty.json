@@ -39932,7 +39932,7 @@
     "symbol": "ETH",
     "decimals": 18
   },
-  "rpc": ["https://arbitrum-mainnet.infura.io/v3/${INFURA_API_KEY}", "https://arb-mainnet.g.alchemy.com/v2/${ALCHEMY_API_KEY}", "https://arb1.arbitrum.io/rpc", "https://arbitrum-one-rpc.publicnode.com", "wss://arbitrum-one-rpc.publicnode.com", "https://rpcfree.com/arbitrum-rpc", "https://rpc.satelink.network/rpc/arbitrum", "https://xrpc.cl/arbitrum", "https://arbitrum-one-rpc.blockreq.com/v1/rpc/public", "https://rpc.swiftnodes.io/rpc/arbitrum?key=${SWIFTNODES_API_KEY}", "https://api.blockvectra.com/v1/arb_mainnet/public"],
+  "rpc": ["https://arbitrum-mainnet.infura.io/v3/${INFURA_API_KEY}", "https://arb-mainnet.g.alchemy.com/v2/${ALCHEMY_API_KEY}", "https://arb1.arbitrum.io/rpc", "https://arbitrum-one-rpc.publicnode.com", "wss://arbitrum-one-rpc.publicnode.com", "https://rpcfree.com/arbitrum-rpc", "https://rpc.satelink.network/rpc/arbitrum", "https://xrpc.cl/arbitrum", "https://arbitrum-one-rpc.blockreq.com/v1/rpc/public", "https://rpc.swiftnodes.io/rpc/arbitrum?key=${SWIFTNODES_API_KEY}", "https://api.blockvectra.com/v1/arb_mainnet/public", "https://arbitrum.daybreak-rpc.network"],
   "faucets": [],
   "explorers": [{
     "name": "Arbiscan",
@@ -39941,11 +39941,6 @@
   }, {
     "name": "Arbitrum Explorer",
     "url": "https://explorer.arbitrum.io",
-    "standard": "EIP3091"
-  }, {
-    "name": "dexguru",
-    "url": "https://arbitrum.dex.guru",
-    "icon": "dexguru",
     "standard": "EIP3091"
   }, {
     "name": "Codex Scan",
@@ -56104,6 +56099,25 @@
     "name": "Astria EVM Dusknet Explorer",
     "url": "https://explorer.evm.dusk-3.devnet.astria.org",
     "standard": "EIP3091"
+  }]
+}, {
+  "name": "FORTYX Network",
+  "chain": "FYX",
+  "rpc": ["https://fortyx-dashboard.zerolayer-tools-01.workers.dev/api/evm/rpc"],
+  "faucets": ["https://fortyx-dashboard.zerolayer-tools-01.workers.dev"],
+  "nativeCurrency": {
+    "name": "FYX",
+    "symbol": "FYX",
+    "decimals": 18
+  },
+  "infoURL": "https://fortyx-dashboard.zerolayer-tools-01.workers.dev",
+  "shortName": "fortyx",
+  "chainId": 913702,
+  "networkId": 913702,
+  "explorers": [{
+    "name": "FORTYX Explorer",
+    "url": "https://fortyx-explorer.zerolayer-tools-01.workers.dev",
+    "standard": "none"
   }]
 }, {
   "name": "Owshen Mainnet",

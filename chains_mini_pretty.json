@@ -24084,7 +24084,7 @@
     "symbol": "ETH",
     "decimals": 18
   },
-  "rpc": ["https://arbitrum-mainnet.infura.io/v3/${INFURA_API_KEY}", "https://arb-mainnet.g.alchemy.com/v2/${ALCHEMY_API_KEY}", "https://arb1.arbitrum.io/rpc", "https://arbitrum-one-rpc.publicnode.com", "wss://arbitrum-one-rpc.publicnode.com", "https://rpcfree.com/arbitrum-rpc", "https://rpc.satelink.network/rpc/arbitrum", "https://xrpc.cl/arbitrum", "https://arbitrum-one-rpc.blockreq.com/v1/rpc/public", "https://rpc.swiftnodes.io/rpc/arbitrum?key=${SWIFTNODES_API_KEY}", "https://api.blockvectra.com/v1/arb_mainnet/public"],
+  "rpc": ["https://arbitrum-mainnet.infura.io/v3/${INFURA_API_KEY}", "https://arb-mainnet.g.alchemy.com/v2/${ALCHEMY_API_KEY}", "https://arb1.arbitrum.io/rpc", "https://arbitrum-one-rpc.publicnode.com", "wss://arbitrum-one-rpc.publicnode.com", "https://rpcfree.com/arbitrum-rpc", "https://rpc.satelink.network/rpc/arbitrum", "https://xrpc.cl/arbitrum", "https://arbitrum-one-rpc.blockreq.com/v1/rpc/public", "https://rpc.swiftnodes.io/rpc/arbitrum?key=${SWIFTNODES_API_KEY}", "https://api.blockvectra.com/v1/arb_mainnet/public", "https://arbitrum.daybreak-rpc.network"],
   "faucets": [],
   "infoURL": "https://arbitrum.io"
 }, {
@@ -33590,6 +33590,19 @@
   "rpc": ["https://rpc.evm.dusk-3.devnet.astria.org"],
   "faucets": ["https://faucet.evm.dusk-3.devnet.astria.org/"],
   "infoURL": "https://docs.astria.org"
+}, {
+  "name": "FORTYX Network",
+  "chainId": 913702,
+  "shortName": "fortyx",
+  "networkId": 913702,
+  "nativeCurrency": {
+    "name": "FYX",
+    "symbol": "FYX",
+    "decimals": 18
+  },
+  "rpc": ["https://fortyx-dashboard.zerolayer-tools-01.workers.dev/api/evm/rpc"],
+  "faucets": ["https://fortyx-dashboard.zerolayer-tools-01.workers.dev"],
+  "infoURL": "https://fortyx-dashboard.zerolayer-tools-01.workers.dev"
 }, {
   "name": "Owshen Mainnet",
   "chainId": 918273,
