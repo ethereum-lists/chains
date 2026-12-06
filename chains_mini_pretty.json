@@ -32785,6 +32785,19 @@
   "faucets": [],
   "infoURL": "https://zether.org"
 }, {
+  "name": "GOAL Chain",
+  "chainId": 716777,
+  "shortName": "gcm",
+  "networkId": 716777,
+  "nativeCurrency": {
+    "name": "GOAL Chain Manager",
+    "symbol": "GCM",
+    "decimals": 18
+  },
+  "rpc": ["https://rpc.goalmanager.io", "https://rpc2.goalmanager.io"],
+  "faucets": [],
+  "infoURL": "https://goalmanager.io"
+}, {
   "name": "ERAM Mainnet",
   "chainId": 721529,
   "shortName": "ERAM",
