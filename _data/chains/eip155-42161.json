@@ -20,7 +20,8 @@
     "https://xrpc.cl/arbitrum",
     "https://arbitrum-one-rpc.blockreq.com/v1/rpc/public",
     "https://rpc.swiftnodes.io/rpc/arbitrum?key=${SWIFTNODES_API_KEY}",
-    "https://api.blockvectra.com/v1/arb_mainnet/public"
+    "https://api.blockvectra.com/v1/arb_mainnet/public",
+    "https://arbitrum.daybreak-rpc.network"
   ],
   "faucets": [],
   "explorers": [
@@ -32,12 +33,6 @@
     {
       "name": "Arbitrum Explorer",
       "url": "https://explorer.arbitrum.io",
-      "standard": "EIP3091"
-    },
-    {
-      "name": "dexguru",
-      "url": "https://arbitrum.dex.guru",
-      "icon": "dexguru",
       "standard": "EIP3091"
     },
     {
