@@ -13,8 +13,12 @@
     "decimals": 18
   },
   "features": [
-    { "name": "EIP155" },
-    { "name": "EIP1559" }
+    {
+      "name": "EIP155"
+    },
+    {
+      "name": "EIP1559"
+    }
   ],
   "infoURL": "https://node.citidan.com",
   "shortName": "ctdn",
