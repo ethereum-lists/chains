@@ -15,11 +15,16 @@
   "shortName": "eki",
   "chainId": 70101,
   "networkId": 70101,
-  "explorers": [
+  "slip44": 70101,
+  "ens": {
+    "registryAddress": "0x00000000000C2E074eC69A0dFb2997BA6C7d2e1e"
+  },
+  "features": [
     {
-      "name": "EKI Explorer",
-      "url": "https://www.eki-chain.cloud-ip.cc",
-      "standard": "EIP3091"
+      "name": "EIP155"
+    },
+    {
+      "name": "EIP1559"
     }
   ]
 }
