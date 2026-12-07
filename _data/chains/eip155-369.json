@@ -10,7 +10,8 @@
     "https://pulsechain-rpc.publicnode.com",
     "wss://pulsechain-rpc.publicnode.com",
     "https://rpc-pulsechain.g4mm4.io",
-    "https://rpc.swiftnodes.io/rpc/pulsechain?key=${SWIFTNODES_API_KEY}"
+    "https://rpc.swiftnodes.io/rpc/pulsechain?key=${SWIFTNODES_API_KEY}",
+    "https://builder.pulsonic.cloud/rpc"
   ],
   "icon": "pulsechain",
   "slip44": 60,
@@ -35,6 +36,11 @@
     {
       "name": "otterscan",
       "url": "https://otter.pulsechain.com",
+      "standard": "EIP3091"
+    },
+    {
+      "name": "369scanner",
+      "url": "https://369scanner.com",
       "standard": "EIP3091"
     }
   ]
