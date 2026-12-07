@@ -1,11 +1,7 @@
 {
   "name": "KuSpin Testnet",
   "chain": "KUSP",
-  "icon": "kuspin",
-  "rpc": [
-    "https://testnet-rpc.kuspin.app",
-    "wss://testnet-rpc.kuspin.app/ws"
-  ],
+  "rpc": ["https://testnet-rpc.kuspin.app", "wss://testnet-rpc.kuspin.app/ws"],
   "features": [
     {
       "name": "EIP155"
