@@ -1,17 +1,15 @@
 {
-  "name": "ATOM Protocol Mainnet",
-  "chain": "ATOM",
-  "rpc": [
-    "https://coated-judge-automobiles-flu.trycloudflare.com"
-  ],
+  "name": "pegglecoin",
+  "chain": "42069",
+  "rpc": [],
   "faucets": [],
   "nativeCurrency": {
-    "name": "ATOM",
-    "symbol": "ATOM",
+    "name": "pegglecoin",
+    "symbol": "peggle",
     "decimals": 18
   },
-  "infoURL": "https://github.com/kalimurk/Atom-",
-  "shortName": "atom-42069",
+  "infoURL": "https://teampeggle.com",
+  "shortName": "PC",
   "chainId": 42069,
   "networkId": 42069
 }
