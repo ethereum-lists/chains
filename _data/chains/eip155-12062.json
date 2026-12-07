@@ -1,15 +1,17 @@
 {
   "name": "ATOM Protocol Mainnet",
-  "chain": "42069",
-  "rpc": [],
+  "chain": "ATOM",
+  "rpc": [
+    "https://les-circumstances-creative-european.trycloudflare.com"
+  ],
   "faucets": [],
   "nativeCurrency": {
-    "name": "pegglecoin",
-    "symbol": "peggle",
+    "name": "ATOM",
+    "symbol": "ATOM",
     "decimals": 18
   },
-  "infoURL": "https://teampeggle.com",
+  "infoURL": "https://atomprotocol.io",
   "shortName": "atom",
   "chainId": 12062,
-  "networkId": 42069
+  "networkId": 12062
 }
