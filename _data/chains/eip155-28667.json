@@ -1,0 +1,29 @@
+{
+  "name": "Atheron Lab",
+  "title": "Atheron Lab (test network)",
+  "chain": "ATON",
+  "icon": "atheronlab",
+  "rpc": [
+    "https://wallet-rpc-lab.aton-chain.com/wallet",
+    "https://rpc-lab.aton-chain.com/public"
+  ],
+  "faucets": [],
+  "nativeCurrency": {
+    "name": "ATHR",
+    "symbol": "ATHR",
+    "decimals": 18
+  },
+  "infoURL": "https://aton-chain.com",
+  "shortName": "aton-lab",
+  "chainId": 28667,
+  "networkId": 28667,
+  "slip44": 1,
+  "explorers": [
+    {
+      "name": "Atheron Lab Explorer",
+      "url": "https://explorer.aton-chain.com/lab",
+      "icon": "atheronlab",
+      "standard": "EIP3091"
+    }
+  ]
+}
