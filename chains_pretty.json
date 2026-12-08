@@ -37896,6 +37896,32 @@
   "networkId": 28282,
   "icon": "tractsafe"
 }, {
+  "name": "Gensyn Testnet",
+  "chain": "Gensyn",
+  "rpc": ["https://rpc.testnet.gensyn.ai"],
+  "faucets": [],
+  "nativeCurrency": {
+    "name": "Ether",
+    "symbol": "ETH",
+    "decimals": 18
+  },
+  "infoURL": "https://gensyn.network/",
+  "shortName": "gensyn-testnet",
+  "chainId": 28482,
+  "networkId": 28482,
+  "icon": "gensyn-testnet",
+  "explorers": [{
+    "name": "Gensyn Testnet Explorer",
+    "url": "https://explorer.testnet.gensyn.ai",
+    "standard": "EIP3091"
+  }],
+  "parent": {
+    "type": "L2",
+    "chain": "eip155-11155111",
+    "bridges": []
+  },
+  "status": "active"
+}, {
   "name": "Vizing Testnet",
   "title": "Vizing Testnet",
   "chain": "Vizing Testnet",
@@ -54550,7 +54576,7 @@
     "standard": "EIP3091"
   }]
 }, {
-  "name": "Gensyn Testnet",
+  "name": "Gensyn Testnet Deprecated",
   "chain": "Gensyn",
   "rpc": ["https://gensyn-testnet.g.alchemy.com/public"],
   "faucets": [],
@@ -54560,7 +54586,7 @@
     "decimals": 18
   },
   "infoURL": "https://gensyn.network/",
-  "shortName": "gensyn-testnet",
+  "shortName": "gensyn-testnet-deprecated",
   "chainId": 685685,
   "networkId": 685685,
   "icon": "gensyn-testnet",
@@ -54574,11 +54600,11 @@
     "chain": "eip155-11155111",
     "bridges": []
   },
-  "status": "active"
+  "status": "deprecated"
 }, {
   "name": "Gensyn Mainnet",
   "chain": "Gensyn",
-  "rpc": ["https://gensyn-mainnet.g.alchemy.com/public"],
+  "rpc": ["https://rpc-gensyn-mainnet.t.conduit.xyz"],
   "faucets": [],
   "nativeCurrency": {
     "name": "Ether",
@@ -54592,7 +54618,7 @@
   "icon": "gensyn",
   "explorers": [{
     "name": "Gensyn Mainnet Explorer",
-    "url": "https://gensyn-mainnet.explorer.alchemy.com",
+    "url": "https://explorer-gensyn-mainnet.t.conduit.xyz",
     "standard": "EIP3091"
   }],
   "parent": {

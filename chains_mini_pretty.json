@@ -22853,6 +22853,19 @@
   "faucets": [],
   "infoURL": "https://tractsafe.com"
 }, {
+  "name": "Gensyn Testnet",
+  "chainId": 28482,
+  "shortName": "gensyn-testnet",
+  "networkId": 28482,
+  "nativeCurrency": {
+    "name": "Ether",
+    "symbol": "ETH",
+    "decimals": 18
+  },
+  "rpc": ["https://rpc.testnet.gensyn.ai"],
+  "faucets": [],
+  "infoURL": "https://gensyn.network/"
+}, {
   "name": "Vizing Testnet",
   "chainId": 28516,
   "shortName": "Vizing-Testnet",
@@ -32707,9 +32720,9 @@
   "faucets": [],
   "infoURL": "https://conwai.net"
 }, {
-  "name": "Gensyn Testnet",
+  "name": "Gensyn Testnet Deprecated",
   "chainId": 685685,
-  "shortName": "gensyn-testnet",
+  "shortName": "gensyn-testnet-deprecated",
   "networkId": 685685,
   "nativeCurrency": {
     "name": "Ether",
@@ -32729,7 +32742,7 @@
     "symbol": "ETH",
     "decimals": 18
   },
-  "rpc": ["https://gensyn-mainnet.g.alchemy.com/public"],
+  "rpc": ["https://rpc-gensyn-mainnet.t.conduit.xyz"],
   "faucets": [],
   "infoURL": "https://gensyn.network/"
 }, {
