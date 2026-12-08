@@ -26428,6 +26428,32 @@
   "faucets": ["https://cheesescan.com/faucet"],
   "infoURL": "https://cheesescan.com"
 }, {
+  "name": "OysBio Chain",
+  "chainId": 69797,
+  "shortName": "oys",
+  "networkId": 69797,
+  "nativeCurrency": {
+    "name": "OysBio",
+    "symbol": "OYS",
+    "decimals": 18
+  },
+  "rpc": ["https://rpc.oys.bio", "wss://rpc.oys.bio/ws"],
+  "faucets": [],
+  "infoURL": "https://oys.bio"
+}, {
+  "name": "OysBio Chain Testnet",
+  "chainId": 69798,
+  "shortName": "oys-test",
+  "networkId": 69798,
+  "nativeCurrency": {
+    "name": "OysBio Test",
+    "symbol": "tOYS",
+    "decimals": 18
+  },
+  "rpc": ["https://testnet-rpc.oys.bio", "wss://testnet-rpc.oys.bio/ws"],
+  "faucets": ["https://app.oys.bio/testnet/faucet"],
+  "infoURL": "https://oys.bio"
+}, {
   "name": "ILITY Testnet",
   "chainId": 69923,
   "shortName": "ilyt",
