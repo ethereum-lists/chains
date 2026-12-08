@@ -9008,6 +9008,19 @@
   "faucets": [],
   "infoURL": "https://chainx.org"
 }, {
+  "name": "Zebvix Mainnet",
+  "chainId": 1502,
+  "shortName": "zxv",
+  "networkId": 1502,
+  "nativeCurrency": {
+    "name": "Zebvix",
+    "symbol": "ZXV",
+    "decimals": 18
+  },
+  "rpc": ["https://rpc.zebvixchain.com/"],
+  "faucets": [],
+  "infoURL": "https://zebvixchain.com/"
+}, {
   "name": "Sherpax Mainnet",
   "chainId": 1506,
   "shortName": "Sherpax",
@@ -9891,6 +9904,19 @@
   "rpc": ["https://layer2.redefi.world"],
   "faucets": [],
   "infoURL": "https://redefi.world"
+}, {
+  "name": "Zebvix Testnet",
+  "chainId": 1902,
+  "shortName": "tzxv",
+  "networkId": 1902,
+  "nativeCurrency": {
+    "name": "Test Zebvix",
+    "symbol": "tZXV",
+    "decimals": 18
+  },
+  "rpc": ["https://rpc-testnet.zebvixchain.com/"],
+  "faucets": [],
+  "infoURL": "https://zebvixchain.com/network/"
 }, {
   "name": "Sports Chain Network",
   "chainId": 1904,

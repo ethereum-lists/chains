@@ -14908,6 +14908,26 @@
     "standard": "none"
   }]
 }, {
+  "name": "Zebvix Mainnet",
+  "chain": "ZXV",
+  "rpc": ["https://rpc.zebvixchain.com/"],
+  "faucets": [],
+  "nativeCurrency": {
+    "name": "Zebvix",
+    "symbol": "ZXV",
+    "decimals": 18
+  },
+  "infoURL": "https://zebvixchain.com/",
+  "shortName": "zxv",
+  "chainId": 1502,
+  "networkId": 1502,
+  "redFlags": ["reusedChainId"],
+  "explorers": [{
+    "name": "Zebvix Scan",
+    "url": "https://scan.zebvixchain.com",
+    "standard": "EIP3091"
+  }]
+}, {
   "name": "Sherpax Mainnet",
   "chain": "Sherpax Mainnet",
   "rpc": ["https://mainnet.sherpax.io/rpc"],
@@ -16441,6 +16461,26 @@
   "explorers": [{
     "name": "ReDeFi Scan",
     "url": "https://scanlayer2.redefi.world",
+    "standard": "EIP3091"
+  }]
+}, {
+  "name": "Zebvix Testnet",
+  "chain": "ZXV",
+  "rpc": ["https://rpc-testnet.zebvixchain.com/"],
+  "faucets": [],
+  "nativeCurrency": {
+    "name": "Test Zebvix",
+    "symbol": "tZXV",
+    "decimals": 18
+  },
+  "infoURL": "https://zebvixchain.com/network/",
+  "shortName": "tzxv",
+  "chainId": 1902,
+  "networkId": 1902,
+  "redFlags": ["reusedChainId"],
+  "explorers": [{
+    "name": "Zebvix Testnet Scan",
+    "url": "https://scan-testnet.zebvixchain.com",
     "standard": "EIP3091"
   }]
 }, {
