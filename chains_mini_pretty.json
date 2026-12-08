@@ -11933,6 +11933,19 @@
   "faucets": ["https://faucet-testnet.hausserver.xyz"],
   "infoURL": "https://www.hausserver.xyz"
 }, {
+  "name": "Bilo",
+  "chainId": 2453,
+  "shortName": "bilo",
+  "networkId": 2453,
+  "nativeCurrency": {
+    "name": "Bilo",
+    "symbol": "BILO",
+    "decimals": 18
+  },
+  "rpc": ["https://rpc.bilo.network"],
+  "faucets": [],
+  "infoURL": "https://explorer.bilo.network/#/hakkinda"
+}, {
   "name": "Hybrid Chain Network Testnet",
   "chainId": 2458,
   "shortName": "thrc",
@@ -13385,7 +13398,7 @@
     "symbol": "ZTPHY",
     "decimals": 18
   },
-  "rpc": ["https://129-221-199-191.sslip.io"],
+  "rpc": ["https://rpc.sawasdeecoin.com", "https://129-221-199-191.sslip.io"],
   "faucets": ["https://app.sawasdeecoin.com/?tab=earn"],
   "infoURL": "https://app.sawasdeecoin.com"
 }, {
