@@ -1,6 +1,7 @@
 {
   "name": "Popcateum Mainnet",
   "chain": "POPCATEUM",
+  "icon": "popcateum",
   "rpc": ["https://dataseed.popcateum.org"],
   "faucets": [],
   "nativeCurrency": {
@@ -14,8 +15,8 @@
   "networkId": 1213,
   "explorers": [
     {
-      "name": "popcateum explorer",
-      "url": "https://explorer.popcateum.org",
+      "name": "Popcatscan",
+      "url": "https://popcatscan.popcateum.org",
       "standard": "none"
     }
   ]
