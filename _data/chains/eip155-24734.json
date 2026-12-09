@@ -11,5 +11,12 @@
   "infoURL": "https://www.mintme.com",
   "shortName": "mintme",
   "chainId": 24734,
-  "networkId": 37480
+  "networkId": 37480,
+  "explorers": [
+    {
+      "name": "MintMe.com Coin Explorer",
+      "url": "https://www.mintme.com/explorer",
+      "standard": "EIP3091"
+    }
+  ]
 }
