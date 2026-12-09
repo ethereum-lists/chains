@@ -18173,6 +18173,19 @@
   "faucets": [],
   "infoURL": "https://www.haven1.org"
 }, {
+  "name": "Bronk Network",
+  "chainId": 8819,
+  "shortName": "bronk",
+  "networkId": 8819,
+  "nativeCurrency": {
+    "name": "Bronk",
+    "symbol": "BRONK",
+    "decimals": 18
+  },
+  "rpc": ["https://rpc.bronkxbank.com"],
+  "faucets": [],
+  "infoURL": "https://bronkxbank.com"
+}, {
   "name": "IOTA EVM",
   "chainId": 8822,
   "shortName": "iotaevm",
