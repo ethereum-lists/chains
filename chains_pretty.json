@@ -46643,6 +46643,31 @@
     "standard": "none"
   }]
 }, {
+  "name": "KuSpin Chain",
+  "chain": "KUSP",
+  "icon": "kuspin",
+  "rpc": ["https://rpc.kuspin.app", "wss://rpc.kuspin.app/ws"],
+  "features": [{
+    "name": "EIP155"
+  }, {
+    "name": "EIP1559"
+  }],
+  "faucets": [],
+  "nativeCurrency": {
+    "name": "KuSpin",
+    "symbol": "KUSP",
+    "decimals": 18
+  },
+  "infoURL": "https://kuspin.app",
+  "shortName": "ksp",
+  "chainId": 88881,
+  "networkId": 88881,
+  "explorers": [{
+    "name": "KuSpin Explorer",
+    "url": "https://explorer.kuspin.app",
+    "standard": "EIP3091"
+  }]
+}, {
   "name": "Chiliz Spicy Testnet",
   "chain": "CHZ",
   "rpc": ["https://spicy-rpc.chiliz.com"],
@@ -46686,6 +46711,31 @@
   }, {
     "name": "chilizscan",
     "url": "https://scan.chiliz.com",
+    "standard": "EIP3091"
+  }]
+}, {
+  "name": "KuSpin Testnet",
+  "chain": "KUSP",
+  "icon": "kuspin",
+  "rpc": ["https://testnet-rpc.kuspin.app", "wss://testnet-rpc.kuspin.app/ws"],
+  "features": [{
+    "name": "EIP155"
+  }, {
+    "name": "EIP1559"
+  }],
+  "faucets": [],
+  "nativeCurrency": {
+    "name": "Test KuSpin",
+    "symbol": "tKUSP",
+    "decimals": 18
+  },
+  "infoURL": "https://kuspin.app",
+  "shortName": "tksp",
+  "chainId": 88889,
+  "networkId": 88889,
+  "explorers": [{
+    "name": "KuSpin Explorer",
+    "url": "https://explorer.kuspin.app",
     "standard": "EIP3091"
   }]
 }, {

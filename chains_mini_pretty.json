@@ -27988,6 +27988,19 @@
   "faucets": ["https://scoville-faucet.chiliz.com"],
   "infoURL": "https://www.chiliz.com/en/chain"
 }, {
+  "name": "KuSpin Chain",
+  "chainId": 88881,
+  "shortName": "ksp",
+  "networkId": 88881,
+  "nativeCurrency": {
+    "name": "KuSpin",
+    "symbol": "KUSP",
+    "decimals": 18
+  },
+  "rpc": ["https://rpc.kuspin.app", "wss://rpc.kuspin.app/ws"],
+  "faucets": [],
+  "infoURL": "https://kuspin.app"
+}, {
   "name": "Chiliz Spicy Testnet",
   "chainId": 88882,
   "shortName": "chzspicy",
@@ -28013,6 +28026,19 @@
   "rpc": ["https://rpc.chiliz.com", "https://rpc.ankr.com/chiliz", "https://chiliz.publicnode.com", "https://rpc.swiftnodes.io/rpc/chiliz?key=${SWIFTNODES_API_KEY}"],
   "faucets": ["https://spicy-faucet.chiliz.com", "https://tatum.io/faucets/chiliz"],
   "infoURL": "https://chiliz.com"
+}, {
+  "name": "KuSpin Testnet",
+  "chainId": 88889,
+  "shortName": "tksp",
+  "networkId": 88889,
+  "nativeCurrency": {
+    "name": "Test KuSpin",
+    "symbol": "tKUSP",
+    "decimals": 18
+  },
+  "rpc": ["https://testnet-rpc.kuspin.app", "wss://testnet-rpc.kuspin.app/ws"],
+  "faucets": [],
+  "infoURL": "https://kuspin.app"
 }, {
   "name": "Unite",
   "chainId": 88899,
