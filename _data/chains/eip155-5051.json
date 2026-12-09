@@ -1,7 +1,7 @@
 {
   "name": "XDC QNet",
   "chain": "XDC",
-  "rpc": ["https://5051.rpc.xone.sh"],
+  "rpc": ["https://5051.xone.sh", "https://5051.qcrpc.xone.sh"],
   "faucets": [],
   "nativeCurrency": {
     "name": "XinFin",
