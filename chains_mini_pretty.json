@@ -5754,7 +5754,7 @@
     "symbol": "TEL",
     "decimals": 18
   },
-  "rpc": [],
+  "rpc": ["https://rpc.telcoin.network"],
   "faucets": [],
   "infoURL": "https://telcoin.network"
 }, {
@@ -14571,6 +14571,19 @@
   "rpc": ["https://babel-api.testnet.iotex.io"],
   "faucets": ["https://faucet.iotex.io/"],
   "infoURL": "https://iotex.io"
+}, {
+  "name": "IoTeX BunkerNet",
+  "chainId": 4691,
+  "shortName": "iotex-bunkernet",
+  "networkId": 4691,
+  "nativeCurrency": {
+    "name": "IoTeX",
+    "symbol": "IOTX",
+    "decimals": 18
+  },
+  "rpc": [],
+  "faucets": [],
+  "infoURL": "https://github.com/iotexproject/iips/pull/95"
 }, {
   "name": "DAGREX Mainnet",
   "chainId": 4747,
