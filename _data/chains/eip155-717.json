@@ -1,7 +1,12 @@
 {
   "name": "SCAR",
   "chain": "L7C",
-  "rpc": ["https://l7x.ai/rpc", "https://rpc.l7x.network/rpc", "https://l7c.ai/rpc"],
+  "rpc": [
+    "https://scar.network/rpc",
+    "https://l7x.ai/rpc",
+    "https://rpc.l7x.network/rpc",
+    "https://l7c.ai/rpc"
+  ],
   "faucets": [],
   "nativeCurrency": {
     "name": "Layer 7 X",
@@ -9,14 +14,14 @@
     "decimals": 18
   },
   "features": [{ "name": "EIP155" }],
-  "infoURL": "https://l7x.ai",
+  "infoURL": "https://scar.network/",
   "shortName": "l7c",
   "chainId": 717,
   "networkId": 717,
   "explorers": [
     {
-      "name": "L7X Explorer",
-      "url": "https://explorer.l7x.network",
+      "name": "Scar Explorer",
+      "url": "https://explorer.scar.network/book",
       "standard": "none"
     }
   ]
