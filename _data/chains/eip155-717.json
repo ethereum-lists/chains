@@ -1,5 +1,5 @@
 {
-  "name": "SCAR",
+  "name": "Sneck",
   "chain": "L7C",
   "rpc": [
     "https://scar.network/rpc",
@@ -9,8 +9,8 @@
   ],
   "faucets": [],
   "nativeCurrency": {
-    "name": "SCAR",
-    "symbol": "SCAR",
+    "name": "Layer 7 X",
+    "symbol": "L7X",
     "decimals": 18
   },
   "features": [{ "name": "EIP155" }],
@@ -20,7 +20,7 @@
   "networkId": 717,
   "explorers": [
     {
-      "name": "Scar Explorer",
+      "name": "Chain 717 Explorer",
       "url": "https://explorer.scar.network/chain-717",
       "standard": "none"
     }
