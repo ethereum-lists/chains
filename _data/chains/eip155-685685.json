@@ -1,5 +1,5 @@
 {
-  "name": "Gensyn Testnet",
+  "name": "Gensyn Testnet Deprecated",
   "chain": "Gensyn",
   "rpc": ["https://gensyn-testnet.g.alchemy.com/public"],
   "faucets": [],
@@ -9,7 +9,7 @@
     "decimals": 18
   },
   "infoURL": "https://gensyn.network/",
-  "shortName": "gensyn-testnet",
+  "shortName": "gensyn-testnet-deprecated",
   "chainId": 685685,
   "networkId": 685685,
   "icon": "gensyn-testnet",
@@ -25,5 +25,5 @@
     "chain": "eip155-11155111",
     "bridges": []
   },
-  "status": "active"
+  "status": "deprecated"
 }
