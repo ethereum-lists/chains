@@ -1,0 +1,31 @@
+{
+  "name": "Droox Chain",
+  "chain": "DROOX",
+  "icon": "droox",
+  "rpc": [
+    "https://rpc.droox.app",
+    "wss://ws.droox.app"
+  ],
+  "faucets": [],
+  "nativeCurrency": {
+    "name": "Droox Coin",
+    "symbol": "DROOX",
+    "decimals": 18
+  },
+  "features": [
+    { "name": "EIP155" },
+    { "name": "EIP1559" }
+  ],
+  "infoURL": "https://droox.app",
+  "shortName": "droox",
+  "chainId": 888999,
+  "networkId": 888999,
+  "explorers": [
+    {
+      "name": "DrooxScan",
+      "url": "https://scan.droox.app",
+      "icon": "droox",
+      "standard": "EIP3091"
+    }
+  ]
+}
