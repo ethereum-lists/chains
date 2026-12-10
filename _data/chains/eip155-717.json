@@ -1,12 +1,7 @@
 {
   "name": "Sneck",
   "chain": "L7C",
-  "rpc": [
-    "https://scar.network/rpc",
-    "https://l7x.ai/rpc",
-    "https://rpc.l7x.network/rpc",
-    "https://l7c.ai/rpc"
-  ],
+  "rpc": ["https://scar.network/rpc/sneck", "https://l7x.ai/rpc"],
   "faucets": [],
   "nativeCurrency": {
     "name": "Layer 7 X",
@@ -14,7 +9,7 @@
     "decimals": 18
   },
   "features": [{ "name": "EIP155" }],
-  "infoURL": "https://scar.network/",
+  "infoURL": "https://explorer.scar.network/chain-717",
   "shortName": "l7c",
   "chainId": 717,
   "networkId": 717,
