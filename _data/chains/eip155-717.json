@@ -1,22 +1,23 @@
 {
-  "name": "L7C",
+  "name": "Chain 717 Archive",
   "chain": "L7C",
-  "rpc": ["https://l7c.ai/rpc"],
+  "status": "deprecated",
+  "rpc": ["https://scar.network/rpc/sneck", "https://l7x.ai/rpc"],
   "faucets": [],
   "nativeCurrency": {
-    "name": "L7C",
-    "symbol": "L7C",
+    "name": "Layer 7 X",
+    "symbol": "L7X",
     "decimals": 18
   },
   "features": [{ "name": "EIP155" }],
-  "infoURL": "https://l7c.ai",
+  "infoURL": "https://explorer.scar.network/chain-717",
   "shortName": "l7c",
   "chainId": 717,
   "networkId": 717,
   "explorers": [
     {
-      "name": "L7C",
-      "url": "https://l7c.ai",
+      "name": "Chain 717 Explorer",
+      "url": "https://explorer.scar.network/chain-717",
       "standard": "none"
     }
   ]
