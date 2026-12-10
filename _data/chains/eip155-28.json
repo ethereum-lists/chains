@@ -1,8 +1,8 @@
 {
   "name": "SCAR",
   "chain": "SCAR",
-  "status": "incubating",
-  "rpc": [],
+  "status": "active",
+  "rpc": ["https://scar.network/rpc", "https://rpc.scar.network/"],
   "faucets": [],
   "nativeCurrency": {
     "name": "SCAR",
@@ -14,5 +14,12 @@
   "shortName": "scar",
   "chainId": 28,
   "networkId": 28,
-  "redFlags": ["reusedChainId"]
+  "redFlags": ["reusedChainId"],
+  "explorers": [
+    {
+      "name": "Scar Explorer",
+      "url": "https://explorer.scar.network/chain-28",
+      "standard": "none"
+    }
+  ]
 }
