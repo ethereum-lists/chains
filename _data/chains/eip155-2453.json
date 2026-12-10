@@ -1,0 +1,32 @@
+{
+  "name": "Bilo",
+  "chain": "BILO",
+  "icon": "bilo",
+  "rpc": ["https://rpc.bilo.network"],
+  "faucets": [],
+  "nativeCurrency": {
+    "name": "Bilo",
+    "symbol": "BILO",
+    "decimals": 18
+  },
+  "features": [
+    {
+      "name": "EIP155"
+    },
+    {
+      "name": "EIP1559"
+    }
+  ],
+  "infoURL": "https://explorer.bilo.network/#/hakkinda",
+  "shortName": "bilo",
+  "chainId": 2453,
+  "networkId": 2453,
+  "explorers": [
+    {
+      "name": "Bilo Explorer",
+      "url": "https://explorer.bilo.network",
+      "icon": "bilo",
+      "standard": "EIP3091"
+    }
+  ]
+}

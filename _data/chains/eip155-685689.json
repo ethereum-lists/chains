@@ -1,7 +1,7 @@
 {
   "name": "Gensyn Mainnet",
   "chain": "Gensyn",
-  "rpc": ["https://gensyn-mainnet.g.alchemy.com/public"],
+  "rpc": ["https://rpc-gensyn-mainnet.t.conduit.xyz"],
   "faucets": [],
   "nativeCurrency": {
     "name": "Ether",
@@ -16,7 +16,7 @@
   "explorers": [
     {
       "name": "Gensyn Mainnet Explorer",
-      "url": "https://gensyn-mainnet.explorer.alchemy.com",
+      "url": "https://explorer-gensyn-mainnet.t.conduit.xyz",
       "standard": "EIP3091"
     }
   ],
