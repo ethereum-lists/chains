@@ -12,7 +12,8 @@
   "rpc": [
     "https://forno.celo.org",
     "wss://forno.celo.org/ws",
-    "https://celo-rpc.blockreq.com/v1/rpc/public"
+    "https://celo-rpc.blockreq.com/v1/rpc/public",
+    "https://rpc.swiftnodes.io/rpc/celo?key=${SWIFTNODES_API_KEY}"
   ],
   "faucets": [],
   "infoURL": "https://docs.celo.org/",
@@ -30,6 +31,11 @@
     {
       "name": "blockscout",
       "url": "https://celo.blockscout.com",
+      "standard": "EIP3091"
+    },
+    {
+      "name": "Codex Scan",
+      "url": "https://scan.codex.io/celo",
       "standard": "EIP3091"
     }
   ]

@@ -1,0 +1,23 @@
+{
+  "name": "Zebvix Testnet",
+  "chain": "ZXV",
+  "rpc": ["https://rpc-testnet.zebvixchain.com/"],
+  "faucets": [],
+  "nativeCurrency": {
+    "name": "Test Zebvix",
+    "symbol": "tZXV",
+    "decimals": 18
+  },
+  "infoURL": "https://zebvixchain.com/network/",
+  "shortName": "tzxv",
+  "chainId": 1902,
+  "networkId": 1902,
+  "redFlags": ["reusedChainId"],
+  "explorers": [
+    {
+      "name": "Zebvix Testnet Scan",
+      "url": "https://scan-testnet.zebvixchain.com",
+      "standard": "EIP3091"
+    }
+  ]
+}

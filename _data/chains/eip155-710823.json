@@ -1,0 +1,24 @@
+{
+  "name": "PYRAX Forge",
+  "chain": "PYRAX",
+  "icon": "pyrax",
+  "rpc": ["https://forge-rpc.pyrax.org"],
+  "faucets": ["https://pyrax-forge.faucet.pyrax.org"],
+  "nativeCurrency": {
+    "name": "PYRAX",
+    "symbol": "PYRX",
+    "decimals": 18
+  },
+  "infoURL": "https://pyrax.org",
+  "shortName": "pyrax-forge",
+  "chainId": 710823,
+  "networkId": 710823,
+  "slip44": 1,
+  "explorers": [
+    {
+      "name": "PYRAX Explorer",
+      "url": "https://pyrax-forge.explorer.pyrax.org",
+      "standard": "EIP3091"
+    }
+  ]
+}
