@@ -2,29 +2,19 @@
   "name": "BitAI Testnet",
   "title": "BitAI Testnet",
   "chain": "BAI",
-  "rpc": [
-    "https://node.bitai.one",
-    "https://node2.bitai.one",
-    "https://node3.bitai.one",
-    "https://node4.bitai.one"
-  ],
+  "rpc": [],
   "faucets": [],
   "nativeCurrency": {
     "name": "BitAI",
     "symbol": "BAI",
     "decimals": 18
   },
-  "infoURL": "https://explorer.bitai.one",
+  "infoURL": "https://github.com/bitai-hub/bitai-hub",
   "shortName": "bai",
   "chainId": 2125,
   "networkId": 2125,
   "icon": "bitai",
-  "explorers": [
-    {
-      "name": "BitAI Explorer",
-      "url": "https://explorer.bitai.one",
-      "standard": "none"
-    }
-  ],
-  "testnet": true
+  "explorers": [],
+  "testnet": true,
+  "status": "incubating"
 }
