@@ -21,8 +21,14 @@
   "slip44": 1,
   "explorers": [
     {
-      "name": "telscan",
-      "url": "https://telscan.io",
+      "name": "telscan.io",
+      "url": "https://adiri.telscan.io",
+      "icon": "telcoin",
+      "standard": "EIP3091"
+    },
+    {
+      "name": "telscan.xyz",
+      "url": "https://adiri.telscan.xyz",
       "icon": "telcoin",
       "standard": "EIP3091"
     }

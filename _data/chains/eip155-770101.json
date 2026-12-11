@@ -1,14 +1,14 @@
 {
-  "name": "Ostia DevNet",
+  "name": "Ostia TestNet",
   "chain": "Ostia",
-  "rpc": ["https://ostia.devnet.romeprotocol.xyz/rpc"],
-  "faucets": ["https://ostia.devnet.romeprotocol.xyz/faucet"],
+  "rpc": ["https://ostia.testnet.romeprotocol.xyz/rpc"],
+  "faucets": ["https://ostia.testnet.romeprotocol.xyz/faucet"],
   "nativeCurrency": {
     "name": "Test ROME",
     "symbol": "tROME",
     "decimals": 18
   },
-  "infoURL": "https://docs.rome.builders/canton-zk-evm",
+  "infoURL": "https://docs.rome.builders/canton-zk-evm/testnet",
   "shortName": "ostia-devnet",
   "chainId": 770101,
   "networkId": 770101,
@@ -17,8 +17,8 @@
   "status": "incubating",
   "explorers": [
     {
-      "name": "Ostia DevNet explorer",
-      "url": "https://ostia.devnet.romeprotocol.xyz",
+      "name": "Ostia TestNet explorer",
+      "url": "https://ostia.testnet.romeprotocol.xyz",
       "icon": "rome",
       "standard": "EIP3091"
     }
