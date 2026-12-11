@@ -9,7 +9,7 @@
     "symbol": "SCAR",
     "decimals": 18
   },
-  "features": [{ "name": "EIP155" }],
+  "features": [{ "name": "EIP155" }, { "name": "EIP1559" }],
   "infoURL": "https://scar.network/",
   "shortName": "scar",
   "chainId": 28,
