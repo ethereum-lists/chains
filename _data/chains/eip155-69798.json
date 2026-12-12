@@ -13,12 +13,14 @@
   "shortName": "oys-test",
   "chainId": 69798,
   "networkId": 69798,
+  "icon": "oysbio",
   "slip44": 1,
   "status": "active",
   "explorers": [
     {
       "name": "OysBio Testnet Explorer",
       "url": "https://explorer-testnet.oys.bio",
+      "icon": "oysbio",
       "standard": "EIP3091"
     }
   ]
