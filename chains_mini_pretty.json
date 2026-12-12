@@ -16613,6 +16613,19 @@
   "faucets": [],
   "infoURL": "https://nibiru.fi"
 }, {
+  "name": "Quantum Solution Coin Mainnet",
+  "chainId": 7217,
+  "shortName": "qsc",
+  "networkId": 7217,
+  "nativeCurrency": {
+    "name": "Quantum Solution Coin",
+    "symbol": "QSC",
+    "decimals": 18
+  },
+  "rpc": ["https://quantum-solution-coin-explorer.webmaster-bc8.workers.dev/rpc/mainnet"],
+  "faucets": [],
+  "infoURL": "https://quantum-solution-coin-explorer.webmaster-bc8.workers.dev"
+}, {
   "name": "Nibiru devnet-3",
   "chainId": 7222,
   "shortName": "nibiru-devnet-3",
@@ -25180,6 +25193,19 @@
   "faucets": [],
   "infoURL": "https://www.erbie.io"
 }, {
+  "name": "FrostBit",
+  "chainId": 51025,
+  "shortName": "frostbit",
+  "networkId": 51025,
+  "nativeCurrency": {
+    "name": "FrostBit",
+    "symbol": "FB",
+    "decimals": 18
+  },
+  "rpc": ["https://frostbit.io/rpc"],
+  "faucets": [],
+  "infoURL": "https://frostbit.io"
+}, {
   "name": "Lumoz Testnet Alpha",
   "chainId": 51178,
   "shortName": "Lumoz-Testnet",
@@ -33357,6 +33383,19 @@
   "faucets": ["https://www.syrax.global/faucet.html"],
   "infoURL": "https://www.syrax.global"
 }, {
+  "name": "Lemniscate Mainnet",
+  "chainId": 800000,
+  "shortName": "lmns",
+  "networkId": 800000,
+  "nativeCurrency": {
+    "name": "Lemniscate",
+    "symbol": "LMNS",
+    "decimals": 18
+  },
+  "rpc": [],
+  "faucets": [],
+  "infoURL": "https://lemniscate.network"
+}, {
   "name": "OctaSpace",
   "chainId": 800001,
   "shortName": "octa",
@@ -33369,6 +33408,19 @@
   "rpc": ["https://rpc.octa.space", "wss://rpc.octa.space"],
   "faucets": [],
   "infoURL": "https://octa.space"
+}, {
+  "name": "Lemniscate Testnet",
+  "chainId": 800008,
+  "shortName": "lmns-testnet",
+  "networkId": 800008,
+  "nativeCurrency": {
+    "name": "Lemniscate Testnet",
+    "symbol": "tLMNS",
+    "decimals": 18
+  },
+  "rpc": [],
+  "faucets": [],
+  "infoURL": "https://lemniscate.network"
 }, {
   "name": "Ethpar Testnet",
   "chainId": 806582,
@@ -34253,6 +34305,19 @@
   "rpc": ["https://albireo-rpc.playfi.ai"],
   "faucets": [],
   "infoURL": "https://www.playfi.ai/"
+}, {
+  "name": "Qedem",
+  "chainId": 1618033,
+  "shortName": "qdm",
+  "networkId": 1618033,
+  "nativeCurrency": {
+    "name": "Qedem",
+    "symbol": "QDM",
+    "decimals": 18
+  },
+  "rpc": [],
+  "faucets": [],
+  "infoURL": "https://qedem.org"
 }, {
   "name": "Xterio Testnet",
   "chainId": 1637450,

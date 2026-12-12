@@ -27708,6 +27708,25 @@
   "icon": "nibiru",
   "explorers": []
 }, {
+  "name": "Quantum Solution Coin Mainnet",
+  "chain": "QSC",
+  "rpc": ["https://quantum-solution-coin-explorer.webmaster-bc8.workers.dev/rpc/mainnet"],
+  "faucets": [],
+  "nativeCurrency": {
+    "name": "Quantum Solution Coin",
+    "symbol": "QSC",
+    "decimals": 18
+  },
+  "infoURL": "https://quantum-solution-coin-explorer.webmaster-bc8.workers.dev",
+  "shortName": "qsc",
+  "chainId": 7217,
+  "networkId": 7217,
+  "explorers": [{
+    "name": "Quantum Solution Coin Explorer",
+    "url": "https://quantum-solution-coin-explorer.webmaster-bc8.workers.dev",
+    "standard": "none"
+  }]
+}, {
   "name": "Nibiru devnet-3",
   "chain": "Nibiru",
   "rpc": ["https://evm-rpc.devnet-3.nibiru.fi"],
@@ -41925,6 +41944,26 @@
     "icon": "erbie"
   }]
 }, {
+  "name": "FrostBit",
+  "title": "FrostBit Mainnet",
+  "chain": "FB",
+  "rpc": ["https://frostbit.io/rpc"],
+  "faucets": [],
+  "nativeCurrency": {
+    "name": "FrostBit",
+    "symbol": "FB",
+    "decimals": 18
+  },
+  "infoURL": "https://frostbit.io",
+  "shortName": "frostbit",
+  "chainId": 51025,
+  "networkId": 51025,
+  "explorers": [{
+    "name": "FrostBit Explorer",
+    "url": "https://frostbit.io",
+    "standard": "none"
+  }]
+}, {
   "name": "Lumoz Testnet Alpha",
   "chain": "ETH",
   "rpc": ["https://alpha-us-http-geth.lumoz.org", "https://alpha-hk-http-geth.lumoz.org"],
@@ -55697,6 +55736,21 @@
   },
   "status": "active"
 }, {
+  "name": "Lemniscate Mainnet",
+  "chain": "LMNS",
+  "icon": "lemniscate",
+  "rpc": [],
+  "faucets": [],
+  "nativeCurrency": {
+    "name": "Lemniscate",
+    "symbol": "LMNS",
+    "decimals": 18
+  },
+  "infoURL": "https://lemniscate.network",
+  "shortName": "lmns",
+  "chainId": 800000,
+  "networkId": 800000
+}, {
   "name": "OctaSpace",
   "chain": "OCTA",
   "rpc": ["https://rpc.octa.space", "wss://rpc.octa.space"],
@@ -55717,6 +55771,22 @@
     "icon": "blockscout",
     "standard": "EIP3091"
   }]
+}, {
+  "name": "Lemniscate Testnet",
+  "chain": "LMNS",
+  "icon": "lemniscate",
+  "rpc": [],
+  "faucets": [],
+  "nativeCurrency": {
+    "name": "Lemniscate Testnet",
+    "symbol": "tLMNS",
+    "decimals": 18
+  },
+  "infoURL": "https://lemniscate.network",
+  "shortName": "lmns-testnet",
+  "chainId": 800008,
+  "networkId": 800008,
+  "status": "incubating"
 }, {
   "name": "Ethpar Testnet",
   "chain": "ETP",
@@ -57254,6 +57324,21 @@
       "url": "https://portal.playfi.ai/bridge"
     }]
   }
+}, {
+  "name": "Qedem",
+  "chain": "QDM",
+  "rpc": [],
+  "faucets": [],
+  "nativeCurrency": {
+    "name": "Qedem",
+    "symbol": "QDM",
+    "decimals": 18
+  },
+  "infoURL": "https://qedem.org",
+  "shortName": "qdm",
+  "chainId": 1618033,
+  "networkId": 1618033,
+  "status": "incubating"
 }, {
   "name": "Xterio Testnet",
   "chain": "Xterio Testnet",
