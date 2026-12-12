@@ -1,23 +1,23 @@
 {
-  "name": "C4EI",
-  "chain": "C4EI",
-  "rpc": ["https://rpc.c4ei.net"],
-  "faucets": ["https://play.google.com/store/apps/details?id=net.c4ei.fps2"],
+  "name": "IEUM Chain",
+  "chain": "IEUM",
+  "rpc": ["https://irpc.aah.name"],
+  "faucets": [],
   "nativeCurrency": {
-    "name": "C4EI",
-    "symbol": "C4EI",
+    "name": "IEUM",
+    "symbol": "IEUM",
     "decimals": 18
   },
-  "infoURL": "https://c4ei.net",
+  "infoURL": "https://iem.aah.name",
   "shortName": "c4ei",
   "chainId": 21004,
   "networkId": 21004,
+  "redFlags": ["reusedChainId"],
   "explorers": [
     {
-      "name": "C4EI sirato",
-      "url": "https://exp.c4ei.net",
-      "icon": "c4ei",
-      "standard": "none"
+      "name": "IEUM Explorer",
+      "url": "https://iem.aah.name",
+      "standard": "EIP3091"
     }
   ]
 }
