@@ -13,11 +13,13 @@
   "shortName": "oys",
   "chainId": 69797,
   "networkId": 69797,
+  "icon": "oysbio",
   "status": "active",
   "explorers": [
     {
       "name": "OysBio Explorer",
       "url": "https://explorer.oys.bio",
+      "icon": "oysbio",
       "standard": "EIP3091"
     }
   ]
