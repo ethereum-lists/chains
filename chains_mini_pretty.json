@@ -30744,6 +30744,19 @@
   "faucets": [],
   "infoURL": "https://bloclabs.io"
 }, {
+  "name": "blocLabs Network",
+  "chainId": 202612,
+  "shortName": "bloclabs",
+  "networkId": 202612,
+  "nativeCurrency": {
+    "name": "blocLabs Gas",
+    "symbol": "bGAS",
+    "decimals": 18
+  },
+  "rpc": ["https://rpc.bloclabs.io"],
+  "faucets": [],
+  "infoURL": "https://bloclabs.io"
+}, {
   "name": "Jellie",
   "chainId": 202624,
   "shortName": "twl-jellie",
