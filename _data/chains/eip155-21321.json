@@ -1,0 +1,25 @@
+{
+  "name": "Caelestium Mainnet",
+  "chain": "CAEL",
+  "rpc": [
+    "https://rpc.caelestium.homes"
+  ],
+  "faucets": [],
+  "nativeCurrency": {
+    "name": "Caelestium",
+    "symbol": "CAEL",
+    "decimals": 18
+  },
+  "features": [
+    {
+      "name": "EIP155"
+    },
+    {
+      "name": "EIP1559"
+    }
+  ],
+  "infoURL": "https://caelestium.homes",
+  "shortName": "cael",
+  "chainId": 21321,
+  "networkId": 21321
+}
