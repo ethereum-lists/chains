@@ -6334,7 +6334,7 @@
   "name": "VirBiCoin",
   "chain": "VBC",
   "rpc": ["https://rpc.virbicoin.com"],
-  "faucets": [],
+  "faucets": ["https://pool.virbicoin.com/faucet"],
   "nativeCurrency": {
     "name": "VBC",
     "symbol": "VBC",
@@ -21476,6 +21476,28 @@
     "name": "Irys Mainnet Beta Explorer",
     "url": "https://evm-explorer.irys.xyz",
     "icon": "irys",
+    "standard": "EIP3091"
+  }]
+}, {
+  "name": "VirBiCoin Testnet",
+  "chain": "VBC",
+  "rpc": ["https://testnet.virbicoin.com/rpc"],
+  "faucets": ["https://testnet.virbicoin.com/faucet"],
+  "nativeCurrency": {
+    "name": "Test VBC",
+    "symbol": "tVBC",
+    "decimals": 18
+  },
+  "infoURL": "https://www.virbicoin.com",
+  "shortName": "tvbc",
+  "chainId": 3290,
+  "networkId": 3290,
+  "slip44": 1,
+  "icon": "vbc",
+  "explorers": [{
+    "name": "VirBiCoin Testnet Explorer",
+    "url": "https://testnet.virbicoin.com",
+    "icon": "vbc",
     "standard": "EIP3091"
   }]
 }, {

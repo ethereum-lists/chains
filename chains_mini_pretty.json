@@ -3831,7 +3831,7 @@
     "decimals": 18
   },
   "rpc": ["https://rpc.virbicoin.com"],
-  "faucets": [],
+  "faucets": ["https://pool.virbicoin.com/faucet"],
   "infoURL": "https://www.virbicoin.com"
 }, {
   "name": "Telos zkEVM Testnet",
@@ -12946,6 +12946,19 @@
   "rpc": ["https://mainnet-beta-rpc.irys.xyz/v1/execution-rpc", "https://mainnet-beta-rpc-2.irys.xyz/v1/execution-rpc"],
   "faucets": [],
   "infoURL": "https://irys.xyz"
+}, {
+  "name": "VirBiCoin Testnet",
+  "chainId": 3290,
+  "shortName": "tvbc",
+  "networkId": 3290,
+  "nativeCurrency": {
+    "name": "Test VBC",
+    "symbol": "tVBC",
+    "decimals": 18
+  },
+  "rpc": ["https://testnet.virbicoin.com/rpc"],
+  "faucets": ["https://testnet.virbicoin.com/faucet"],
+  "infoURL": "https://www.virbicoin.com"
 }, {
   "name": "Realio Testnet",
   "chainId": 3300,
