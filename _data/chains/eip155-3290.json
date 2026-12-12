@@ -1,0 +1,25 @@
+{
+  "name": "VirBiCoin Testnet",
+  "chain": "VBC",
+  "rpc": ["https://testnet.virbicoin.com/rpc"],
+  "faucets": ["https://testnet.virbicoin.com/faucet"],
+  "nativeCurrency": {
+    "name": "Test VBC",
+    "symbol": "tVBC",
+    "decimals": 18
+  },
+  "infoURL": "https://www.virbicoin.com",
+  "shortName": "tvbc",
+  "chainId": 3290,
+  "networkId": 3290,
+  "slip44": 1,
+  "icon": "vbc",
+  "explorers": [
+    {
+      "name": "VirBiCoin Testnet Explorer",
+      "url": "https://testnet.virbicoin.com",
+      "icon": "vbc",
+      "standard": "EIP3091"
+    }
+  ]
+}
