@@ -1,0 +1,17 @@
+{
+  "name": "Zakarun Mainnet",
+  "chain": "ZAKR",
+  "status": "incubating",
+  "rpc": [],
+  "faucets": [],
+  "nativeCurrency": {
+    "name": "Zakarun",
+    "symbol": "ZAKR",
+    "decimals": 18
+  },
+  "features": [{ "name": "EIP155" }, { "name": "EIP1559" }],
+  "infoURL": "https://github.com/MacroHarry/zakarun",
+  "shortName": "zakr",
+  "chainId": 7707,
+  "networkId": 7707
+}
