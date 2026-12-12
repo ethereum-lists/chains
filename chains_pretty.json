@@ -62630,6 +62630,28 @@
   }],
   "icon": "itani"
 }, {
+  "name": "KDAR Network",
+  "chain": "KDAR",
+  "rpc": ["https://rpc.kdartechnologies.io"],
+  "faucets": [],
+  "nativeCurrency": {
+    "name": "KDAR Gold",
+    "symbol": "KDARG",
+    "decimals": 18
+  },
+  "features": [{
+    "name": "EIP155"
+  }],
+  "infoURL": "https://kdartechnologies.io",
+  "shortName": "kdar",
+  "chainId": 1262764370,
+  "networkId": 1262764370,
+  "explorers": [{
+    "name": "KDAR Network Explorer",
+    "url": "https://scan.kdartechnologies.io",
+    "standard": "EIP3091"
+  }]
+}, {
   "name": "HUMAN Protocol",
   "title": "HUMAN Protocol",
   "chain": "wan-red-ain",

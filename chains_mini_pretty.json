@@ -37439,6 +37439,19 @@
   "faucets": [],
   "infoURL": "https://www.itaninetworkchain.com"
 }, {
+  "name": "KDAR Network",
+  "chainId": 1262764370,
+  "shortName": "kdar",
+  "networkId": 1262764370,
+  "nativeCurrency": {
+    "name": "KDAR Gold",
+    "symbol": "KDARG",
+    "decimals": 18
+  },
+  "rpc": ["https://rpc.kdartechnologies.io"],
+  "faucets": [],
+  "infoURL": "https://kdartechnologies.io"
+}, {
   "name": "HUMAN Protocol",
   "chainId": 1273227453,
   "shortName": "human-mainnet",
