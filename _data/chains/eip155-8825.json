@@ -14,5 +14,12 @@
   "infoURL": "https://quantvestrix.io",
   "shortName": "qvtx",
   "chainId": 8825,
-  "networkId": 8825
+  "networkId": 8825,
+  "explorers": [
+    {
+      "name": "QVTX Scan",
+      "url": "https://rpc.quantvestrix.io/_scan/8825",
+      "standard": "EIP3091"
+    }
+  ]
 }
