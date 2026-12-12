@@ -33981,6 +33981,19 @@
   "faucets": [],
   "infoURL": "https://stablecoin.nagafintech.com/#/app/home"
 }, {
+  "name": "MyRx PQC Testnet",
+  "chainId": 1024087,
+  "shortName": "myrxpqt",
+  "networkId": 1024087,
+  "nativeCurrency": {
+    "name": "MyRx PQC Test Token",
+    "symbol": "tMRXPQ",
+    "decimals": 18
+  },
+  "rpc": ["https://pqc-testnet-rpc.myrxwallet.io"],
+  "faucets": ["https://faucet-testnet.myrxwallet.io"],
+  "infoURL": "https://myrxwallet.io"
+}, {
   "name": "Netmind Chain Testnet",
   "chainId": 1100789,
   "shortName": "nmtTest",
@@ -36762,6 +36775,19 @@
   "rpc": ["https://mainnet.gather.network"],
   "faucets": [],
   "infoURL": "https://gather.network"
+}, {
+  "name": "MyRx PQC Mainnet",
+  "chainId": 203204205,
+  "shortName": "myrxpq",
+  "networkId": 203204205,
+  "nativeCurrency": {
+    "name": "MyRx PQC Token",
+    "symbol": "MRXPQ",
+    "decimals": 18
+  },
+  "rpc": ["https://pqc-rpc.myrxwallet.io"],
+  "faucets": [],
+  "infoURL": "https://myrxwallet.io"
 }, {
   "name": "Kanazawa",
   "chainId": 222000222,

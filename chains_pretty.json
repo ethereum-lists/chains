@@ -56793,6 +56793,21 @@
     "standard": "EIP3091"
   }]
 }, {
+  "name": "MyRx PQC Testnet",
+  "chain": "MRXPQT",
+  "rpc": ["https://pqc-testnet-rpc.myrxwallet.io"],
+  "faucets": ["https://faucet-testnet.myrxwallet.io"],
+  "nativeCurrency": {
+    "name": "MyRx PQC Test Token",
+    "symbol": "tMRXPQ",
+    "decimals": 18
+  },
+  "infoURL": "https://myrxwallet.io",
+  "shortName": "myrxpqt",
+  "chainId": 1024087,
+  "networkId": 1024087,
+  "explorers": []
+}, {
   "name": "Netmind Chain Testnet",
   "title": "NetMind Chain Testnet",
   "chain": "NetMind",
@@ -61513,6 +61528,21 @@
     "icon": "gather",
     "standard": "none"
   }]
+}, {
+  "name": "MyRx PQC Mainnet",
+  "chain": "MRXPQ",
+  "rpc": ["https://pqc-rpc.myrxwallet.io"],
+  "faucets": [],
+  "nativeCurrency": {
+    "name": "MyRx PQC Token",
+    "symbol": "MRXPQ",
+    "decimals": 18
+  },
+  "infoURL": "https://myrxwallet.io",
+  "shortName": "myrxpq",
+  "chainId": 203204205,
+  "networkId": 203204205,
+  "explorers": []
 }, {
   "name": "Kanazawa",
   "title": "Meld Testnet Kanazawa",
