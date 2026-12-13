@@ -8,6 +8,7 @@
     "https://sonic.drpc.org",
     "wss://sonic.drpc.org",
     "https://sonic-rpc.blockreq.com/v1/rpc/public",
+    "https://rpc.swiftnodes.io/rpc/sonic?key=${SWIFTNODES_API_KEY}",
     "https://api.blockvectra.com/v1/sonic_mainnet/public"
   ],
   "faucets": [],
@@ -34,6 +35,11 @@
       "url": "https://explorer.soniclabs.com",
       "icon": "sonic",
       "standard": "none"
+    },
+    {
+      "name": "Codex Scan",
+      "url": "https://scan.codex.io/sonic",
+      "standard": "EIP3091"
     }
   ]
 }

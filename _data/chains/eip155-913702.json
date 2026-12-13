@@ -1,0 +1,24 @@
+{
+  "name": "FORTYX Network",
+  "chain": "FYX",
+  "rpc": [
+    "https://fortyx-dashboard.zerolayer-tools-01.workers.dev/api/evm/rpc"
+  ],
+  "faucets": ["https://fortyx-dashboard.zerolayer-tools-01.workers.dev"],
+  "nativeCurrency": {
+    "name": "FYX",
+    "symbol": "FYX",
+    "decimals": 18
+  },
+  "infoURL": "https://fortyx-dashboard.zerolayer-tools-01.workers.dev",
+  "shortName": "fortyx",
+  "chainId": 913702,
+  "networkId": 913702,
+  "explorers": [
+    {
+      "name": "FORTYX Explorer",
+      "url": "https://fortyx-explorer.zerolayer-tools-01.workers.dev",
+      "standard": "none"
+    }
+  ]
+}
