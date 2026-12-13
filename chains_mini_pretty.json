@@ -6560,7 +6560,7 @@
     "symbol": "HAUST",
     "decimals": 18
   },
-  "rpc": ["https://haust-network-rpc.eu-north-2.gateway.fm"],
+  "rpc": [],
   "faucets": [],
   "infoURL": "https://haust.network/"
 }, {
@@ -13597,6 +13597,19 @@
   "faucets": [],
   "infoURL": "https://www.favoscan.com"
 }, {
+  "name": "Haust Network",
+  "chainId": 3864,
+  "shortName": "haust-network",
+  "networkId": 3864,
+  "nativeCurrency": {
+    "name": "Haust",
+    "symbol": "HAUST",
+    "decimals": 18
+  },
+  "rpc": ["https://rpc.haust.gateway.fm", "wss://rpc.haust.gateway.fm/ws"],
+  "faucets": [],
+  "infoURL": "https://haust.network/"
+}, {
   "name": "Firechain zkEVM Ghostrider",
   "chainId": 3885,
   "shortName": "firechain-zkEVM-testnet",
@@ -20109,6 +20122,19 @@
   "rpc": ["https://rpc-test.statemesh.net"],
   "faucets": ["https://faucet.statemesh.net"],
   "infoURL": "https://statemesh.net"
+}, {
+  "name": "Ulejra Network",
+  "chainId": 11415,
+  "shortName": "ulejra",
+  "networkId": 11415,
+  "nativeCurrency": {
+    "name": "Ulejra Network Gas (no value)",
+    "symbol": "ULJGAS",
+    "decimals": 18
+  },
+  "rpc": ["https://rpc.ulejra.org"],
+  "faucets": [],
+  "infoURL": "https://ulejra.ai"
 }, {
   "name": "Shyft Testnet",
   "chainId": 11437,
@@ -29184,7 +29210,7 @@
   "faucets": [],
   "infoURL": "https://imuat.intainmarkets.us"
 }, {
-  "name": "Creditcoin",
+  "name": "CTC Chain",
   "chainId": 102030,
   "shortName": "ctc",
   "networkId": 102030,
@@ -29195,9 +29221,9 @@
   },
   "rpc": ["https://mainnet3.creditcoin.network"],
   "faucets": [],
-  "infoURL": "https://creditcoin.org"
+  "infoURL": "https://ctcchain.org"
 }, {
-  "name": "Creditcoin Testnet",
+  "name": "CTC Chain Testnet",
   "chainId": 102031,
   "shortName": "ctctest",
   "networkId": 102031,
@@ -29208,9 +29234,9 @@
   },
   "rpc": ["https://rpc.cc3-testnet.creditcoin.network"],
   "faucets": [],
-  "infoURL": "https://creditcoin.org"
+  "infoURL": "https://ctcchain.org"
 }, {
-  "name": "Creditcoin Devnet",
+  "name": "CTC Chain Devnet",
   "chainId": 102032,
   "shortName": "ctcdev",
   "networkId": 102032,
@@ -29221,7 +29247,7 @@
   },
   "rpc": ["https://rpc.cc3-devnet.creditcoin.network"],
   "faucets": [],
-  "infoURL": "https://creditcoin.org"
+  "infoURL": "https://ctcchain.org"
 }, {
   "name": "Crystaleum",
   "chainId": 103090,
@@ -34825,6 +34851,19 @@
   "rpc": ["https://geneva-rpc.moonchain.com"],
   "faucets": [],
   "infoURL": "https://doc.mxc.com/docs/intro"
+}, {
+  "name": "OYO Network",
+  "chainId": 5200207,
+  "shortName": "oyo",
+  "networkId": 5200207,
+  "nativeCurrency": {
+    "name": "OYO",
+    "symbol": "OYO",
+    "decimals": 18
+  },
+  "rpc": ["https://rpc.oyonetwork.com"],
+  "faucets": [],
+  "infoURL": "https://oyonetwork.com"
 }, {
   "name": "Electroneum Testnet",
   "chainId": 5201420,
