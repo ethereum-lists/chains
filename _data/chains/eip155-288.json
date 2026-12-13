@@ -9,6 +9,7 @@
     "wss://gateway.tenderly.co/public/boba-ethereum",
     "https://boba-eth.drpc.org",
     "wss://boba-eth.drpc.org",
+    "https://rpc.swiftnodes.io/rpc/boba?key=${SWIFTNODES_API_KEY}",
     "https://api.blockvectra.com/v1/boba_mainnet/public"
   ],
   "faucets": [],
