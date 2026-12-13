@@ -1,0 +1,16 @@
+{
+  "name": "Incentium Testnet",
+  "chain": "ICT",
+  "rpc": ["https://evm-testnet.incentium.org"],
+  "faucets": ["https://faucet.incentium.org"],
+  "nativeCurrency": {
+    "name": "Incentium",
+    "symbol": "ICT",
+    "decimals": 18
+  },
+  "infoURL": "https://incentium.org",
+  "shortName": "ict-testnet",
+  "chainId": 20261118,
+  "networkId": 20261118,
+  "status": "active"
+}
