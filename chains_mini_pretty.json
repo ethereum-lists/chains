@@ -37946,6 +37946,32 @@
   "faucets": [],
   "infoURL": "https://docs.silicon.network"
 }, {
+  "name": "Geode",
+  "chainId": 1734700900,
+  "shortName": "geode",
+  "networkId": 1734700900,
+  "nativeCurrency": {
+    "name": "GEODE",
+    "symbol": "GEODE",
+    "decimals": 18
+  },
+  "rpc": [],
+  "faucets": [],
+  "infoURL": "https://geodechain.com"
+}, {
+  "name": "Geode Testnet",
+  "chainId": 1734700916,
+  "shortName": "geodet",
+  "networkId": 1734700916,
+  "nativeCurrency": {
+    "name": "Testnet GEODE",
+    "symbol": "tGEODE",
+    "decimals": 18
+  },
+  "rpc": [],
+  "faucets": [],
+  "infoURL": "https://geodechain.com"
+}, {
   "name": "Kakarot Sepolia (Deprecated)",
   "chainId": 1802203764,
   "shortName": "kkrt-sepolia",

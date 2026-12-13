@@ -63499,6 +63499,36 @@
   },
   "status": "active"
 }, {
+  "name": "Geode",
+  "chain": "GEODE",
+  "rpc": [],
+  "faucets": [],
+  "nativeCurrency": {
+    "name": "GEODE",
+    "symbol": "GEODE",
+    "decimals": 18
+  },
+  "infoURL": "https://geodechain.com",
+  "shortName": "geode",
+  "chainId": 1734700900,
+  "networkId": 1734700900,
+  "status": "incubating"
+}, {
+  "name": "Geode Testnet",
+  "chain": "GEODE",
+  "rpc": [],
+  "faucets": [],
+  "nativeCurrency": {
+    "name": "Testnet GEODE",
+    "symbol": "tGEODE",
+    "decimals": 18
+  },
+  "infoURL": "https://geodechain.com",
+  "shortName": "geodet",
+  "chainId": 1734700916,
+  "networkId": 1734700916,
+  "status": "incubating"
+}, {
   "name": "Kakarot Sepolia (Deprecated)",
   "chain": "ETH",
   "icon": "kakarot",
