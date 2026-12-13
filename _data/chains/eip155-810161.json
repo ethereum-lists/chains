@@ -1,0 +1,31 @@
+{
+  "name": "HIMEX Smart Chain",
+  "chain": "HMX",
+  "icon": "himex",
+  "rpc": [
+    "https://rpchimex.duckdns.org/rpc",
+    "https://explorerhimex.duckdns.org/rpc"
+  ],
+  "faucets": [],
+  "nativeCurrency": {
+    "name": "HIMEX",
+    "symbol": "HMX",
+    "decimals": 18
+  },
+  "features": [
+    { "name": "EIP155" },
+    { "name": "EIP1559" }
+  ],
+  "infoURL": "https://himex.duckdns.org",
+  "shortName": "hmx",
+  "chainId": 810161,
+  "networkId": 810161,
+  "explorers": [
+    {
+      "name": "HIMEX Explorer",
+      "url": "https://explorerhimex.duckdns.org",
+      "icon": "himex",
+      "standard": "EIP3091"
+    }
+  ]
+}
