@@ -5,6 +5,7 @@
     "https://mainnet.mode.network",
     "https://mode.drpc.org",
     "wss://mode.drpc.org",
+    "https://rpc.swiftnodes.io/rpc/mode?key=${SWIFTNODES_API_KEY}",
     "https://api.blockvectra.com/v1/mode_mainnet/public"
   ],
   "faucets": [],
@@ -22,11 +23,6 @@
     {
       "name": "modescout",
       "url": "https://explorer.mode.network",
-      "standard": "none"
-    },
-    {
-      "name": "Routescan",
-      "url": "https://modescan.io",
       "standard": "none"
     }
   ]
