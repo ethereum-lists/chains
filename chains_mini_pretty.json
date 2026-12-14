@@ -8787,6 +8787,19 @@
   "faucets": [],
   "infoURL": "https://bdagexplorer.com"
 }, {
+  "name": "VFlow",
+  "chainId": 1408,
+  "shortName": "vfl",
+  "networkId": 1408,
+  "nativeCurrency": {
+    "name": "zkVerify",
+    "symbol": "VFY",
+    "decimals": 18
+  },
+  "rpc": ["https://vflow-rpc.zkverify.io", "wss://vflow-rpc.zkverify.io", "https://vflow-rpc.n.dwellir.com", "wss://vflow-rpc.n.dwellir.com", "https://rpc.ankr.com/vflow_mainnet"],
+  "faucets": [],
+  "infoURL": "https://zkverify.io"
+}, {
   "name": "Silicon zkEVM Sepolia Testnet(Deprecated)",
   "chainId": 1414,
   "shortName": "silicon-sepolia-testnet-deprecated",
