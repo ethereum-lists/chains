@@ -350,18 +350,18 @@
   "faucets": [],
   "infoURL": "https://shibchain.org"
 }, {
-  "name": "Boba Network Rinkeby Testnet",
+  "name": "Scar",
   "chainId": 28,
-  "shortName": "BobaRinkeby",
+  "shortName": "scar",
   "networkId": 28,
   "nativeCurrency": {
-    "name": "Ether",
-    "symbol": "ETH",
+    "name": "SCAR",
+    "symbol": "SCAR",
     "decimals": 18
   },
-  "rpc": ["https://rinkeby.boba.network/"],
+  "rpc": ["https://scar.network/rpc", "https://rpc.scar.network/"],
   "faucets": [],
-  "infoURL": "https://boba.network"
+  "infoURL": "https://scar.network/"
 }, {
   "name": "Genesis L1",
   "chainId": 29,
