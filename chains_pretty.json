@@ -48637,6 +48637,23 @@
   "explorers": [],
   "status": "incubating"
 }, {
+  "name": "Xitchain Testnet V2",
+  "chain": "XITCOIN",
+  "faucets": [],
+  "rpc": [],
+  "nativeCurrency": {
+    "name": "Xitcoin",
+    "symbol": "XTC",
+    "decimals": 18
+  },
+  "infoURL": "https://xitcoin.com/chain/",
+  "shortName": "xtct-v2",
+  "chainId": 101089,
+  "networkId": 101089,
+  "icon": "xitcoin",
+  "explorers": [],
+  "status": "deprecated"
+}, {
   "name": "Xitchain Testnet",
   "chain": "XITCOIN",
   "faucets": ["https://faucet-testnet.xitchain.com/"],
@@ -48648,8 +48665,8 @@
   },
   "infoURL": "https://xitcoin.com/chain/",
   "shortName": "xtct",
-  "chainId": 101089,
-  "networkId": 101089,
+  "chainId": 101090,
+  "networkId": 101090,
   "icon": "xitcoin",
   "explorers": [{
     "name": "Xitchain Testnet Explorer",

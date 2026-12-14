@@ -29171,10 +29171,23 @@
   "faucets": [],
   "infoURL": "https://xitcoin.com/chain/"
 }, {
-  "name": "Xitchain Testnet",
+  "name": "Xitchain Testnet V2",
   "chainId": 101089,
-  "shortName": "xtct",
+  "shortName": "xtct-v2",
   "networkId": 101089,
+  "nativeCurrency": {
+    "name": "Xitcoin",
+    "symbol": "XTC",
+    "decimals": 18
+  },
+  "rpc": [],
+  "faucets": [],
+  "infoURL": "https://xitcoin.com/chain/"
+}, {
+  "name": "Xitchain Testnet",
+  "chainId": 101090,
+  "shortName": "xtct",
+  "networkId": 101090,
   "nativeCurrency": {
     "name": "Xitcoin",
     "symbol": "XTC",
