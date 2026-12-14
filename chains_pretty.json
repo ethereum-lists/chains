@@ -5150,7 +5150,7 @@
 }, {
   "name": "Kroma",
   "chain": "ETH",
-  "rpc": ["https://api.kroma.network", "https://rpc-kroma.rockx.com"],
+  "rpc": [],
   "faucets": [],
   "nativeCurrency": {
     "name": "Ether",
@@ -5162,19 +5162,15 @@
   "shortName": "kroma",
   "chainId": 255,
   "networkId": 255,
-  "explorers": [{
-    "name": "blockscout",
-    "url": "https://blockscout.kroma.network",
-    "icon": "blockscout",
-    "standard": "EIP3091"
-  }],
+  "explorers": [],
   "parent": {
     "type": "L2",
     "chain": "eip155-1",
     "bridges": [{
       "url": "https://kroma.network/bridge"
     }]
-  }
+  },
+  "status": "deprecated"
 }, {
   "name": "Huobi ECO Chain Testnet",
   "chain": "Heco",
@@ -19437,23 +19433,19 @@
     "symbol": "ETH",
     "decimals": 18
   },
-  "rpc": ["https://api.sepolia.kroma.network"],
+  "rpc": [],
   "faucets": [],
   "infoURL": "https://kroma.network",
   "icon": "kroma",
-  "explorers": [{
-    "name": "blockscout",
-    "url": "https://blockscout.sepolia.kroma.network",
-    "icon": "kroma",
-    "standard": "EIP3091"
-  }],
+  "explorers": [],
   "parent": {
     "type": "L2",
     "chain": "eip155-11155111",
     "bridges": [{
       "url": "https://kroma.network/bridge"
     }]
-  }
+  },
+  "status": "deprecated"
 }, {
   "name": "KiteAI",
   "chain": "KiteAI",
