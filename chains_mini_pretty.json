@@ -17055,6 +17055,19 @@
   "faucets": [],
   "infoURL": "https://canto.io"
 }, {
+  "name": "Zakarun Mainnet",
+  "chainId": 7707,
+  "shortName": "zakr",
+  "networkId": 7707,
+  "nativeCurrency": {
+    "name": "Zakarun",
+    "symbol": "ZAKR",
+    "decimals": 18
+  },
+  "rpc": [],
+  "faucets": [],
+  "infoURL": "https://github.com/MacroHarry/zakarun"
+}, {
   "name": "RWA Chain",
   "chainId": 7741,
   "shortName": "rwachain",
@@ -27038,6 +27051,19 @@
   "rpc": ["https://public-node.api.boraportal.com/bora/mainnet", "https://public-node.api.boraportal.io/bora/mainnet"],
   "faucets": [],
   "infoURL": "https://www.boraportal.com"
+}, {
+  "name": "Zakarun Testnet",
+  "chainId": 77071,
+  "shortName": "zakr-testnet",
+  "networkId": 77071,
+  "nativeCurrency": {
+    "name": "Zakarun",
+    "symbol": "ZAKR",
+    "decimals": 18
+  },
+  "rpc": [],
+  "faucets": [],
+  "infoURL": "https://github.com/MacroHarry/zakarun"
 }, {
   "name": "Autyon Testnet",
   "chainId": 77077,
