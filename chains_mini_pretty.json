@@ -31823,6 +31823,19 @@
   "faucets": [],
   "infoURL": "hhttps://www.scenium.io/"
 }, {
+  "name": "Dendritic",
+  "chainId": 336374,
+  "shortName": "dnd",
+  "networkId": 336374,
+  "nativeCurrency": {
+    "name": "AXON",
+    "symbol": "AXON",
+    "decimals": 18
+  },
+  "rpc": [],
+  "faucets": [],
+  "infoURL": "https://dendritic.network"
+}, {
   "name": "UPchain Testnet",
   "chainId": 336655,
   "shortName": "UPchain-testnet",
@@ -36112,6 +36125,19 @@
   "rpc": ["https://evm-testnet.incentium.org"],
   "faucets": ["https://faucet.incentium.org"],
   "infoURL": "https://incentium.org"
+}, {
+  "name": "Dendritic Testnet",
+  "chainId": 20261206,
+  "shortName": "dnd-test",
+  "networkId": 20261206,
+  "nativeCurrency": {
+    "name": "AXON",
+    "symbol": "AXON",
+    "decimals": 18
+  },
+  "rpc": ["https://rpc.dendritic.network"],
+  "faucets": ["https://dendritic.network/faucet"],
+  "infoURL": "https://dendritic.network"
 }, {
   "name": "Hokum Testnet",
   "chainId": 20482050,
