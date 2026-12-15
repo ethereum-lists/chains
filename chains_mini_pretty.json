@@ -35268,6 +35268,19 @@
   "faucets": [],
   "infoURL": "https://vyochain.com"
 }, {
+  "name": "Arithmos",
+  "chainId": 7777002,
+  "shortName": "arithmos",
+  "networkId": 7777002,
+  "nativeCurrency": {
+    "name": "ARITHMOS",
+    "symbol": "ARITHM",
+    "decimals": 18
+  },
+  "rpc": ["https://rpc.arithmos.fun"],
+  "faucets": [],
+  "infoURL": "https://arithmos.fun"
+}, {
   "name": "Zora",
   "chainId": 7777777,
   "shortName": "zora",
