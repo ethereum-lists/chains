@@ -2,7 +2,7 @@
   "name": "Ethereum Mainnet",
   "chain": "ETH",
   "icon": "ethereum",
-  "rpc": ["https://mainnet.infura.io/v3/${INFURA_API_KEY}", "wss://mainnet.infura.io/ws/v3/${INFURA_API_KEY}", "https://api.mycryptoapi.com/eth", "https://cloudflare-eth.com", "https://ethereum-rpc.publicnode.com", "wss://ethereum-rpc.publicnode.com", "https://mainnet.gateway.tenderly.co", "wss://mainnet.gateway.tenderly.co", "https://rpc.blocknative.com/boost", "https://rpc.flashbots.net", "https://rpc.flashbots.net/fast", "https://rpc.mevblocker.io", "https://rpc.mevblocker.io/fast", "https://rpc.mevblocker.io/noreverts", "https://rpc.mevblocker.io/fullprivacy", "https://eth.drpc.org", "wss://eth.drpc.org", "https://api.securerpc.com/v1", "https://xrpc.cl/eth", "https://ethereum-rpc.blockreq.com/v1/rpc/public", "https://rpc.swiftnodes.io/rpc/eth?key=${SWIFTNODES_API_KEY}", "https://api.blockvectra.com/v1/eth_mainnet/public", "https://eth.backrun.io", "https://ethereum-mainnet.rpc.thyme.sh/public"],
+  "rpc": ["https://mainnet.infura.io/v3/${INFURA_API_KEY}", "wss://mainnet.infura.io/ws/v3/${INFURA_API_KEY}", "https://api.mycryptoapi.com/eth", "https://cloudflare-eth.com", "https://ethereum-rpc.publicnode.com", "wss://ethereum-rpc.publicnode.com", "https://mainnet.gateway.tenderly.co", "wss://mainnet.gateway.tenderly.co", "https://rpc.blocknative.com/boost", "https://rpc.flashbots.net", "https://rpc.flashbots.net/fast", "https://rpc.mevblocker.io", "https://rpc.mevblocker.io/fast", "https://rpc.mevblocker.io/noreverts", "https://rpc.mevblocker.io/fullprivacy", "https://eth.drpc.org", "wss://eth.drpc.org", "https://api.securerpc.com/v1", "https://xrpc.cl/eth", "https://ethereum-rpc.blockreq.com/v1/rpc/public", "wss://ethereum-rpc.blockreq.com/v1/rpc/public", "https://rpc.swiftnodes.io/rpc/eth?key=${SWIFTNODES_API_KEY}", "https://api.blockvectra.com/v1/eth_mainnet/public", "https://eth.backrun.io", "https://ethereum-mainnet.rpc.thyme.sh/public"],
   "features": [{
     "name": "EIP155"
   }, {
@@ -217,7 +217,7 @@
 }, {
   "name": "OP Mainnet",
   "chain": "ETH",
-  "rpc": ["https://mainnet.optimism.io", "https://optimism-rpc.publicnode.com", "wss://optimism-rpc.publicnode.com", "https://optimism.gateway.tenderly.co", "wss://optimism.gateway.tenderly.co", "https://optimism.drpc.org", "wss://optimism.drpc.org", "https://xrpc.cl/optimism", "https://optimism-rpc.blockreq.com/v1/rpc/public", "https://rpc.swiftnodes.io/rpc/optimism?key=${SWIFTNODES_API_KEY}", "https://optimism-mainnet.rpc.thyme.sh/public", "https://holosol.xyz/evm/optimism"],
+  "rpc": ["https://mainnet.optimism.io", "https://optimism-rpc.publicnode.com", "wss://optimism-rpc.publicnode.com", "https://optimism.gateway.tenderly.co", "wss://optimism.gateway.tenderly.co", "https://optimism.drpc.org", "wss://optimism.drpc.org", "https://xrpc.cl/optimism", "https://optimism-rpc.blockreq.com/v1/rpc/public", "wss://optimism-rpc.blockreq.com/v1/rpc/public", "https://rpc.swiftnodes.io/rpc/optimism?key=${SWIFTNODES_API_KEY}", "https://optimism-mainnet.rpc.thyme.sh/public", "https://holosol.xyz/evm/optimism"],
   "faucets": [],
   "nativeCurrency": {
     "name": "Ether",
@@ -520,7 +520,7 @@
 }, {
   "name": "Cronos Mainnet",
   "chain": "CRO",
-  "rpc": ["https://evm.cronos.com", "https://cronos-evm-rpc.publicnode.com", "wss://cronos-evm-rpc.publicnode.com", "https://cronos.drpc.org", "wss://cronos.drpc.org", "https://cronos-rpc.blockreq.com/v1/rpc/public", "https://rpc.swiftnodes.io/rpc/cronos?key=${SWIFTNODES_API_KEY}"],
+  "rpc": ["https://evm.cronos.com", "https://cronos-evm-rpc.publicnode.com", "wss://cronos-evm-rpc.publicnode.com", "https://cronos.drpc.org", "wss://cronos.drpc.org", "https://cronos-rpc.blockreq.com/v1/rpc/public", "wss://cronos-rpc.blockreq.com/v1/rpc/public", "https://rpc.swiftnodes.io/rpc/cronos?key=${SWIFTNODES_API_KEY}"],
   "features": [{
     "name": "EIP1559"
   }],
@@ -1157,7 +1157,7 @@
 }, {
   "name": "BNB Smart Chain Mainnet",
   "chain": "BSC",
-  "rpc": ["https://bsc-dataseed1.bnbchain.org", "https://bsc-dataseed2.bnbchain.org", "https://bsc-dataseed3.bnbchain.org", "https://bsc-dataseed4.bnbchain.org", "https://bsc-dataseed1.defibit.io", "https://bsc-dataseed2.defibit.io", "https://bsc-dataseed3.defibit.io", "https://bsc-dataseed4.defibit.io", "https://bsc-dataseed1.ninicoin.io", "https://bsc-dataseed2.ninicoin.io", "https://bsc-dataseed3.ninicoin.io", "https://bsc-dataseed4.ninicoin.io", "https://bsc-rpc.publicnode.com", "https://bsc-rpc-public.chainpulse.cc", "wss://bsc-rpc.publicnode.com", "wss://bsc-ws-node.nariox.org", "https://xrpc.cl/bsc", "https://bsc-rpc.blockreq.com/v1/rpc/public", "https://rpc.swiftnodes.io/rpc/bsc?key=${SWIFTNODES_API_KEY}", "https://api.blockvectra.com/v1/bsc_mainnet/public", "https://bsc.backrun.io"],
+  "rpc": ["https://bsc-dataseed1.bnbchain.org", "https://bsc-dataseed2.bnbchain.org", "https://bsc-dataseed3.bnbchain.org", "https://bsc-dataseed4.bnbchain.org", "https://bsc-dataseed1.defibit.io", "https://bsc-dataseed2.defibit.io", "https://bsc-dataseed3.defibit.io", "https://bsc-dataseed4.defibit.io", "https://bsc-dataseed1.ninicoin.io", "https://bsc-dataseed2.ninicoin.io", "https://bsc-dataseed3.ninicoin.io", "https://bsc-dataseed4.ninicoin.io", "https://bsc-rpc.publicnode.com", "https://bsc-rpc-public.chainpulse.cc", "wss://bsc-rpc.publicnode.com", "wss://bsc-ws-node.nariox.org", "https://xrpc.cl/bsc", "https://bsc-rpc.blockreq.com/v1/rpc/public", "wss://bsc-rpc.blockreq.com/v1/rpc/public", "https://rpc.swiftnodes.io/rpc/bsc?key=${SWIFTNODES_API_KEY}", "https://api.blockvectra.com/v1/bsc_mainnet/public", "https://bsc.backrun.io"],
   "faucets": [],
   "nativeCurrency": {
     "name": "BNB Chain Native Token",
@@ -2064,7 +2064,7 @@
   "name": "Gnosis",
   "chain": "GNO",
   "icon": "gnosis",
-  "rpc": ["https://rpc.gnosischain.com", "https://rpc.gnosis.gateway.fm", "https://rpc.ankr.com/gnosis", "https://gnosis-mainnet.public.blastapi.io", "https://gnosis.api.onfinality.io/public", "https://gnosis.blockpi.network/v1/rpc/public", "https://gnosis.oat.farm", "wss://rpc.gnosischain.com/wss", "https://gnosis-rpc.publicnode.com", "wss://gnosis-rpc.publicnode.com", "https://gnosis-rpc.blockreq.com/v1/rpc/public", "https://rpc.swiftnodes.io/rpc/gnosis?key=${SWIFTNODES_API_KEY}"],
+  "rpc": ["https://rpc.gnosischain.com", "https://rpc.gnosis.gateway.fm", "https://rpc.ankr.com/gnosis", "https://gnosis-mainnet.public.blastapi.io", "https://gnosis.api.onfinality.io/public", "https://gnosis.blockpi.network/v1/rpc/public", "https://gnosis.oat.farm", "wss://rpc.gnosischain.com/wss", "https://gnosis-rpc.publicnode.com", "wss://gnosis-rpc.publicnode.com", "https://gnosis-rpc.blockreq.com/v1/rpc/public", "wss://gnosis-rpc.blockreq.com/v1/rpc/public", "https://rpc.swiftnodes.io/rpc/gnosis?key=${SWIFTNODES_API_KEY}"],
   "faucets": ["https://faucet.gnosischain.com", "https://stakely.io/faucet/gnosis-chain-xdai", "https://faucet.prussia.dev/xdai"],
   "nativeCurrency": {
     "name": "xDAI",
@@ -2663,7 +2663,7 @@
 }, {
   "name": "Unichain",
   "chain": "ETH",
-  "rpc": ["https://mainnet.unichain.org", "https://unichain-rpc.publicnode.com", "wss://unichain-rpc.publicnode.com", "https://unichain-rpc.blockreq.com/v1/rpc/public", "https://rpc.swiftnodes.io/rpc/unichain?key=${SWIFTNODES_API_KEY}", "https://rpc.nodeflare.app/unichain/public"],
+  "rpc": ["https://mainnet.unichain.org", "https://unichain-rpc.publicnode.com", "wss://unichain-rpc.publicnode.com", "https://unichain-rpc.blockreq.com/v1/rpc/public", "wss://unichain-rpc.blockreq.com/v1/rpc/public", "https://rpc.swiftnodes.io/rpc/unichain?key=${SWIFTNODES_API_KEY}", "https://rpc.nodeflare.app/unichain/public"],
   "faucets": [],
   "nativeCurrency": {
     "name": "Ether",
@@ -2817,7 +2817,7 @@
   "name": "Polygon Mainnet",
   "chain": "Polygon",
   "icon": "polygon",
-  "rpc": ["https://polygon.drpc.org", "wss://polygon.drpc.org", "https://rpc-mainnet.matic.quiknode.pro", "https://polygon-bor-rpc.publicnode.com", "wss://polygon-bor-rpc.publicnode.com", "https://polygon.gateway.tenderly.co", "wss://polygon.gateway.tenderly.co", "https://rpc.satelink.network/rpc/polygon", "https://rpcfree.com/polygon-rpc", "wss://rpc.satelink.network/rpc/ws/polygon", "https://xrpc.cl/polygon", "https://polygon-bor-rpc.blockreq.com/v1/rpc/public", "https://rpc.swiftnodes.io/rpc/polygon?key=${SWIFTNODES_API_KEY}", "https://api.blockvectra.com/v1/polygon_mainnet/public", "https://polygon-mainnet.rpc.thyme.sh/public", "https://holosol.xyz/evm/polygon"],
+  "rpc": ["https://polygon.drpc.org", "wss://polygon.drpc.org", "https://rpc-mainnet.matic.quiknode.pro", "https://polygon-bor-rpc.publicnode.com", "wss://polygon-bor-rpc.publicnode.com", "https://polygon.gateway.tenderly.co", "wss://polygon.gateway.tenderly.co", "https://rpc.satelink.network/rpc/polygon", "https://rpcfree.com/polygon-rpc", "wss://rpc.satelink.network/rpc/ws/polygon", "https://xrpc.cl/polygon", "https://polygon-bor-rpc.blockreq.com/v1/rpc/public", "wss://polygon-bor-rpc.blockreq.com/v1/rpc/public", "https://rpc.swiftnodes.io/rpc/polygon?key=${SWIFTNODES_API_KEY}", "https://api.blockvectra.com/v1/polygon_mainnet/public", "https://polygon-mainnet.rpc.thyme.sh/public", "https://holosol.xyz/evm/polygon"],
   "faucets": [],
   "nativeCurrency": {
     "name": "POL",
@@ -4247,7 +4247,7 @@
   "name": "opBNB Mainnet",
   "icon": "bnbchain",
   "chain": "opBNB",
-  "rpc": ["https://opbnb-mainnet-rpc.bnbchain.org", "https://opbnb-mainnet.nodereal.io/v1/64a9df0874fb4a93b9d0a3849de012d3", "wss://opbnb-mainnet.nodereal.io/ws/v1/64a9df0874fb4a93b9d0a3849de012d3", "https://opbnb-mainnet.nodereal.io/v1/e9a36765eb8a40b9bd12e680a1fd2bc5", "wss://opbnb-mainnet.nodereal.io/ws/v1/e9a36765eb8a40b9bd12e680a1fd2bc5", "https://opbnb-rpc.publicnode.com", "wss://opbnb-rpc.publicnode.com", "https://opbnb.drpc.org", "wss://opbnb.drpc.org", "https://opbnb-rpc.blockreq.com/v1/rpc/public", "https://rpc.swiftnodes.io/rpc/opbnb?key=${SWIFTNODES_API_KEY}"],
+  "rpc": ["https://opbnb-mainnet-rpc.bnbchain.org", "https://opbnb-mainnet.nodereal.io/v1/64a9df0874fb4a93b9d0a3849de012d3", "wss://opbnb-mainnet.nodereal.io/ws/v1/64a9df0874fb4a93b9d0a3849de012d3", "https://opbnb-mainnet.nodereal.io/v1/e9a36765eb8a40b9bd12e680a1fd2bc5", "wss://opbnb-mainnet.nodereal.io/ws/v1/e9a36765eb8a40b9bd12e680a1fd2bc5", "https://opbnb-rpc.publicnode.com", "wss://opbnb-rpc.publicnode.com", "https://opbnb.drpc.org", "wss://opbnb.drpc.org", "https://opbnb-rpc.blockreq.com/v1/rpc/public", "wss://opbnb-rpc.blockreq.com/v1/rpc/public", "https://rpc.swiftnodes.io/rpc/opbnb?key=${SWIFTNODES_API_KEY}"],
   "faucets": [],
   "nativeCurrency": {
     "name": "BNB Chain Native Token",
@@ -9455,25 +9455,26 @@
     "standard": "EIP3091"
   }]
 }, {
-  "name": "L7C",
+  "name": "Chain 717 Archive",
   "chain": "L7C",
-  "rpc": ["https://l7c.ai/rpc"],
+  "status": "deprecated",
+  "rpc": ["https://scar.network/rpc/sneck", "https://l7x.ai/rpc"],
   "faucets": [],
   "nativeCurrency": {
-    "name": "L7C",
-    "symbol": "L7C",
+    "name": "Layer 7 X",
+    "symbol": "L7X",
     "decimals": 18
   },
   "features": [{
     "name": "EIP155"
   }],
-  "infoURL": "https://l7c.ai",
+  "infoURL": "https://explorer.scar.network/chain-717",
   "shortName": "l7c",
   "chainId": 717,
   "networkId": 717,
   "explorers": [{
-    "name": "L7C",
-    "url": "https://l7c.ai",
+    "name": "Chain 717 Explorer",
+    "url": "https://explorer.scar.network/chain-717",
     "standard": "none"
   }]
 }, {
@@ -24255,7 +24256,7 @@
 }, {
   "name": "Robinhood Chain",
   "chain": "ETH",
-  "rpc": ["https://rpc.mainnet.chain.robinhood.com", "https://robinhood-rpc.publicnode.com", "wss://robinhood-rpc.publicnode.com", "https://robinhood.drpc.org", "wss://robinhood.drpc.org", "https://robinhood-mainnet-rpc.blockreq.com/v1/rpc/public", "https://api.blockvectra.com/v1/robinhood_mainnet/public", "https://robinhood.daybreak-rpc.network", "https://rpc.swiftnodes.io/rpc/robinhood?key=${SWIFTNODES_API_KEY}", "https://robinhood-mainnet.rpc.blockhash.xyz/v1/${BLOCKHASH_API_KEY}", "wss://robinhood-mainnet.rpc.blockhash.xyz/v1/${BLOCKHASH_API_KEY}"],
+  "rpc": ["https://rpc.mainnet.chain.robinhood.com", "https://robinhood-rpc.publicnode.com", "wss://robinhood-rpc.publicnode.com", "https://robinhood.drpc.org", "wss://robinhood.drpc.org", "https://robinhood-mainnet-rpc.blockreq.com/v1/rpc/public", "wss://robinhood-mainnet-rpc.blockreq.com/v1/rpc/public", "https://api.blockvectra.com/v1/robinhood_mainnet/public", "https://robinhood.daybreak-rpc.network", "https://rpc.swiftnodes.io/rpc/robinhood?key=${SWIFTNODES_API_KEY}", "https://robinhood-mainnet.rpc.blockhash.xyz/v1/${BLOCKHASH_API_KEY}", "wss://robinhood-mainnet.rpc.blockhash.xyz/v1/${BLOCKHASH_API_KEY}"],
   "faucets": [],
   "nativeCurrency": {
     "name": "Ether",
@@ -24832,7 +24833,7 @@
   "name": "Arc",
   "chain": "Arc",
   "icon": "arcnetwork",
-  "rpc": ["https://rpc.mainnet.arc.io", "https://rpc.blockdaemon.mainnet.arc.io", "https://rpc.drpc.mainnet.arc.io", "https://rpc.quicknode.mainnet.arc.io", "https://rpc.beamrpc.com", "wss://rpc.beamrpc.com", "https://arc.drpc.org", "wss://arc.drpc.org", "https://arc-rpc.blockreq.com/v1/rpc/public", "https://arc.nodely.dev", "wss://arc.nodely.dev/ws"],
+  "rpc": ["https://rpc.mainnet.arc.io", "https://rpc.blockdaemon.mainnet.arc.io", "https://rpc.drpc.mainnet.arc.io", "https://rpc.quicknode.mainnet.arc.io", "https://rpc.beamrpc.com", "wss://rpc.beamrpc.com", "https://arc.drpc.org", "wss://arc.drpc.org", "https://arc-rpc.blockreq.com/v1/rpc/public", "wss://arc-rpc.blockreq.com/v1/rpc/public", "https://arc.nodely.dev", "wss://arc.nodely.dev/ws"],
   "faucets": ["https://apexfaucet.xyz/arc/faucet/"],
   "nativeCurrency": {
     "name": "USDC",
@@ -29967,7 +29968,7 @@
 }, {
   "name": "Base",
   "chain": "ETH",
-  "rpc": ["https://mainnet.base.org/", "https://developer-access-mainnet.base.org/", "https://base.gateway.tenderly.co", "wss://base.gateway.tenderly.co", "https://base-rpc.publicnode.com", "wss://base-rpc.publicnode.com", "https://rpcfree.com/base-rpc", "https://rpc.baseazul.dev", "https://rpc.satelink.network/rpc/base", "https://xrpc.cl/base", "https://base-rpc.blockreq.com/v1/rpc/public", "https://base.daybreak-rpc.network", "https://rpc.swiftnodes.io/rpc/base?key=${SWIFTNODES_API_KEY}", "https://api.blockvectra.com/v1/base_mainnet/public"],
+  "rpc": ["https://mainnet.base.org/", "https://developer-access-mainnet.base.org/", "https://base.gateway.tenderly.co", "wss://base.gateway.tenderly.co", "https://base-rpc.publicnode.com", "wss://base-rpc.publicnode.com", "https://rpcfree.com/base-rpc", "https://rpc.baseazul.dev", "https://rpc.satelink.network/rpc/base", "https://xrpc.cl/base", "https://base-rpc.blockreq.com/v1/rpc/public", "wss://base-rpc.blockreq.com/v1/rpc/public", "https://base.daybreak-rpc.network", "https://rpc.swiftnodes.io/rpc/base?key=${SWIFTNODES_API_KEY}", "https://api.blockvectra.com/v1/base_mainnet/public"],
   "faucets": [],
   "nativeCurrency": {
     "name": "Ether",
@@ -36800,24 +36801,24 @@
     "standard": "EIP3091"
   }]
 }, {
-  "name": "C4EI",
-  "chain": "C4EI",
-  "rpc": ["https://rpc.c4ei.net"],
-  "faucets": ["https://play.google.com/store/apps/details?id=net.c4ei.fps2"],
+  "name": "IEUM Chain",
+  "chain": "IEUM",
+  "rpc": ["https://irpc.aah.name"],
+  "faucets": [],
   "nativeCurrency": {
-    "name": "C4EI",
-    "symbol": "C4EI",
+    "name": "IEUM",
+    "symbol": "IEUM",
     "decimals": 18
   },
-  "infoURL": "https://c4ei.net",
+  "infoURL": "https://iem.aah.name",
   "shortName": "c4ei",
   "chainId": 21004,
   "networkId": 21004,
+  "redFlags": ["reusedChainId"],
   "explorers": [{
-    "name": "C4EI sirato",
-    "url": "https://exp.c4ei.net",
-    "icon": "c4ei",
-    "standard": "none"
+    "name": "IEUM Explorer",
+    "url": "https://iem.aah.name",
+    "standard": "EIP3091"
   }]
 }, {
   "name": "Rivest Testnet",
@@ -40038,6 +40039,31 @@
     "standard": "none"
   }]
 }, {
+  "name": "AIST Testnet",
+  "title": "AIST Network Testnet",
+  "chain": "AIST",
+  "rpc": ["https://rpc.aistchain.org"],
+  "faucets": ["https://app.aistchain.org"],
+  "nativeCurrency": {
+    "name": "AIST",
+    "symbol": "AIST",
+    "decimals": 18
+  },
+  "features": [{
+    "name": "EIP155"
+  }],
+  "infoURL": "https://aistchain.org",
+  "shortName": "aist-testnet",
+  "chainId": 41570,
+  "networkId": 41570,
+  "slip44": 1,
+  "explorers": [{
+    "name": "AIST Scan",
+    "url": "https://scan.aistchain.org",
+    "standard": "none"
+  }],
+  "status": "active"
+}, {
   "name": "EDU Chain",
   "chain": "EDU Chain",
   "icon": "occ-mainnet",
@@ -40219,7 +40245,7 @@
     "symbol": "ETH",
     "decimals": 18
   },
-  "rpc": ["https://arbitrum-mainnet.infura.io/v3/${INFURA_API_KEY}", "https://arb-mainnet.g.alchemy.com/v2/${ALCHEMY_API_KEY}", "https://arb1.arbitrum.io/rpc", "https://arbitrum-one-rpc.publicnode.com", "wss://arbitrum-one-rpc.publicnode.com", "https://rpcfree.com/arbitrum-rpc", "https://rpc.satelink.network/rpc/arbitrum", "https://xrpc.cl/arbitrum", "https://arbitrum-one-rpc.blockreq.com/v1/rpc/public", "https://rpc.swiftnodes.io/rpc/arbitrum?key=${SWIFTNODES_API_KEY}", "https://api.blockvectra.com/v1/arb_mainnet/public", "https://arbitrum.daybreak-rpc.network", "https://holosol.xyz/evm/arbitrum"],
+  "rpc": ["https://arbitrum-mainnet.infura.io/v3/${INFURA_API_KEY}", "https://arb-mainnet.g.alchemy.com/v2/${ALCHEMY_API_KEY}", "https://arb1.arbitrum.io/rpc", "https://arbitrum-one-rpc.publicnode.com", "wss://arbitrum-one-rpc.publicnode.com", "https://rpcfree.com/arbitrum-rpc", "https://rpc.satelink.network/rpc/arbitrum", "https://xrpc.cl/arbitrum", "https://arbitrum-one-rpc.blockreq.com/v1/rpc/public", "wss://arbitrum-one-rpc.blockreq.com/v1/rpc/public", "https://rpc.swiftnodes.io/rpc/arbitrum?key=${SWIFTNODES_API_KEY}", "https://api.blockvectra.com/v1/arb_mainnet/public", "https://arbitrum.daybreak-rpc.network", "https://holosol.xyz/evm/arbitrum"],
   "faucets": [],
   "explorers": [{
     "name": "Arbiscan",
@@ -40700,7 +40726,7 @@
   "name": "Avalanche C-Chain",
   "chain": "AVAX",
   "icon": "avax",
-  "rpc": ["https://api.avax.network/ext/bc/C/rpc", "https://avalanche-c-chain-rpc.publicnode.com", "wss://avalanche-c-chain-rpc.publicnode.com", "https://xrpc.cl/avalanche", "https://avalanche-rpc.blockreq.com/v1/rpc/public", "https://rpc.swiftnodes.io/rpc/avalanche?key=${SWIFTNODES_API_KEY}", "https://api.blockvectra.com/v1/avax_mainnet/public"],
+  "rpc": ["https://api.avax.network/ext/bc/C/rpc", "https://avalanche-c-chain-rpc.publicnode.com", "wss://avalanche-c-chain-rpc.publicnode.com", "https://xrpc.cl/avalanche", "https://avalanche-rpc.blockreq.com/v1/rpc/public", "wss://avalanche-rpc.blockreq.com/v1/rpc/public", "https://rpc.swiftnodes.io/rpc/avalanche?key=${SWIFTNODES_API_KEY}", "https://api.blockvectra.com/v1/avax_mainnet/public"],
   "features": [{
     "name": "EIP1559"
   }],
@@ -46373,7 +46399,7 @@
 }, {
   "name": "Base Sepolia Testnet",
   "chain": "ETH",
-  "rpc": ["https://sepolia.base.org", "https://base-sepolia-rpc.publicnode.com", "wss://base-sepolia-rpc.publicnode.com", "https://base-sepolia-rpc.blockreq.com/v1/rpc/public"],
+  "rpc": ["https://sepolia.base.org", "https://base-sepolia-rpc.publicnode.com", "wss://base-sepolia-rpc.publicnode.com", "https://base-sepolia-rpc.blockreq.com/v1/rpc/public", "wss://base-sepolia-rpc.blockreq.com/v1/rpc/public"],
   "faucets": [],
   "nativeCurrency": {
     "name": "Sepolia Ether",
@@ -53645,7 +53671,7 @@
   "name": "Arbitrum Sepolia",
   "title": "Arbitrum Sepolia Rollup Testnet",
   "chain": "ETH",
-  "rpc": ["https://sepolia-rollup.arbitrum.io/rpc", "https://arbitrum-sepolia.infura.io/v3/${INFURA_API_KEY}", "https://arbitrum-sepolia-rpc.publicnode.com", "wss://arbitrum-sepolia-rpc.publicnode.com", "https://arbitrum-sepolia-rpc.blockreq.com/v1/rpc/public"],
+  "rpc": ["https://sepolia-rollup.arbitrum.io/rpc", "https://arbitrum-sepolia.infura.io/v3/${INFURA_API_KEY}", "https://arbitrum-sepolia-rpc.publicnode.com", "wss://arbitrum-sepolia-rpc.publicnode.com", "https://arbitrum-sepolia-rpc.blockreq.com/v1/rpc/public", "wss://arbitrum-sepolia-rpc.blockreq.com/v1/rpc/public"],
   "faucets": [],
   "nativeCurrency": {
     "name": "Sepolia Ether",
@@ -59585,7 +59611,7 @@
   "name": "Ethereum Sepolia",
   "title": "Ethereum Testnet Sepolia",
   "chain": "ETH",
-  "rpc": ["https://rpc.sepolia.org", "https://rpc2.sepolia.org", "https://rpc.sepolia.ethpandaops.io", "https://sepolia.infura.io/v3/${INFURA_API_KEY}", "wss://sepolia.infura.io/v3/${INFURA_API_KEY}", "https://sepolia.gateway.tenderly.co", "wss://sepolia.gateway.tenderly.co", "https://ethereum-sepolia-rpc.publicnode.com", "wss://ethereum-sepolia-rpc.publicnode.com", "https://sepolia.drpc.org", "wss://sepolia.drpc.org", "https://eth-sepolia.g.alchemy.com/v2/WddzdzI2o9S3COdT73d5w6AIogbKq4X-", "https://xrpc.cl/sepolia", "https://ethereum-sepolia-rpc.blockreq.com/v1/rpc/public", "https://api.blockvectra.com/v1/eth_sepolia/public", "https://ethereum-sepolia.rpc.thyme.sh/public"],
+  "rpc": ["https://rpc.sepolia.org", "https://rpc2.sepolia.org", "https://rpc.sepolia.ethpandaops.io", "https://sepolia.infura.io/v3/${INFURA_API_KEY}", "wss://sepolia.infura.io/v3/${INFURA_API_KEY}", "https://sepolia.gateway.tenderly.co", "wss://sepolia.gateway.tenderly.co", "https://ethereum-sepolia-rpc.publicnode.com", "wss://ethereum-sepolia-rpc.publicnode.com", "https://sepolia.drpc.org", "wss://sepolia.drpc.org", "https://eth-sepolia.g.alchemy.com/v2/WddzdzI2o9S3COdT73d5w6AIogbKq4X-", "https://xrpc.cl/sepolia", "https://ethereum-sepolia-rpc.blockreq.com/v1/rpc/public", "wss://ethereum-sepolia-rpc.blockreq.com/v1/rpc/public", "https://api.blockvectra.com/v1/eth_sepolia/public", "https://ethereum-sepolia.rpc.thyme.sh/public"],
   "faucets": [],
   "nativeCurrency": {
     "name": "Sepolia Ether",
@@ -59613,7 +59639,7 @@
 }, {
   "name": "OP Sepolia Testnet",
   "chain": "ETH",
-  "rpc": ["https://sepolia.optimism.io", "https://optimism-sepolia.drpc.org", "wss://optimism-sepolia.drpc.org", "https://optimism-sepolia-rpc.blockreq.com/v1/rpc/public"],
+  "rpc": ["https://sepolia.optimism.io", "https://optimism-sepolia.drpc.org", "wss://optimism-sepolia.drpc.org", "https://optimism-sepolia-rpc.blockreq.com/v1/rpc/public", "wss://optimism-sepolia-rpc.blockreq.com/v1/rpc/public"],
   "faucets": ["https://app.optimism.io/faucet"],
   "nativeCurrency": {
     "name": "Sepolia Ether",
@@ -60937,6 +60963,7 @@
   "shortName": "genlayer",
   "chainId": 42424242,
   "networkId": 42424242,
+  "slip44": 42424242,
   "explorers": [{
     "name": "GenLayer Explorer",
     "url": "https://scan.chain.genlayer.com",
