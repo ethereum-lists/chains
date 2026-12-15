@@ -1,19 +1,19 @@
 {
-  "name": "Kotti Testnet",
-  "title": "Ethereum Classic Kotti Testnet",
-  "status": "deprecated",
-  "chain": "ETC",
-  "icon": "ethereumclassictestnet",
+  "name": "Scar EVM Mainnet",
+  "chain": "SCAR",
+  "icon": "scar",
+  "status": "incubating",
   "rpc": [],
   "faucets": [],
   "nativeCurrency": {
-    "name": "Kotti Ether",
-    "symbol": "KOT",
+    "name": "SCAR",
+    "symbol": "SCAR",
     "decimals": 18
   },
-  "infoURL": "https://ethereumclassic.org/development/testnets",
-  "shortName": "kot",
+  "features": [{ "name": "EIP155" }, { "name": "EIP1559" }],
+  "infoURL": "https://scar.network/",
+  "shortName": "scar-6",
   "chainId": 6,
   "networkId": 6,
-  "slip44": 1
+  "redFlags": ["reusedChainId"]
 }
