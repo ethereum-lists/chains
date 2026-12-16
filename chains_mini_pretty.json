@@ -33903,6 +33903,19 @@
   "faucets": [],
   "infoURL": "https://unite.io"
 }, {
+  "name": "Droox Chain",
+  "chainId": 888999,
+  "shortName": "droox",
+  "networkId": 888999,
+  "nativeCurrency": {
+    "name": "Droox Coin",
+    "symbol": "DROOX",
+    "decimals": 18
+  },
+  "rpc": ["https://rpc.droox.app", "wss://ws.droox.app"],
+  "faucets": [],
+  "infoURL": "https://droox.app"
+}, {
   "name": "Posichain Mainnet Shard 0",
   "chainId": 900000,
   "shortName": "psc-s0",
