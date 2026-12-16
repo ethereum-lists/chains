@@ -1,0 +1,25 @@
+{
+  "name": "Dendritic Testnet",
+  "chain": "DENDRITIC",
+  "icon": "dendritic",
+  "rpc": ["https://rpc.dendritic.network"],
+  "faucets": ["https://dendritic.network/faucet"],
+  "nativeCurrency": {
+    "name": "AXON",
+    "symbol": "AXON",
+    "decimals": 18
+  },
+  "infoURL": "https://dendritic.network",
+  "shortName": "dnd-test",
+  "chainId": 20261206,
+  "networkId": 20261206,
+  "slip44": 1,
+  "explorers": [
+    {
+      "name": "Dendritic Explorer",
+      "url": "https://dendritic.network/explorer",
+      "icon": "dendritic",
+      "standard": "EIP3091"
+    }
+  ]
+}
