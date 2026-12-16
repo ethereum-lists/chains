@@ -3687,7 +3687,7 @@
     "symbol": "ETH",
     "decimals": 18
   },
-  "rpc": ["https://rpc.zksync-era-testnet.zksync.dev", "wss://rpc.zksync-era-testnet.zksync.dev/ws"],
+  "rpc": ["https://rpc.zksync-era-testnet.zksync.dev", "wss://rpc.zksync-era-testnet.zksync.dev/ws", "https://zksync-sepolia.drpc.org", "wss://zksync-sepolia.drpc.org"],
   "faucets": [],
   "infoURL": "https://zksync.io/"
 }, {

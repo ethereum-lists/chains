@@ -6052,7 +6052,7 @@
 }, {
   "name": "ZKsync Era Testnet",
   "chain": "ETH",
-  "rpc": ["https://rpc.zksync-era-testnet.zksync.dev", "wss://rpc.zksync-era-testnet.zksync.dev/ws"],
+  "rpc": ["https://rpc.zksync-era-testnet.zksync.dev", "wss://rpc.zksync-era-testnet.zksync.dev/ws", "https://zksync-sepolia.drpc.org", "wss://zksync-sepolia.drpc.org"],
   "faucets": [],
   "nativeCurrency": {
     "name": "Ether",
