@@ -28040,6 +28040,24 @@
     "standard": "EIP3091"
   }]
 }, {
+  "name": "QELT Chain",
+  "chain": "QELT7358",
+  "rpc": [],
+  "faucets": [],
+  "nativeCurrency": {
+    "name": "QELT",
+    "symbol": "QELT",
+    "decimals": 18
+  },
+  "features": [{
+    "name": "EIP155"
+  }],
+  "infoURL": "https://qelt.ai",
+  "shortName": "qelt7358",
+  "chainId": 7358,
+  "networkId": 7358,
+  "status": "incubating"
+}, {
   "name": "Rarimo",
   "title": "Rarimo Mainnet",
   "chain": "ETH",
@@ -38247,6 +38265,29 @@
     "name": "Tanssi EVM Basic Explorer",
     "url": "https://evmexplorer.tanssi-chains.network/?rpcUrl=https://services.tanssi-mainnet.network/tanssi-2005",
     "standard": "none"
+  }]
+}, {
+  "name": "ATON Lab",
+  "title": "ATON Lab",
+  "chain": "ATON",
+  "icon": "atonlab",
+  "rpc": ["https://wallet-rpc-lab.aton-chain.com/wallet", "https://rpc-lab.aton-chain.com/public"],
+  "faucets": [],
+  "nativeCurrency": {
+    "name": "ATHR",
+    "symbol": "ATHR",
+    "decimals": 18
+  },
+  "infoURL": "https://aton-chain.com",
+  "shortName": "aton-lab",
+  "chainId": 28667,
+  "networkId": 28667,
+  "slip44": 1,
+  "explorers": [{
+    "name": "ATON Lab Explorer",
+    "url": "https://explorer.aton-chain.com/lab",
+    "icon": "atonlab",
+    "standard": "EIP3091"
   }]
 }, {
   "name": "Boba Sepolia",

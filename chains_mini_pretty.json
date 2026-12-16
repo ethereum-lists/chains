@@ -16821,6 +16821,19 @@
   "faucets": [],
   "infoURL": "https://shyft.network"
 }, {
+  "name": "QELT Chain",
+  "chainId": 7358,
+  "shortName": "qelt7358",
+  "networkId": 7358,
+  "nativeCurrency": {
+    "name": "QELT",
+    "symbol": "QELT",
+    "decimals": 18
+  },
+  "rpc": [],
+  "faucets": [],
+  "infoURL": "https://qelt.ai"
+}, {
   "name": "Rarimo",
   "chainId": 7368,
   "shortName": "rarimo",
@@ -23047,6 +23060,19 @@
   "rpc": ["https://services.tanssi-mainnet.network/tanssi-2005", "wss://services.tanssi-mainnet.network/tanssi-2005"],
   "faucets": [],
   "infoURL": "https://rivool.finance/"
+}, {
+  "name": "ATON Lab",
+  "chainId": 28667,
+  "shortName": "aton-lab",
+  "networkId": 28667,
+  "nativeCurrency": {
+    "name": "ATHR",
+    "symbol": "ATHR",
+    "decimals": 18
+  },
+  "rpc": ["https://wallet-rpc-lab.aton-chain.com/wallet", "https://rpc-lab.aton-chain.com/public"],
+  "faucets": [],
+  "infoURL": "https://aton-chain.com"
 }, {
   "name": "Boba Sepolia",
   "chainId": 28882,
