@@ -1,29 +1,26 @@
 {
-  "name": "Boba Network Rinkeby Testnet",
-  "chain": "ETH",
-  "status": "deprecated",
-  "rpc": ["https://rinkeby.boba.network/"],
+  "name": "Scar",
+  "chain": "SCAR",
+  "icon": "scar",
+  "status": "active",
+  "rpc": ["https://scar.network/rpc", "https://rpc.scar.network/"],
   "faucets": [],
   "nativeCurrency": {
-    "name": "Ether",
-    "symbol": "ETH",
+    "name": "SCAR",
+    "symbol": "SCAR",
     "decimals": 18
   },
-  "infoURL": "https://boba.network",
-  "shortName": "BobaRinkeby",
+  "features": [{ "name": "EIP155" }, { "name": "EIP1559" }],
+  "infoURL": "https://scar.network/",
+  "shortName": "scar",
   "chainId": 28,
   "networkId": 28,
-  "slip44": 1,
+  "redFlags": ["reusedChainId"],
   "explorers": [
     {
-      "name": "Blockscout",
-      "url": "https://blockexplorer.rinkeby.boba.network",
+      "name": "Scar Explorer",
+      "url": "https://explorer.scar.network/chain-28",
       "standard": "none"
     }
-  ],
-  "parent": {
-    "type": "L2",
-    "chain": "eip155-4",
-    "bridges": [{ "url": "https://gateway.rinkeby.boba.network" }]
-  }
+  ]
 }
