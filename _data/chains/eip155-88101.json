@@ -2,12 +2,8 @@
   "name": "Kubrix Zircon Testnet",
   "chain": "KBRX",
   "icon": "kubrix",
-  "rpc": [
-    "https://zircon-rpc.kubrix.network"
-  ],
-  "faucets": [
-    "https://studio.kubrix.network"
-  ],
+  "rpc": ["https://zircon-rpc.kubrix.network"],
+  "faucets": ["https://studio.kubrix.network"],
   "nativeCurrency": {
     "name": "Zircon Kubrix",
     "symbol": "tKBRX",
