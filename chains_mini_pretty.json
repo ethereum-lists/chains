@@ -36230,6 +36230,19 @@
   "faucets": ["https://dendritic.network/faucet"],
   "infoURL": "https://dendritic.network"
 }, {
+  "name": "NodeLoc",
+  "chainId": 20261212,
+  "shortName": "nloc",
+  "networkId": 20261212,
+  "nativeCurrency": {
+    "name": "NLOC",
+    "symbol": "NLOC",
+    "decimals": 18
+  },
+  "rpc": ["https://rpc.nloc.cc"],
+  "faucets": [],
+  "infoURL": "https://nloc.cc"
+}, {
   "name": "Hokum Testnet",
   "chainId": 20482050,
   "shortName": "hokum-testnet",
