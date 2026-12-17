@@ -3,6 +3,7 @@
   "title": "Haust Testnet",
   "chain": "Haust-testnet",
   "rpc": ["https://rpc-test.haust.network"],
+  "status": "deprecated",
   "faucets": ["https://haust-testnet-faucet.eu-north-2.gateway.fm"],
   "nativeCurrency": {
     "name": "HAUST",
@@ -14,14 +15,6 @@
   "chainId": 1570754601,
   "networkId": 1570754601,
   "icon": "haust",
-  "explorers": [
-    {
-      "name": "blockscout",
-      "url": "https://haust-testnet-blockscout.eu-north-2.gateway.fm",
-      "icon": "haust",
-      "standard": "EIP3091"
-    }
-  ],
   "parent": {
     "type": "L2",
     "chain": "eip155-11155111",

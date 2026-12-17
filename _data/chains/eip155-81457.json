@@ -9,7 +9,8 @@
     "https://blastl2-mainnet.public.blastapi.io",
     "https://blast.blockpi.network/v1/rpc/public",
     "https://blast-rpc.publicnode.com",
-    "wss://blast-rpc.publicnode.com"
+    "wss://blast-rpc.publicnode.com",
+    "https://rpc.swiftnodes.io/rpc/blast?key=${SWIFTNODES_API_KEY}"
   ],
   "faucets": [],
   "nativeCurrency": {
@@ -33,6 +34,11 @@
       "name": "Blast Explorer",
       "url": "https://blastexplorer.io",
       "icon": "blast",
+      "standard": "EIP3091"
+    },
+    {
+      "name": "Codex Scan",
+      "url": "https://scan.codex.io/blast",
       "standard": "EIP3091"
     }
   ],
