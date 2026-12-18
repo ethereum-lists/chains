@@ -1,24 +1,18 @@
 {
-  "name": "POA Network Core",
+  "name": "POA Network Core (Legacy)",
   "chain": "POA",
-  "rpc": ["https://core.poa.network"],
+  "rpc": [],
   "faucets": [],
   "nativeCurrency": {
     "name": "POA Network Core Ether",
     "symbol": "POA",
     "decimals": 18
   },
-  "infoURL": "https://poa.network",
+  "infoURL": "https://poa.net/history/",
   "shortName": "poa",
   "chainId": 99,
   "networkId": 99,
   "slip44": 178,
-  "explorers": [
-    {
-      "name": "blockscout",
-      "url": "https://blockscout.com/poa/core",
-      "icon": "blockscout",
-      "standard": "EIP3091"
-    }
-  ]
+  "status": "deprecated",
+  "explorers": []
 }
