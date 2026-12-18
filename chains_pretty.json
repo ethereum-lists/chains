@@ -54335,7 +54335,7 @@
   "name": "Scroll",
   "chain": "ETH",
   "status": "active",
-  "rpc": ["https://rpc.scroll.io", "https://rpc.ankr.com/scroll", "https://scroll-mainnet.chainstacklabs.com", "https://scroll-rpc.publicnode.com", "wss://scroll-rpc.publicnode.com", "https://scroll-rpc.blockreq.com/v1/rpc/public", "https://rpc.swiftnodes.io/rpc/scroll?key=${SWIFTNODES_API_KEY}", "https://api.blockvectra.com/v1/scroll_mainnet/public"],
+  "rpc": ["https://rpc.scroll.io", "https://rpc.ankr.com/scroll", "https://scroll-mainnet.chainstacklabs.com", "https://scroll-rpc.publicnode.com", "wss://scroll-rpc.publicnode.com", "https://scroll-rpc.blockreq.com/v1/rpc/public", "https://rpc.swiftnodes.io/rpc/scroll?key=${SWIFTNODES_API_KEY}"],
   "faucets": [],
   "nativeCurrency": {
     "name": "Ether",
@@ -64069,21 +64069,6 @@
       "url": "https://ruby.exchange/bridge.html"
     }]
   }
-}, {
-  "name": "Umbra stealth testnet",
-  "chain": "UST",
-  "rpc": [],
-  "faucets": [],
-  "nativeCurrency": {
-    "name": "Ether",
-    "symbol": "ETH",
-    "decimals": 18
-  },
-  "infoURL": "",
-  "shortName": "umbra-testnet",
-  "chainId": 2080448199,
-  "networkId": 2080448199,
-  "explorers": []
 }, {
   "name": "Accumulate Kermit",
   "shortName": "Kermit",
