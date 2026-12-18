@@ -5,7 +5,8 @@
   "chain": "ETH",
   "rpc": [
     "https://rpc.soneium.org",
-    "https://rpc.swiftnodes.io/rpc/soneium?key=${SWIFTNODES_API_KEY}"
+    "https://rpc.swiftnodes.io/rpc/soneium?key=${SWIFTNODES_API_KEY}",
+    "https://api.blockvectra.com/v1/soneium_mainnet/public"
   ],
   "faucets": [],
   "nativeCurrency": {
