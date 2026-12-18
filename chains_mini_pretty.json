@@ -28066,6 +28066,19 @@
   "faucets": [],
   "infoURL": "https://plusmain.net"
 }, {
+  "name": "Kubrix Zircon Testnet",
+  "chainId": 88101,
+  "shortName": "kubrix-zircon",
+  "networkId": 88101,
+  "nativeCurrency": {
+    "name": "Zircon Kubrix",
+    "symbol": "tKBRX",
+    "decimals": 18
+  },
+  "rpc": ["https://zircon-rpc.kubrix.network"],
+  "faucets": ["https://studio.kubrix.network"],
+  "infoURL": "https://kubrix.org"
+}, {
   "name": "Shark Network",
   "chainId": 88118,
   "shortName": "shark",
