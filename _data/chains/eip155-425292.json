@@ -1,0 +1,24 @@
+{
+  "name": "Galaxa Network",
+  "title": "Galaxa Network (GXVM)",
+  "chain": "GXVM",
+  "rpc": ["https://galaxa.org/rpc", "https://galaxa.hs.vc/rpc"],
+  "faucets": ["https://galaxa.org/airdrop"],
+  "nativeCurrency": {
+    "name": "Galaxa",
+    "symbol": "GXVM",
+    "decimals": 18
+  },
+  "features": [{ "name": "EIP155" }],
+  "infoURL": "https://galaxa.org",
+  "shortName": "gxvm",
+  "chainId": 425292,
+  "networkId": 425292,
+  "explorers": [
+    {
+      "name": "Galaxa Explorer",
+      "url": "https://galaxa.org/explorer",
+      "standard": "EIP3091"
+    }
+  ]
+}
