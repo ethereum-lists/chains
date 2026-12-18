@@ -1,0 +1,23 @@
+{
+  "name": "Ulejra Network",
+  "chain": "ULEJRA",
+  "rpc": ["https://rpc.ulejra.org"],
+  "faucets": [],
+  "nativeCurrency": {
+    "name": "Ulejra Network Gas (no value)",
+    "symbol": "ULJGAS",
+    "decimals": 18
+  },
+  "features": [{ "name": "EIP155" }, { "name": "EIP1559" }],
+  "infoURL": "https://ulejra.ai",
+  "shortName": "ulejra",
+  "chainId": 11415,
+  "networkId": 11415,
+  "explorers": [
+    {
+      "name": "Ulejra Network Explorer",
+      "url": "https://explorer-new.ulejra.org",
+      "standard": "EIP3091"
+    }
+  ]
+}
