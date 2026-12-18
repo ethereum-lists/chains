@@ -44363,6 +44363,23 @@
   "chainId": 67588,
   "networkId": 3344
 }, {
+  "name": "Oppar",
+  "chain": "OPR",
+  "rpc": ["https://project--3fd3236c-3dd1-4dc0-8690-842109f9fa62.lovable.app/api/public/rpc"],
+  "features": [{
+    "name": "EIP155"
+  }],
+  "faucets": [],
+  "nativeCurrency": {
+    "name": "Oppar",
+    "symbol": "OPR",
+    "decimals": 18
+  },
+  "infoURL": "https://project--3fd3236c-3dd1-4dc0-8690-842109f9fa62.lovable.app",
+  "shortName": "opr",
+  "chainId": 67727,
+  "networkId": 67727
+}, {
   "name": "Henesys",
   "chain": "Henesys",
   "rpc": ["https://henesys-rpc.msu.io"],
@@ -54318,7 +54335,7 @@
   "name": "Scroll",
   "chain": "ETH",
   "status": "active",
-  "rpc": ["https://rpc.scroll.io", "https://rpc.ankr.com/scroll", "https://scroll-mainnet.chainstacklabs.com", "https://scroll-rpc.publicnode.com", "wss://scroll-rpc.publicnode.com", "https://scroll-rpc.blockreq.com/v1/rpc/public", "https://rpc.swiftnodes.io/rpc/scroll?key=${SWIFTNODES_API_KEY}"],
+  "rpc": ["https://rpc.scroll.io", "https://rpc.ankr.com/scroll", "https://scroll-mainnet.chainstacklabs.com", "https://scroll-rpc.publicnode.com", "wss://scroll-rpc.publicnode.com", "https://scroll-rpc.blockreq.com/v1/rpc/public", "https://rpc.swiftnodes.io/rpc/scroll?key=${SWIFTNODES_API_KEY}", "https://api.blockvectra.com/v1/scroll_mainnet/public"],
   "faucets": [],
   "nativeCurrency": {
     "name": "Ether",
@@ -64052,6 +64069,21 @@
       "url": "https://ruby.exchange/bridge.html"
     }]
   }
+}, {
+  "name": "Umbra stealth testnet",
+  "chain": "UST",
+  "rpc": [],
+  "faucets": [],
+  "nativeCurrency": {
+    "name": "Ether",
+    "symbol": "ETH",
+    "decimals": 18
+  },
+  "infoURL": "",
+  "shortName": "umbra-testnet",
+  "chainId": 2080448199,
+  "networkId": 2080448199,
+  "explorers": []
 }, {
   "name": "Accumulate Kermit",
   "shortName": "Kermit",
