@@ -1,0 +1,22 @@
+{
+  "name": "EGoldChain Testnet",
+  "chain": "EGold",
+  "rpc": ["https://rpc.testnet.gold"],
+  "faucets": [],
+  "nativeCurrency": {
+    "name": "EGold",
+    "symbol": "XAU",
+    "decimals": 18
+  },
+  "infoURL": "https://testnet.gold",
+  "shortName": "egold-testnet",
+  "chainId": 1933,
+  "networkId": 1933,
+  "explorers": [
+    {
+      "name": "TestNet.Gold",
+      "url": "https://testnet.gold",
+      "standard": "EIP3091"
+    }
+  ]
+}
