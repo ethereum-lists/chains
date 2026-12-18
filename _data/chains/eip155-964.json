@@ -1,7 +1,11 @@
 {
   "name": "Subtensor EVM",
   "chain": "Bittensor",
-  "rpc": ["https://lite.chain.opentensor.ai"],
+  "rpc": [
+    "https://lite.chain.opentensor.ai",
+    "https://finney.taowarp.com",
+    "wss://finney.taowarp.com"
+  ],
   "faucets": [],
   "nativeCurrency": {
     "name": "TAO",
