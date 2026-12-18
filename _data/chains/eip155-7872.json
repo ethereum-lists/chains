@@ -1,0 +1,26 @@
+{
+  "name": "NVNM Chain Mainnet",
+  "chain": "NVNM",
+  "rpc": [
+    "https://rpc.nvnm.mainnet.nvnmchain.io",
+    "wss://rpc.nvnm.mainnet.nvnmchain.io"
+  ],
+  "nativeCurrency": {
+    "name": "NVNM USD",
+    "symbol": "nUSD",
+    "decimals": 6
+  },
+  "infoURL": "https://www.nvnmchain.io",
+  "shortName": "nvnm-chain-mainnet",
+  "chainId": 7872,
+  "networkId": 7872,
+  "icon": "nvnm",
+  "explorers": [
+    {
+      "name": "NVNM Scan",
+      "url": "https://scan.nvnm.mainnet.nvnmchain.io",
+      "icon": "nvnm",
+      "standard": "EIP3091"
+    }
+  ]
+}
