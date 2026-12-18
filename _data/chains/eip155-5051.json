@@ -1,25 +1,27 @@
 {
-  "name": "Nollie Skatechain Testnet",
-  "chain": "Skatechain",
-  "rpc": ["https://nollie-rpc.skatechain.org/"],
+  "name": "XDC QNet",
+  "chain": "XDC",
+  "rpc": ["https://5051.xone.sh", "https://5051.qcrpc.xone.sh"],
   "faucets": [],
   "nativeCurrency": {
-    "name": "Ether",
-    "symbol": "ETH",
+    "name": "XinFin",
+    "symbol": "TXDC",
     "decimals": 18
   },
   "features": [{ "name": "EIP155" }],
-  "infoURL": "",
-  "shortName": "nollie-testnet",
+  "infoURL": "https://xinfin.org",
+  "shortName": "xdcqnet",
   "chainId": 5051,
   "networkId": 5051,
-  "icon": "nollie",
+  "icon": "xdc",
   "explorers": [
     {
-      "name": "Nollie Skate Chain Testnet Explorer",
-      "url": "https://nolliescan.skatechain.org",
+      "name": "XDCScan QNet",
+      "url": "https://qnet.xdcscan.io",
+      "icon": "blocksscan",
       "standard": "EIP3091"
     }
   ],
-  "status": "active"
+  "redFlags": ["reusedChainId"],
+  "status": "incubating"
 }
