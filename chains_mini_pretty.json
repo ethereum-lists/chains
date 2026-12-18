@@ -16977,6 +16977,19 @@
   "faucets": [],
   "infoURL": "https://pro.skytradepro.com"
 }, {
+  "name": "KarChain Testnet",
+  "chainId": 7652,
+  "shortName": "krm-test",
+  "networkId": 7652,
+  "nativeCurrency": {
+    "name": "Test KRM",
+    "symbol": "KRM",
+    "decimals": 18
+  },
+  "rpc": ["https://84-235-175-36.sslip.io/rpc"],
+  "faucets": ["https://karchain.vercel.app/#/testnet"],
+  "infoURL": "https://karchain.vercel.app"
+}, {
   "name": "CarrChain Mainnet",
   "chainId": 7667,
   "shortName": "CarrChain-Mainnet",

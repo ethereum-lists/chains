@@ -1,0 +1,24 @@
+{
+  "name": "KarChain Testnet",
+  "chain": "KRM",
+  "rpc": ["https://84-235-175-36.sslip.io/rpc"],
+  "faucets": ["https://karchain.vercel.app/#/testnet"],
+  "nativeCurrency": {
+    "name": "Test KRM",
+    "symbol": "KRM",
+    "decimals": 18
+  },
+  "features": [{ "name": "EIP155" }, { "name": "EIP1559" }],
+  "infoURL": "https://karchain.vercel.app",
+  "shortName": "krm-test",
+  "chainId": 7652,
+  "networkId": 7652,
+  "slip44": 1,
+  "explorers": [
+    {
+      "name": "KarChain Explorer",
+      "url": "https://karchain.vercel.app/#/explorer",
+      "standard": "EIP3091"
+    }
+  ]
+}
