@@ -8,7 +8,8 @@
     "https://unichain-rpc.blockreq.com/v1/rpc/public",
     "wss://unichain-rpc.blockreq.com/v1/rpc/public",
     "https://rpc.swiftnodes.io/rpc/unichain?key=${SWIFTNODES_API_KEY}",
-    "https://rpc.nodeflare.app/unichain/public"
+    "https://rpc.nodeflare.app/unichain/public",
+    "https://api.blockvectra.com/v1/unichain_mainnet/public"
   ],
   "faucets": [],
   "nativeCurrency": {
