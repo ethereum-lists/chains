@@ -5,7 +5,7 @@
   "rpc": ["https://rpc-testnet.haust.app"],
   "features": [{ "name": "EIP155" }],
   "faucets": ["https://faucet.haust.app"],
-  "status": "active",
+  "status": "deprecated",
   "nativeCurrency": {
     "name": "HAUST",
     "symbol": "HAUST",
@@ -16,14 +16,6 @@
   "chainId": 1523903251,
   "networkId": 1523903251,
   "icon": "haust",
-  "explorers": [
-    {
-      "name": "Haust Network Testnet Explorer",
-      "url": "https://explorer-testnet.haust.app",
-      "icon": "haust",
-      "standard": "EIP3091"
-    }
-  ],
   "parent": {
     "type": "L2",
     "chain": "eip155-11155111",
