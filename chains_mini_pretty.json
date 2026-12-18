@@ -22205,7 +22205,7 @@
 }, {
   "name": "IEUM Chain",
   "chainId": 21004,
-  "shortName": "c4ei",
+  "shortName": "ieum",
   "networkId": 21004,
   "nativeCurrency": {
     "name": "IEUM",
@@ -37722,7 +37722,7 @@
     "decimals": 18
   },
   "rpc": ["https://rpc.evm.mirasmanda.uz"],
-  "faucets": ["https://faucet.evm.mirasmanda.uz"],
+  "faucets": [],
   "infoURL": "https://asterium.uz/"
 }, {
   "name": "Mirasmanda UAT Testnet",
@@ -37735,7 +37735,7 @@
     "decimals": 18
   },
   "rpc": ["https://rpc-uat.evm.mirasmanda.uz"],
-  "faucets": ["https://faucet-uat.evm.mirasmanda.uz"],
+  "faucets": [],
   "infoURL": "https://asterium.uz/"
 }, {
   "name": "iTani Network Chain",
