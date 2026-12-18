@@ -19983,6 +19983,21 @@
     "standard": "EIP3091"
   }]
 }, {
+  "name": "Ancorex",
+  "chain": "ANCOREX",
+  "rpc": [],
+  "faucets": [],
+  "nativeCurrency": {
+    "name": "Ancorex",
+    "symbol": "ANCX",
+    "decimals": 18
+  },
+  "infoURL": "https://ancorex.net",
+  "shortName": "ancorex",
+  "chainId": 2510,
+  "networkId": 2510,
+  "status": "incubating"
+}, {
   "name": "Karak Goerli",
   "chain": "Karak",
   "icon": "karak",
@@ -37557,6 +37572,22 @@
   "networkId": 24816,
   "explorers": []
 }, {
+  "name": "Ancorex Testnet",
+  "title": "Ancorex Testnet",
+  "chain": "ANCOREX",
+  "rpc": [],
+  "faucets": [],
+  "nativeCurrency": {
+    "name": "Ancorex",
+    "symbol": "ANCX",
+    "decimals": 18
+  },
+  "infoURL": "https://ancorex.net",
+  "shortName": "ancorex-testnet",
+  "chainId": 25100,
+  "networkId": 25100,
+  "status": "incubating"
+}, {
   "name": "LiquidLayer Mainnet",
   "chain": "LiquidLayer",
   "icon": "lila",
@@ -38132,6 +38163,27 @@
     "url": "https://subnets.avax.network/zeroonemai",
     "standard": "EIP3091"
   }]
+}, {
+  "name": "Aere Network Testnet",
+  "chain": "AERE",
+  "icon": "aere",
+  "rpc": ["https://testnet-rpc.aere.network", "wss://testnet-rpc.aere.network/ws"],
+  "features": [{
+    "name": "EIP155"
+  }, {
+    "name": "EIP1559"
+  }],
+  "faucets": ["https://aere.network/testnet.html"],
+  "nativeCurrency": {
+    "name": "Testnet Aere",
+    "symbol": "tAERE",
+    "decimals": 18
+  },
+  "infoURL": "https://aere.network/testnet.html",
+  "shortName": "aere-testnet",
+  "chainId": 28001,
+  "networkId": 28001,
+  "slip44": 1
 }, {
   "name": "XferChain Mainnet",
   "chain": "XferChain Mainnet",
@@ -62074,6 +62126,21 @@
     "standard": "none"
   }]
 }, {
+  "name": "Umbra Mainnet Stealth",
+  "chain": "USM",
+  "rpc": [],
+  "faucets": [],
+  "nativeCurrency": {
+    "name": "Ether",
+    "symbol": "ETH",
+    "decimals": 18
+  },
+  "infoURL": "",
+  "shortName": "umbra-mainnet",
+  "chainId": 201400007,
+  "networkId": 201400007,
+  "explorers": []
+}, {
   "name": "MyRx PQC Mainnet",
   "chain": "MRXPQ",
   "rpc": ["https://pqc-rpc.myrxwallet.io"],
@@ -64069,6 +64136,21 @@
       "url": "https://ruby.exchange/bridge.html"
     }]
   }
+}, {
+  "name": "Umbra stealth testnet",
+  "chain": "UST",
+  "rpc": [],
+  "faucets": [],
+  "nativeCurrency": {
+    "name": "Ether",
+    "symbol": "ETH",
+    "decimals": 18
+  },
+  "infoURL": "",
+  "shortName": "umbra-testnet",
+  "chainId": 2080448199,
+  "networkId": 2080448199,
+  "explorers": []
 }, {
   "name": "Accumulate Kermit",
   "shortName": "Kermit",

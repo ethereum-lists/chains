@@ -12050,6 +12050,19 @@
   "faucets": [],
   "infoURL": "https://nowchain.co"
 }, {
+  "name": "Ancorex",
+  "chainId": 2510,
+  "shortName": "ancorex",
+  "networkId": 2510,
+  "nativeCurrency": {
+    "name": "Ancorex",
+    "symbol": "ANCX",
+    "decimals": 18
+  },
+  "rpc": [],
+  "faucets": [],
+  "infoURL": "https://ancorex.net"
+}, {
   "name": "Karak Goerli",
   "chainId": 2511,
   "shortName": "karak-goerli",
@@ -22645,6 +22658,19 @@
   "faucets": [],
   "infoURL": "https://recall.network"
 }, {
+  "name": "Ancorex Testnet",
+  "chainId": 25100,
+  "shortName": "ancorex-testnet",
+  "networkId": 25100,
+  "nativeCurrency": {
+    "name": "Ancorex",
+    "symbol": "ANCX",
+    "decimals": 18
+  },
+  "rpc": [],
+  "faucets": [],
+  "infoURL": "https://ancorex.net"
+}, {
   "name": "LiquidLayer Mainnet",
   "chainId": 25186,
   "shortName": "LILA",
@@ -22982,6 +23008,19 @@
   "rpc": ["https://subnets.avax.network/zeroonemai/mainnet/rpc"],
   "faucets": [],
   "infoURL": "https://zeroone.art/"
+}, {
+  "name": "Aere Network Testnet",
+  "chainId": 28001,
+  "shortName": "aere-testnet",
+  "networkId": 28001,
+  "nativeCurrency": {
+    "name": "Testnet Aere",
+    "symbol": "tAERE",
+    "decimals": 18
+  },
+  "rpc": ["https://testnet-rpc.aere.network", "wss://testnet-rpc.aere.network/ws"],
+  "faucets": ["https://aere.network/testnet.html"],
+  "infoURL": "https://aere.network/testnet.html"
 }, {
   "name": "XferChain Mainnet",
   "chainId": 28125,
@@ -37114,6 +37153,19 @@
   "faucets": [],
   "infoURL": "https://gather.network"
 }, {
+  "name": "Umbra Mainnet Stealth",
+  "chainId": 201400007,
+  "shortName": "umbra-mainnet",
+  "networkId": 201400007,
+  "nativeCurrency": {
+    "name": "Ether",
+    "symbol": "ETH",
+    "decimals": 18
+  },
+  "rpc": [],
+  "faucets": [],
+  "infoURL": ""
+}, {
   "name": "MyRx PQC Mainnet",
   "chainId": 203204205,
   "shortName": "myrxpq",
@@ -38283,6 +38335,19 @@
   "rpc": ["https://mainnet.skalenodes.com/v1/elated-tan-skat", "wss://mainnet.skalenodes.com/v1/elated-tan-skat"],
   "faucets": ["https://ruby.exchange/faucet.html", "https://sfuel.mylilius.com/"],
   "infoURL": "https://europahub.network/"
+}, {
+  "name": "Umbra stealth testnet",
+  "chainId": 2080448199,
+  "shortName": "umbra-testnet",
+  "networkId": 2080448199,
+  "nativeCurrency": {
+    "name": "Ether",
+    "symbol": "ETH",
+    "decimals": 18
+  },
+  "rpc": [],
+  "faucets": [],
+  "infoURL": ""
 }, {
   "name": "Accumulate Kermit",
   "chainId": 2478899481,
