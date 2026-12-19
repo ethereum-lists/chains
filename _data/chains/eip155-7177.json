@@ -1,0 +1,32 @@
+{
+  "name": "Abium Network",
+  "chain": "ABM",
+  "icon": "abium",
+  "rpc": ["https://abiumhub.ru/rpc"],
+  "features": [
+    {
+      "name": "EIP155"
+    },
+    {
+      "name": "EIP1559"
+    }
+  ],
+  "faucets": [],
+  "nativeCurrency": {
+    "name": "Abium",
+    "symbol": "ABM",
+    "decimals": 18
+  },
+  "infoURL": "https://abiumhub.ru",
+  "shortName": "abium",
+  "chainId": 7177,
+  "networkId": 7177,
+  "explorers": [
+    {
+      "name": "Abium Explorer",
+      "url": "https://abiumhub.ru/network",
+      "icon": "abium",
+      "standard": "EIP3091"
+    }
+  ]
+}
