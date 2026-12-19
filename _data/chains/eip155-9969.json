@@ -1,7 +1,10 @@
 {
   "name": "Synergy Testnet",
   "chain": "SNRG",
-  "rpc": [],
+  "rpc": [
+    "https://testnet-evm-rpc1.synergy-network.io",
+    "https://testnet-evm-rpc2.synergy-network.io"
+  ],
   "faucets": [],
   "nativeCurrency": {
     "name": "Testnet Synergy Coin",
@@ -13,5 +16,12 @@
   "chainId": 9969,
   "networkId": 9969,
   "icon": "synergy-network",
-  "status": "incubating"
+  "status": "incubating",
+  "explorers": [
+    {
+      "name": "Atlas",
+      "url": "https://atlas.synergy-network.io",
+      "standard": "none"
+    }
+  ]
 }
