@@ -14,5 +14,12 @@
   "infoURL": "https://smartbch.org/",
   "shortName": "smartbch",
   "chainId": 10000,
-  "networkId": 10000
+  "networkId": 10000,
+  "explorers": [
+    {
+      "name": "Codex Scan",
+      "url": "https://scan.codex.io/bch",
+      "standard": "EIP3091"
+    }
+  ]
 }
