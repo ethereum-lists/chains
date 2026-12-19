@@ -121,7 +121,7 @@ npx prettier --write _data/*/*.json
 ## Usages
 ### Tools
  * [MESC](https://paradigmxyz.github.io/mesc)
- * [Bitpont native currency checker](https://github.com/bitpont/integrations/blob/main/docs/network-reference.md#compare-native-currencies-with-a-local-chain-registry)
+ * Bitpont native currency checker ([gas tokens by network](https://www.bitpont.com/learn/multichain-swaps-and-fees/#section-4), [source](https://github.com/bitpont/integrations/blob/main/examples/chain-metadata.mjs))
 
 ### Explorers
  * [Otterscan](https://otterscan.io)
