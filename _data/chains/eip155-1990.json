@@ -1,0 +1,29 @@
+{
+  "name": "QIE Mainnet",
+  "chain": "QIE",
+  "icon": "qie",
+  "rpc": [
+    "https://rpc1mainnet.qie.digital",
+    "https://rpc5mainnet.qie.digital",
+    "https://rpc-pq.qie.digital"
+  ],
+  "faucets": [],
+  "nativeCurrency": {
+    "name": "QIE",
+    "symbol": "QIE",
+    "decimals": 18
+  },
+  "features": [{ "name": "EIP155" }, { "name": "EIP1559" }],
+  "infoURL": "https://qie.digital",
+  "shortName": "qie-mainnet",
+  "chainId": 1990,
+  "networkId": 1990,
+  "explorers": [
+    {
+      "name": "QIE Mainnet Explorer",
+      "url": "https://mainnet.qie.digital",
+      "icon": "qie",
+      "standard": "EIP3091"
+    }
+  ]
+}
