@@ -1,0 +1,12 @@
+{
+  "name": "Plucker Devnet",
+  "chain": "Plucker Devnet",
+  "rpc": ["https://rpc-devnet.plucker.network"],
+  "faucets": [],
+  "nativeCurrency": { "name": "Plucker", "symbol": "PLCK", "decimals": 18 },
+  "infoURL": "https://plucker.network",
+  "shortName": "plkd",
+  "chainId": 249,
+  "networkId": 249,
+  "status": "incubating"
+}

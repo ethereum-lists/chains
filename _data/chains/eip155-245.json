@@ -1,0 +1,31 @@
+{
+  "name": "Plucker Testnet",
+  "chain": "Plucker Testnet",
+  "rpc": ["https://rpc-testnet.plucker.network"],
+  "faucets": ["https://explorer.plucker.network/testnet/"],
+  "nativeCurrency": {
+    "name": "Plucker",
+    "symbol": "PLCK",
+    "decimals": 18
+  },
+  "features": [
+    {
+      "name": "EIP155"
+    },
+    {
+      "name": "EIP1559"
+    }
+  ],
+  "infoURL": "https://plucker.network",
+  "shortName": "plkt",
+  "chainId": 245,
+  "networkId": 245,
+  "explorers": [
+    {
+      "name": "Plucker Testnet Explorer",
+      "url": "https://explorer.plucker.network/testnet",
+      "standard": "none"
+    }
+  ],
+  "icon": "plucker"
+}
