@@ -1,0 +1,35 @@
+{
+  "name": "LuxeChain Testnet",
+  "chain": "LUXE",
+  "rpc": [
+    "https://testnet-rpc.luxecoin.co"
+  ],
+  "faucets": [
+    "https://testnet-faucet.luxecoin.co"
+  ],
+  "nativeCurrency": {
+    "name": "LuxeCoin",
+    "symbol": "LUXE",
+    "decimals": 18
+  },
+  "infoURL": "https://luxecoin.co",
+  "shortName": "luxe-testnet",
+  "chainId": 58930,
+  "networkId": 58930,
+  "slip44": 1,
+  "features": [
+    {
+      "name": "EIP155"
+    },
+    {
+      "name": "EIP1559"
+    }
+  ],
+  "explorers": [
+    {
+      "name": "LuxeChain Testnet Explorer",
+      "url": "https://testnet-explorer.luxecoin.co",
+      "standard": "EIP3091"
+    }
+  ]
+}
