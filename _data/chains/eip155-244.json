@@ -1,0 +1,32 @@
+{
+  "name": "Plucker",
+  "chain": "Plucker",
+  "rpc": ["https://rpc.plucker.network"],
+  "faucets": [],
+  "nativeCurrency": {
+    "name": "Plucker",
+    "symbol": "PLCK",
+    "decimals": 18
+  },
+  "features": [
+    {
+      "name": "EIP155"
+    },
+    {
+      "name": "EIP1559"
+    }
+  ],
+  "infoURL": "https://plucker.network",
+  "shortName": "plk",
+  "chainId": 244,
+  "networkId": 244,
+  "icon": "plucker",
+  "explorers": [
+    {
+      "name": "Plucker Explorer",
+      "url": "https://explorer.plucker.network",
+      "standard": "none"
+    }
+  ],
+  "status": "incubating"
+}
