@@ -1,5 +1,5 @@
 {
-  "name": "CTDN",
+  "name": "CITIDAN Mainnet",
   "chain": "CTDN",
   "rpc": [
     "https://ctdn-node.citidan.com",
@@ -11,23 +11,16 @@
     "symbol": "CTDN",
     "decimals": 18
   },
-  "features": [
-    {
-      "name": "EIP155"
-    },
-    {
-      "name": "EIP1559"
-    }
-  ],
+  "features": [{ "name": "EIP155" }, { "name": "EIP1559" }],
   "infoURL": "https://node.citidan.com",
   "shortName": "ctdn",
   "chainId": 9871,
   "networkId": 9871,
-  "explorers": [
-    {
-      "name": "CTDNScan",
-      "url": "https://rpc.citidan.com",
-      "standard": "EIP3091"
-    }
-  ]
+  "icon": "ctdn",
+  "explorers": [{
+    "name": "CTDNscan",
+    "url": "https://rpc.citidan.com",
+    "icon": "ctdn",
+    "standard": "EIP3091"
+  }]
 }
