@@ -1,0 +1,32 @@
+{
+  "name": "LuxeChain",
+  "chain": "LUXE",
+  "rpc": [
+    "https://rpc.luxecoin.co"
+  ],
+  "features": [
+    {
+      "name": "EIP155"
+    },
+    {
+      "name": "EIP1559"
+    }
+  ],
+  "faucets": [],
+  "nativeCurrency": {
+    "name": "LuxeCoin",
+    "symbol": "LUXE",
+    "decimals": 18
+  },
+  "infoURL": "https://luxecoin.co",
+  "shortName": "luxe",
+  "chainId": 5893,
+  "networkId": 5893,
+  "explorers": [
+    {
+      "name": "LuxeChain Explorer",
+      "url": "https://explorer.luxecoin.co",
+      "standard": "EIP3091"
+    }
+  ]
+}
