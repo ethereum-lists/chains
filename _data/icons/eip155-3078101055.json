@@ -1,0 +1,30 @@
+{
+  "name": "GUT Network",
+  "chain": "GUT",
+  "icon": "gut",
+  "rpc": [
+    "https://rpc.gut.network"
+  ],
+  "features": [
+    { "name": "EIP155" },
+    { "name": "EIP1559" }
+  ],
+  "faucets": [],
+  "nativeCurrency": {
+    "name": "Genius Utility Token",
+    "symbol": "GUT",
+    "decimals": 18
+  },
+  "infoURL": "https://portal.gut.network",
+  "shortName": "gut",
+  "chainId": 3078101055,
+  "networkId": 3078101055,
+  "explorers": [
+    {
+      "name": "GUT Explorer",
+      "url": "https://explorer.gut.network",
+      "standard": "EIP3091",
+      "icon": "gut"
+    }
+  ]
+}
