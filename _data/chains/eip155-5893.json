@@ -1,8 +1,9 @@
 {
   "name": "LuxeChain",
   "chain": "LUXE",
-  "status": "incubating",
-  "rpc": [],
+  "rpc": [
+    "https://rpc.luxecoin.co"
+  ],
   "features": [
     {
       "name": "EIP155"
@@ -20,5 +21,12 @@
   "infoURL": "https://luxecoin.co",
   "shortName": "luxe",
   "chainId": 5893,
-  "networkId": 5893
+  "networkId": 5893,
+  "explorers": [
+    {
+      "name": "LuxeChain Explorer",
+      "url": "https://explorer.luxecoin.co",
+      "standard": "EIP3091"
+    }
+  ]
 }
