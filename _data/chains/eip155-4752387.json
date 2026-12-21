@@ -1,0 +1,17 @@
+{
+  "name": "ISKBets Coin",
+  "chain": "ISKB",
+  "icon": "iskbets",
+  "rpc": ["https://iskbets.lovable.app/api/public/rpc"],
+  "features": [{ "name": "EIP155" }],
+  "faucets": [],
+  "nativeCurrency": {
+    "name": "ISKBets Coin",
+    "symbol": "ISKB",
+    "decimals": 18
+  },
+  "infoURL": "https://iskbets.lovable.app",
+  "shortName": "iskb",
+  "chainId": 4752387,
+  "networkId": 4752387
+}
