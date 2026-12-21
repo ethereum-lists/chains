@@ -1,7 +1,10 @@
 {
   "name": "Tron Nile",
   "chain": "TRON",
-  "rpc": ["https://nile.trongrid.io/jsonrpc"],
+  "rpc": [
+    "https://nile.trongrid.io/jsonrpc",
+    "https://public-tron-nile.rpcnode.dev"
+  ],
   "faucets": [],
   "nativeCurrency": {
     "name": "Tron",
