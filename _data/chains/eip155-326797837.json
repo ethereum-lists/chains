@@ -1,0 +1,26 @@
+{
+  "name": "SE BASE Tensor 2 Net (T2NET)",
+  "chain": "SEBASE",
+  "rpc": [
+    "https://rpc.t2net.jaios-governance.org"
+  ],
+  "faucets": [
+    "https://faucet.t2net.jaios-governance.org"
+  ],
+  "nativeCurrency": {
+    "name": "JSECT2",
+    "symbol": "JSECT2",
+    "decimals": 18
+  },
+  "infoURL": "https://t2net.jaios-governance.org",
+  "shortName": "sebaset2net",
+  "chainId": 326797837,
+  "networkId": 326797837,
+  "explorers": [
+    {
+      "name": "SE BASE Tensor 2 Net Explorer",
+      "url": "https://explorer.t2net.jaios-governance.org",
+      "standard": "EIP3091"
+    }
+  ]
+}
