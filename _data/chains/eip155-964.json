@@ -1,7 +1,10 @@
 {
   "name": "Subtensor EVM",
   "chain": "Bittensor",
-  "rpc": ["https://lite.chain.opentensor.ai"],
+  "rpc": [
+    "https://lite.chain.opentensor.ai",
+    "https://public-bittensor-mainnet.rpcnode.dev"
+  ],
   "faucets": [],
   "nativeCurrency": {
     "name": "TAO",
