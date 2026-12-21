@@ -1,0 +1,17 @@
+{
+  "name": "GSX Mainnet",
+  "chain": "GSX",
+  "rpc": [],
+  "faucets": [],
+  "nativeCurrency": {
+    "name": "GSX",
+    "symbol": "GSX",
+    "decimals": 18
+  },
+  "features": [{ "name": "EIP155" }, { "name": "EIP1559" }],
+  "infoURL": "https://globalsettlement.com",
+  "shortName": "gsx",
+  "chainId": 6779768,
+  "networkId": 6779768,
+  "status": "incubating"
+}
