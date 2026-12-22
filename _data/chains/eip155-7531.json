@@ -1,25 +1,24 @@
 {
-  "name": "Rome Mainnet 0 Palatine",
+  "name": "Rome Rubicon Mainnet",
   "chain": "ROME",
-  "rpc": ["https://palatine-i.mainnet-0.romeprotocol.xyz"],
-  "faucets": ["https://deposit.mainnet-0.romeprotocol.xyz"],
+  "rpc": ["https://rubicon.mainnet.romeprotocol.xyz"],
+  "faucets": [],
   "nativeCurrency": {
-    "name": "RSOL",
-    "symbol": "RSOL",
+    "name": "USDC",
+    "symbol": "USDC",
     "decimals": 18
   },
   "infoURL": "https://rome.builders",
-  "shortName": "rome-mainnet-0-palatine",
+  "shortName": "rome-rubicon",
   "chainId": 7531,
   "networkId": 7531,
   "icon": "rome",
   "explorers": [
     {
-      "name": "Rome Mainnet 0 Palatine Explorer",
-      "url": "https://romescout-palatine-i.mainnet-0.romeprotocol.xyz",
+      "name": "Rome Via Rubicon",
+      "url": "https://explorer.rubicon.mainnet.romeprotocol.xyz",
       "icon": "rome",
       "standard": "EIP3091"
     }
-  ],
-  "status": "active"
+  ]
 }

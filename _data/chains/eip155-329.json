@@ -1,0 +1,25 @@
+{
+  "name": "VirBiCoin",
+  "chain": "VBC",
+  "rpc": ["https://rpc.virbicoin.com"],
+  "faucets": ["https://pool.virbicoin.com/faucet"],
+  "nativeCurrency": {
+    "name": "VBC",
+    "symbol": "VBC",
+    "decimals": 18
+  },
+  "infoURL": "https://www.virbicoin.com",
+  "shortName": "virbicoin",
+  "chainId": 329,
+  "networkId": 329,
+  "icon": "vbc",
+  "explorers": [
+    {
+      "name": "VirBiCoin Explorer",
+      "url": "https://explorer.virbicoin.com",
+      "icon": "vbc",
+      "standard": "EIP3091"
+    }
+  ],
+  "status": "active"
+}

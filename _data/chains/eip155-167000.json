@@ -1,12 +1,13 @@
 {
-  "name": "Taiko Alethia",
+  "name": "Taiko",
   "chain": "ETH",
   "status": "active",
   "icon": "taiko",
   "rpc": [
     "https://rpc.mainnet.taiko.xyz",
     "https://taiko-rpc.publicnode.com",
-    "wss://taiko-rpc.publicnode.com"
+    "wss://taiko-rpc.publicnode.com",
+    "https://rpc.swiftnodes.io/rpc/taiko?key=${SWIFTNODES_API_KEY}"
   ],
   "faucets": [],
   "nativeCurrency": {
@@ -22,11 +23,6 @@
     {
       "name": "etherscan",
       "url": "https://taikoscan.io",
-      "standard": "EIP3091"
-    },
-    {
-      "name": "Routescan",
-      "url": "https://taikoexplorer.com",
       "standard": "EIP3091"
     }
   ]
