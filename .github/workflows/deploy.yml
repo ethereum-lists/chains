@@ -14,16 +14,16 @@ jobs:
         run: |
           ./gradlew run
       - name: Set Node.js 18.x
-        uses: actions/setup-node@v7.1.0
+        uses: actions/setup-node@v7.2.0
         with:
           node-version: 18.x
       - name: Run yarn install
-        uses: borales/actions-yarn@v5
+        uses: borales/actions-yarn@v6
         with:
          dir: 'website'
          cmd: install # will run `yarn install` command
       - name: Run yarn build
-        uses: borales/actions-yarn@v5
+        uses: borales/actions-yarn@v6
         with:
           dir: 'website'
           cmd: run build # will run `yarn test` command     
