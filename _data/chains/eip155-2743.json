@@ -1,0 +1,26 @@
+{
+  "name": "Nabreus",
+  "chain": "NABREUS",
+  "rpc": [
+    "https://evm.nabreus.com/rpc",
+    "https://explorer.nabreus.com/evm-rpc"
+  ],
+  "faucets": [],
+  "nativeCurrency": {
+    "name": "ASHE",
+    "symbol": "ASHE",
+    "decimals": 18
+  },
+  "infoURL": "https://nabreus.com",
+  "shortName": "nabreus",
+  "icon": "nabreus",
+  "chainId": 2743,
+  "networkId": 2743,
+  "explorers": [
+    {
+      "name": "Nabreus Explorer",
+      "url": "https://explorer.nabreus.com",
+      "standard": "EIP3091"
+    }
+  ]
+}
