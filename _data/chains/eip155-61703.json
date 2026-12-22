@@ -1,0 +1,21 @@
+{
+  "name": "Prividium 61703",
+  "chain": "Prividium",
+  "rpc": [],
+  "faucets": [],
+  "nativeCurrency": {
+    "name": "Ether",
+    "symbol": "ETH",
+    "decimals": 18
+  },
+  "features": [{ "name": "EIP155" }],
+  "infoURL": "https://prividium.com",
+  "shortName": "prividium-61703",
+  "chainId": 61703,
+  "networkId": 61703,
+  "explorers": [],
+  "parent": {
+    "type": "L2",
+    "chain": "eip155-1"
+  }
+}

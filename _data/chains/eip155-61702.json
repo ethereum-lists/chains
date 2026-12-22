@@ -1,0 +1,21 @@
+{
+  "name": "Prividium 61702 Testnet",
+  "chain": "Prividium",
+  "rpc": [],
+  "faucets": [],
+  "nativeCurrency": {
+    "name": "Ether",
+    "symbol": "ETH",
+    "decimals": 18
+  },
+  "features": [{ "name": "EIP155" }],
+  "infoURL": "https://prividium.com",
+  "shortName": "prividium-61702",
+  "chainId": 61702,
+  "networkId": 61702,
+  "explorers": [],
+  "parent": {
+    "type": "L2",
+    "chain": "eip155-11155111"
+  }
+}
