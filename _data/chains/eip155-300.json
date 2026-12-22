@@ -2,11 +2,7 @@
   "name": "zkSync Sepolia Testnet (deprecated)",
   "status": "deprecated",
   "chain": "ETH",
-  "rpc": [
-    "https://sepolia.era.zksync.dev",
-    "https://zksync-sepolia.drpc.org",
-    "wss://zksync-sepolia.drpc.org"
-  ],
+  "rpc": [],
   "faucets": [],
   "nativeCurrency": {
     "name": "Ether",
@@ -19,14 +15,6 @@
   "networkId": 300,
   "slip44": 1,
   "icon": "zksync-era",
-  "explorers": [
-    {
-      "name": "zkSync Block Explorer",
-      "url": "https://sepolia.explorer.zksync.io",
-      "icon": "zksync-era",
-      "standard": "EIP3091"
-    }
-  ],
   "parent": {
     "type": "L2",
     "chain": "eip155-11155111",
