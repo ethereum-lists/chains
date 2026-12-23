@@ -15,12 +15,14 @@
     "https://arb1.arbitrum.io/rpc",
     "https://arbitrum-one-rpc.publicnode.com",
     "wss://arbitrum-one-rpc.publicnode.com",
-    "https://rpcfree.com/arbitrum-rpc",
     "https://rpc.satelink.network/rpc/arbitrum",
     "https://xrpc.cl/arbitrum",
     "https://arbitrum-one-rpc.blockreq.com/v1/rpc/public",
+    "wss://arbitrum-one-rpc.blockreq.com/v1/rpc/public",
     "https://rpc.swiftnodes.io/rpc/arbitrum?key=${SWIFTNODES_API_KEY}",
-    "https://api.blockvectra.com/v1/arb_mainnet/public"
+    "https://api.blockvectra.com/v1/arb_mainnet/public",
+    "https://arbitrum.daybreak-rpc.network",
+    "https://holosol.xyz/evm/arbitrum"
   ],
   "faucets": [],
   "explorers": [
@@ -35,9 +37,8 @@
       "standard": "EIP3091"
     },
     {
-      "name": "dexguru",
-      "url": "https://arbitrum.dex.guru",
-      "icon": "dexguru",
+      "name": "Codex Scan",
+      "url": "https://scan.codex.io/arb",
       "standard": "EIP3091"
     }
   ],

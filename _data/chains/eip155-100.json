@@ -14,6 +14,7 @@
     "https://gnosis-rpc.publicnode.com",
     "wss://gnosis-rpc.publicnode.com",
     "https://gnosis-rpc.blockreq.com/v1/rpc/public",
+    "wss://gnosis-rpc.blockreq.com/v1/rpc/public",
     "https://rpc.swiftnodes.io/rpc/gnosis?key=${SWIFTNODES_API_KEY}"
   ],
   "faucets": [
@@ -41,6 +42,11 @@
       "name": "blockscout",
       "url": "https://gnosis.blockscout.com",
       "icon": "blockscout",
+      "standard": "EIP3091"
+    },
+    {
+      "name": "Codex Scan",
+      "url": "https://scan.codex.io/xdai",
       "standard": "EIP3091"
     }
   ]

@@ -4,7 +4,8 @@
   "rpc": [
     "https://rpc.katana.network",
     "https://katana.gateway.tenderly.co/",
-    "https://rpc.katanarpc.com/"
+    "https://rpc.katanarpc.com/",
+    "https://rpc.swiftnodes.io/rpc/katana?key=${SWIFTNODES_API_KEY}"
   ],
   "features": [
     {
@@ -42,6 +43,11 @@
       "name": "katana explorer",
       "url": "https://explorer.katanarpc.com",
       "icon": "katana",
+      "standard": "EIP3091"
+    },
+    {
+      "name": "Codex Scan",
+      "url": "https://scan.codex.io/katana",
       "standard": "EIP3091"
     }
   ],
