@@ -1,0 +1,23 @@
+{
+  "name": "Rapid Chain",
+  "chain": "RAPID",
+  "rpc": ["https://rpc1.rapidchain.io"],
+  "faucets": [],
+  "nativeCurrency": {
+    "name": "RAPID",
+    "symbol": "RAPID",
+    "decimals": 18
+  },
+  "features": [{ "name": "EIP155" }, { "name": "EIP1559" }],
+  "infoURL": "https://rapidchain.io",
+  "shortName": "rapid",
+  "chainId": 29250,
+  "networkId": 29250,
+  "explorers": [
+    {
+      "name": "RapidScan",
+      "url": "https://scan.rapidchain.io",
+      "standard": "none"
+    }
+  ]
+}
