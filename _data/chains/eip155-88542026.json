@@ -1,0 +1,23 @@
+{
+  "name": "APXN Devnet V2",
+  "chain": "APXN",
+  "rpc": ["https://devnet.apxn.network/rpc"],
+  "faucets": ["https://devnet.apxn.network/"],
+  "nativeCurrency": {
+    "name": "Test APXN",
+    "symbol": "tAPXN",
+    "decimals": 18
+  },
+  "infoURL": "https://devnet.apxn.network/",
+  "shortName": "apxn-devnet",
+  "chainId": 88542026,
+  "networkId": 88542026,
+  "explorers": [
+    {
+      "name": "APXN Devnet Explorer",
+      "url": "https://devnet.apxn.network",
+      "standard": "none"
+    }
+  ],
+  "status": "incubating"
+}
