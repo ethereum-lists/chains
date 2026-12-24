@@ -1,7 +1,7 @@
 {
   "name": "MMIX Testnet",
   "chain": "MMIX",
-  "rpc": [],
+  "rpc": ["https://testnet-rpc.mmix.io"],
   "faucets": [],
   "nativeCurrency": {
     "name": "MMIX Coin",
@@ -12,5 +12,12 @@
   "shortName": "mmix-testnet",
   "chainId": 200955,
   "networkId": 200955,
-  "status": "incubating"
+  "status": "active",
+  "explorers": [
+    {
+      "name": "MMIX Testnet Explorer",
+      "url": "https://testnet-explorer.mmix.io",
+      "standard": "EIP3091"
+    }
+  ]
 }
