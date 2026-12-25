@@ -5,7 +5,8 @@
     "https://mainnet.era.zksync.io",
     "https://zksync.drpc.org",
     "wss://zksync.drpc.org",
-    "https://rpc.swiftnodes.io/rpc/zksync?key=${SWIFTNODES_API_KEY}"
+    "https://rpc.swiftnodes.io/rpc/zksync?key=${SWIFTNODES_API_KEY}",
+    "https://api.blockvectra.com/v1/zksync_mainnet/public"
   ],
   "faucets": [],
   "nativeCurrency": {
@@ -34,6 +35,10 @@
   "parent": {
     "type": "L2",
     "chain": "eip155-1",
-    "bridges": [{ "url": "https://bridge.zksync.io/" }]
+    "bridges": [
+      {
+        "url": "https://bridge.zksync.io/"
+      }
+    ]
   }
 }

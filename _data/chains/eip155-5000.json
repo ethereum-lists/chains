@@ -6,7 +6,8 @@
     "https://rpc.mantle.xyz",
     "https://mantle-rpc.publicnode.com",
     "wss://mantle-rpc.publicnode.com",
-    "https://rpc.swiftnodes.io/rpc/mantle?key=${SWIFTNODES_API_KEY}"
+    "https://rpc.swiftnodes.io/rpc/mantle?key=${SWIFTNODES_API_KEY}",
+    "https://api.blockvectra.com/v1/mantle_mainnet/public"
   ],
   "faucets": [],
   "nativeCurrency": {
@@ -38,6 +39,10 @@
   "parent": {
     "type": "L2",
     "chain": "eip155-1",
-    "bridges": [{ "url": "https://bridge.mantle.xyz" }]
+    "bridges": [
+      {
+        "url": "https://bridge.mantle.xyz"
+      }
+    ]
   }
 }
