@@ -1,0 +1,27 @@
+{
+  "name": "FOBIX Testnet",
+  "chain": "FOBIX",
+  "rpc": [
+    "https://rpc-testnet.fobix.network"
+  ],
+  "faucets": [
+    "https://testnet.fobix.network/portal/faucet.html"
+  ],
+  "nativeCurrency": {
+    "name": "FOBIX",
+    "symbol": "FBX",
+    "decimals": 18
+  },
+  "infoURL": "https://testnet.fobix.network",
+  "shortName": "fobix-testnet",
+  "chainId": 20261005,
+  "networkId": 20261005,
+  "slip44": 1,
+  "explorers": [
+    {
+      "name": "FOBIX Testnet Explorer",
+      "url": "https://scan-testnet.fobix.network",
+      "standard": "EIP3091"
+    }
+  ]
+}
