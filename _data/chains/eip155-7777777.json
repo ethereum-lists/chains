@@ -3,7 +3,8 @@
   "chain": "ETH",
   "rpc": [
     "https://rpc.zora.energy/",
-    "https://rpc.swiftnodes.io/rpc/zora?key=${SWIFTNODES_API_KEY}"
+    "https://rpc.swiftnodes.io/rpc/zora?key=${SWIFTNODES_API_KEY}",
+    "https://api.blockvectra.com/v1/zora_mainnet/public"
   ],
   "faucets": [],
   "nativeCurrency": {
