@@ -1,12 +1,8 @@
 {
   "name": "Stakonomy Atlas Chain Testnet 2",
   "chain": "ATLAS",
-  "rpc": [
-    "https://atlasrpc.stakonomy.org"
-  ],
-  "faucets": [
-    "https://stakonomy.org/chain/atlas/faucet"
-  ],
+  "rpc": ["https://atlasrpc.stakonomy.org"],
+  "faucets": ["https://stakonomy.org/chain/atlas/faucet"],
   "nativeCurrency": {
     "name": "STAKO",
     "symbol": "STAKO",
