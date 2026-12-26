@@ -1,0 +1,35 @@
+{
+  "name": "Stakonomy Atlas Chain Testnet 2",
+  "chain": "ATLAS",
+  "rpc": [
+    "https://atlasrpc.stakonomy.org"
+  ],
+  "faucets": [
+    "https://stakonomy.org/chain/atlas/faucet"
+  ],
+  "nativeCurrency": {
+    "name": "STAKO",
+    "symbol": "STAKO",
+    "decimals": 18
+  },
+  "features": [
+    {
+      "name": "EIP155"
+    },
+    {
+      "name": "EIP1559"
+    }
+  ],
+  "infoURL": "https://stakonomy.org/chain/atlas/guides/testnet-2/",
+  "shortName": "stakotest2",
+  "chainId": 27120406,
+  "networkId": 27120406,
+  "icon": "stakonomy",
+  "explorers": [
+    {
+      "name": "StakoScan",
+      "url": "https://stakoscan.com",
+      "standard": "EIP3091"
+    }
+  ]
+}
