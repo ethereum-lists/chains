@@ -2,8 +2,8 @@
   "name": "Tipboxcoin Testnet",
   "chain": "TPBX",
   "icon": "tipboxcoinIcon",
-  "rpc": ["https://testnet-rpc.tipboxcoin.net"],
-  "faucets": ["https://faucet.tipboxcoin.net"],
+  "rpc": [],
+  "faucets": [],
   "nativeCurrency": {
     "name": "Tipboxcoin",
     "symbol": "TPBX",
@@ -13,12 +13,6 @@
   "shortName": "TPBXt",
   "chainId": 4141,
   "networkId": 4141,
-  "slip44": 1,
-  "explorers": [
-    {
-      "name": "Tipboxcoin",
-      "url": "https://testnet.tipboxcoin.net",
-      "standard": "EIP3091"
-    }
-  ]
+  "status": "deprecated",
+  "slip44": 1
 }
