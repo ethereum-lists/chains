@@ -1,0 +1,33 @@
+{
+  "name": "DAC Quantum Chain",
+  "chain": "DAC",
+  "rpc": [
+    "https://rpc.dachain.tech"
+  ],
+  "features": [
+    {
+      "name": "EIP155"
+    },
+    {
+      "name": "EIP1559"
+    }
+  ],
+  "faucets": [],
+  "nativeCurrency": {
+    "name": "DAC Coin",
+    "symbol": "DACC",
+    "decimals": 18
+  },
+  "infoURL": "https://dachain.tech",
+  "shortName": "dac",
+  "chainId": 21892,
+  "networkId": 21892,
+  "slip44": 60,
+  "explorers": [
+    {
+      "name": "DAC Scan",
+      "url": "https://dacscan.io",
+      "standard": "EIP3091"
+    }
+  ]
+}
