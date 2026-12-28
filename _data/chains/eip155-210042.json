@@ -1,0 +1,33 @@
+{
+  "name": "CPPRO Chain Sovereign Mainnet",
+  "chain": "CPPRO",
+  "rpc": [
+    "https://cryptoplatformpro.com/cppro-rpc"
+  ],
+  "faucets": [],
+  "nativeCurrency": {
+    "name": "CryptoPlatformPro",
+    "symbol": "CPPRO",
+    "decimals": 18
+  },
+  "infoURL": "https://cryptoplatformpro.com",
+  "shortName": "cppro",
+  "chainId": 210042,
+  "networkId": 210042,
+  "explorers": [
+    {
+      "name": "CPPROScan",
+      "url": "https://cryptoplatformpro.com/cppro-chain/",
+      "standard": "EIP3091"
+    }
+  ],
+  "parent": {
+    "type": "L2",
+    "chain": "eip155-8453",
+    "bridges": [
+      {
+        "url": "https://bridge.cryptoplatformpro.com"
+      }
+    ]
+  }
+}
