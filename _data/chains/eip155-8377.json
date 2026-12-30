@@ -2,7 +2,7 @@
   "name": "Terracoin Mainnet",
   "title": "Terracoin Mainnet",
   "chain": "TER",
-  "rpc": [],
+  "rpc": ["https://rpc.terracoin.cc", "wss://rpc.terracoin.cc/ws"],
   "features": [{ "name": "EIP155" }, { "name": "EIP1559" }],
   "faucets": [],
   "nativeCurrency": {
@@ -14,5 +14,11 @@
   "shortName": "ter",
   "chainId": 8377,
   "networkId": 8377,
-  "status": "incubating"
+  "explorers": [
+    {
+      "name": "Terracoin Block Explorer",
+      "url": "https://scan.terracoin.cc",
+      "standard": "EIP3091"
+    }
+  ]
 }
