@@ -1,0 +1,16 @@
+{
+  "name": "MyRx PQC Testnet",
+  "chain": "MRXPQT",
+  "rpc": ["https://pqc-testnet-rpc.myrxwallet.io"],
+  "faucets": ["https://faucet-testnet.myrxwallet.io"],
+  "nativeCurrency": {
+    "name": "MyRx PQC Test Token",
+    "symbol": "tMRXPQ",
+    "decimals": 18
+  },
+  "infoURL": "https://myrxwallet.io",
+  "shortName": "myrxpqt",
+  "chainId": 1024087,
+  "networkId": 1024087,
+  "explorers": []
+}

@@ -1,0 +1,24 @@
+{
+  "name": "Kubrix Zircon Testnet",
+  "chain": "KBRX",
+  "icon": "kubrix",
+  "rpc": ["https://zircon-rpc.kubrix.network"],
+  "faucets": ["https://studio.kubrix.network"],
+  "nativeCurrency": {
+    "name": "Zircon Kubrix",
+    "symbol": "tKBRX",
+    "decimals": 18
+  },
+  "infoURL": "https://kubrix.org",
+  "shortName": "kubrix-zircon",
+  "chainId": 88101,
+  "networkId": 88101,
+  "explorers": [
+    {
+      "name": "KubrixScan Explorer",
+      "url": "https://explorer.kubrix.network",
+      "icon": "kubrix",
+      "standard": "EIP3091"
+    }
+  ]
+}

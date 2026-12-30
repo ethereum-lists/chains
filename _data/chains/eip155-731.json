@@ -1,0 +1,32 @@
+{
+  "name": "Telcoin Network",
+  "chain": "TEL",
+  "icon": "telcoin",
+  "rpc": ["https://rpc.telcoin.network"],
+  "features": [{ "name": "EIP155" }, { "name": "EIP1559" }],
+  "faucets": [],
+  "nativeCurrency": {
+    "name": "Telcoin",
+    "symbol": "TEL",
+    "decimals": 18
+  },
+  "infoURL": "https://telcoin.network",
+  "shortName": "tn",
+  "chainId": 731,
+  "networkId": 731,
+  "status": "active",
+  "explorers": [
+    {
+      "name": "telscan.io",
+      "url": "https://telscan.io",
+      "icon": "telcoin",
+      "standard": "EIP3091"
+    },
+    {
+      "name": "telscan.xyz",
+      "url": "https://telscan.xyz",
+      "icon": "telcoin",
+      "standard": "EIP3091"
+    }
+  ]
+}

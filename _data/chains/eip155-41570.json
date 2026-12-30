@@ -1,0 +1,26 @@
+{
+  "name": "AIST Testnet",
+  "title": "AIST Network Testnet",
+  "chain": "AIST",
+  "rpc": ["https://rpc.aistchain.org"],
+  "faucets": ["https://app.aistchain.org"],
+  "nativeCurrency": {
+    "name": "AIST",
+    "symbol": "AIST",
+    "decimals": 18
+  },
+  "features": [{ "name": "EIP155" }],
+  "infoURL": "https://aistchain.org",
+  "shortName": "aist-testnet",
+  "chainId": 41570,
+  "networkId": 41570,
+  "slip44": 1,
+  "explorers": [
+    {
+      "name": "AIST Scan",
+      "url": "https://scan.aistchain.org",
+      "standard": "none"
+    }
+  ],
+  "status": "active"
+}

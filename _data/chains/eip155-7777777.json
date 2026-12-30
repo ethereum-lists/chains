@@ -1,7 +1,10 @@
 {
   "name": "Zora",
   "chain": "ETH",
-  "rpc": ["https://rpc.zora.energy/"],
+  "rpc": [
+    "https://rpc.zora.energy/",
+    "https://rpc.swiftnodes.io/rpc/zora?key=${SWIFTNODES_API_KEY}"
+  ],
   "faucets": [],
   "nativeCurrency": {
     "name": "Ether",
@@ -17,6 +20,11 @@
     {
       "name": "Zora Network Explorer",
       "url": "https://explorer.zora.energy",
+      "standard": "EIP3091"
+    },
+    {
+      "name": "Codex Scan",
+      "url": "https://scan.codex.io/zora",
       "standard": "EIP3091"
     }
   ]

@@ -1,7 +1,10 @@
 {
   "name": "Plasma Mainnet",
   "chain": "Plasma",
-  "rpc": ["https://rpc.plasma.to"],
+  "rpc": [
+    "https://rpc.plasma.to",
+    "https://rpc.swiftnodes.io/rpc/plasma?key=${SWIFTNODES_API_KEY}"
+  ],
   "faucets": [],
   "nativeCurrency": {
     "name": "Plasma",
@@ -17,6 +20,11 @@
     {
       "name": "Routescan",
       "url": "https://plasmascan.to",
+      "standard": "EIP3091"
+    },
+    {
+      "name": "Codex Scan",
+      "url": "https://scan.codex.io/plasma",
       "standard": "EIP3091"
     }
   ]

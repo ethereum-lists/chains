@@ -1,0 +1,23 @@
+{
+  "name": "ZIGChain",
+  "chain": "ZIG",
+  "rpc": ["https://public-zigchain-evm-rpc.numia.xyz"],
+  "features": [{ "name": "EIP155" }, { "name": "EIP1559" }],
+  "faucets": [],
+  "nativeCurrency": {
+    "name": "ZIG",
+    "symbol": "ZIG",
+    "decimals": 18
+  },
+  "infoURL": "https://zigchain.com/",
+  "shortName": "zigchain",
+  "chainId": 944,
+  "networkId": 944,
+  "explorers": [
+    {
+      "name": "ZIGScan",
+      "url": "https://zigscan.org",
+      "standard": "EIP3091"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "name": "Arithmos",
+  "chain": "ARITHM",
+  "icon": "arithmos",
+  "rpc": ["https://rpc.arithmos.fun"],
+  "faucets": [],
+  "nativeCurrency": {
+    "name": "ARITHMOS",
+    "symbol": "ARITHM",
+    "decimals": 18
+  },
+  "infoURL": "https://arithmos.fun",
+  "shortName": "arithmos",
+  "chainId": 7777002,
+  "networkId": 7777002,
+  "explorers": [
+    {
+      "name": "Arithmos Explorer",
+      "url": "https://explorer.arithmos.fun",
+      "icon": "arithmos",
+      "standard": "EIP3091"
+    }
+  ],
+  "status": "active"
+}

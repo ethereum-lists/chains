@@ -7,7 +7,7 @@
     "wss://rpc-gel.inkonchain.com",
     "wss://rpc-qnd.inkonchain.com"
   ],
-  "faucets": ["https://inkonchain.com/faucet"],
+  "faucets": [],
   "features": [{ "name": "EIP155" }, { "name": "EIP1559" }],
   "nativeCurrency": {
     "name": "Ether",
@@ -22,6 +22,11 @@
     {
       "name": "Ink Explorer",
       "url": "https://explorer.inkonchain.com",
+      "standard": "EIP3091"
+    },
+    {
+      "name": "Codex Scan",
+      "url": "https://scan.codex.io/ink",
       "standard": "EIP3091"
     }
   ],

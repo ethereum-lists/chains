@@ -5,7 +5,7 @@
     "https://evm-rpc-testnet.sei-apis.com",
     "wss://evm-ws-testnet.sei-apis.com"
   ],
-  "faucets": ["https://atlantic-2.app.sei.io/faucet"],
+  "faucets": [],
   "nativeCurrency": {
     "name": "Sei",
     "symbol": "SEI",
@@ -18,8 +18,8 @@
   "icon": "sei",
   "explorers": [
     {
-      "name": "Seitrace",
-      "url": "https://seitrace.com",
+      "name": "Seiscan",
+      "url": "https://testnet.seiscan.io",
       "standard": "EIP3091"
     }
   ]

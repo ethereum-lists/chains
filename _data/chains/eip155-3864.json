@@ -1,0 +1,30 @@
+{
+  "name": "Haust Network",
+  "chain": "HAUST",
+  "rpc": ["https://rpc.haust.gateway.fm", "wss://rpc.haust.gateway.fm/ws"],
+  "faucets": [],
+  "features": [{ "name": "EIP155" }, { "name": "EIP1559" }],
+  "nativeCurrency": {
+    "name": "Haust",
+    "symbol": "HAUST",
+    "decimals": 18
+  },
+  "infoURL": "https://haust.network/",
+  "shortName": "haust-network",
+  "chainId": 3864,
+  "networkId": 3864,
+  "icon": "haust",
+  "explorers": [
+    {
+      "name": "Haustscan",
+      "url": "https://haustscan.com",
+      "icon": "haust",
+      "standard": "EIP3091"
+    }
+  ],
+  "parent": {
+    "type": "L2",
+    "chain": "eip155-1",
+    "bridges": [{ "url": "https://haustbridge.com" }]
+  }
+}
