@@ -1,9 +1,7 @@
 {
   "name": "DAC Testnet",
   "chain": "DAC",
-  "rpc": [
-    "https://rpctest.dachain.tech"
-  ],
+  "rpc": ["https://rpctest.dachain.tech"],
   "features": [
     {
       "name": "EIP155"
@@ -12,9 +10,7 @@
       "name": "EIP1559"
     }
   ],
-  "faucets": [
-    "https://faucet.dachain.tech"
-  ],
+  "faucets": ["https://faucet.dachain.tech"],
   "nativeCurrency": {
     "name": "Testnet DAC Coin",
     "symbol": "tDACC",
