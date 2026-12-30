@@ -1,0 +1,18 @@
+{
+  "name": "Terracoin Mainnet",
+  "title": "Terracoin Mainnet",
+  "chain": "TER",
+  "rpc": [],
+  "features": [{ "name": "EIP155" }, { "name": "EIP1559" }],
+  "faucets": [],
+  "nativeCurrency": {
+    "name": "Terracoin",
+    "symbol": "TER",
+    "decimals": 18
+  },
+  "infoURL": "https://terracoin.cc",
+  "shortName": "ter",
+  "chainId": 8377,
+  "networkId": 8377,
+  "status": "incubating"
+}
