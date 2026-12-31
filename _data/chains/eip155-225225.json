@@ -1,0 +1,24 @@
+{
+  "name": "CIDE Network",
+  "chain": "CIDE",
+  "rpc": [
+    "https://cidenetwork.com/relay/evm-rpc"
+  ],
+  "faucets": [],
+  "nativeCurrency": {
+    "name": "CIDE Coin",
+    "symbol": "CIDE",
+    "decimals": 18
+  },
+  "infoURL": "https://cidenetwork.com",
+  "shortName": "cide",
+  "chainId": 225225,
+  "networkId": 225225,
+  "explorers": [
+    {
+      "name": "CIDE Explorer",
+      "url": "https://cidenetwork.com/tr/explorer",
+      "standard": "none"
+    }
+  ]
+}
