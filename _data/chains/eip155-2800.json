@@ -1,8 +1,12 @@
 {
-  "name": "AERE Network",
+  "name": "Aere Network",
   "chain": "AERE",
   "icon": "aere",
-  "rpc": ["https://rpc.aere.network", "https://rpc2.aere.network"],
+  "rpc": [
+    "https://rpc.aere.network",
+    "https://rpc2.aere.network",
+    "wss://wss.aere.network"
+  ],
   "features": [{ "name": "EIP155" }, { "name": "EIP1559" }],
   "faucets": [],
   "nativeCurrency": {
@@ -16,7 +20,7 @@
   "networkId": 2800,
   "explorers": [
     {
-      "name": "AERE Explorer",
+      "name": "Aere Explorer",
       "url": "https://explorer.aere.network",
       "standard": "EIP3091"
     }
