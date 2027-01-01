@@ -11,6 +11,7 @@
     "https://rpcfree.com/base-rpc",
     "https://rpc.baseazul.dev",
     "https://rpc.satelink.network/rpc/base",
+    "https://xrpc.sh/base",
     "https://xrpc.cl/base",
     "https://base-rpc.blockreq.com/v1/rpc/public",
     "wss://base-rpc.blockreq.com/v1/rpc/public",
@@ -44,6 +45,12 @@
     {
       "name": "Codex Scan",
       "url": "https://scan.codex.io/base",
+      "standard": "EIP3091"
+    },
+    {
+      "name": "XRPC Base Explorer",
+      "url": "https://scan-base.xrpc.sh",
+      "icon": "blockscout",
       "standard": "EIP3091"
     }
   ],
