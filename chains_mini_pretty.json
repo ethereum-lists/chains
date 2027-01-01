@@ -1273,7 +1273,7 @@
   "faucets": [],
   "infoURL": "https://six.network/"
 }, {
-  "name": "POA Network Core",
+  "name": "POA Network Core (Legacy)",
   "chainId": 99,
   "shortName": "poa",
   "networkId": 99,
@@ -1282,9 +1282,9 @@
     "symbol": "POA",
     "decimals": 18
   },
-  "rpc": ["https://core.poa.network"],
+  "rpc": [],
   "faucets": [],
-  "infoURL": "https://poa.network"
+  "infoURL": "https://poa.net/history/"
 }, {
   "name": "Gnosis",
   "chainId": 100,
