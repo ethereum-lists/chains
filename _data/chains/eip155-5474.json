@@ -1,0 +1,23 @@
+{
+  "name": "Kisinode Testnet",
+  "title": "Kisinode Post-Quantum Testnet (Ethereum wallets can read but not send)",
+  "chain": "KISI",
+  "rpc": ["https://rpc.kevincode.space", "wss://rpc.kevincode.space"],
+  "faucets": ["https://faucet.kevincode.space"],
+  "nativeCurrency": {
+    "name": "Kisi",
+    "symbol": "KISI",
+    "decimals": 18
+  },
+  "infoURL": "https://kisinode.kevincode.space",
+  "shortName": "kisinode",
+  "chainId": 5474,
+  "networkId": 5474,
+  "explorers": [
+    {
+      "name": "KisiScan",
+      "url": "https://kisiscan.kevincode.space",
+      "standard": "EIP3091"
+    }
+  ]
+}
