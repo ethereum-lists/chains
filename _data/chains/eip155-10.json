@@ -9,6 +9,7 @@
     "wss://optimism.gateway.tenderly.co",
     "https://optimism.drpc.org",
     "wss://optimism.drpc.org",
+    "https://xrpc.sh/optimism",
     "https://xrpc.cl/optimism",
     "https://optimism-rpc.blockreq.com/v1/rpc/public",
     "wss://optimism-rpc.blockreq.com/v1/rpc/public",
@@ -41,6 +42,12 @@
     {
       "name": "Codex Scan",
       "url": "https://scan.codex.io/opti",
+      "standard": "EIP3091"
+    },
+    {
+      "name": "XRPC Optimism Explorer",
+      "url": "https://scan.xrpc.sh",
+      "icon": "blockscout",
       "standard": "EIP3091"
     }
   ]

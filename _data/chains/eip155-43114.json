@@ -6,6 +6,7 @@
     "https://api.avax.network/ext/bc/C/rpc",
     "https://avalanche-c-chain-rpc.publicnode.com",
     "wss://avalanche-c-chain-rpc.publicnode.com",
+    "https://xrpc.sh/avalanche",
     "https://xrpc.cl/avalanche",
     "https://avalanche-rpc.blockreq.com/v1/rpc/public",
     "wss://avalanche-rpc.blockreq.com/v1/rpc/public",
@@ -47,6 +48,12 @@
     {
       "name": "Codex Scan",
       "url": "https://scan.codex.io/avax",
+      "standard": "EIP3091"
+    },
+    {
+      "name": "XRPC Avalanche Explorer",
+      "url": "https://scan-avax.xrpc.sh",
+      "icon": "blockscout",
       "standard": "EIP3091"
     }
   ]

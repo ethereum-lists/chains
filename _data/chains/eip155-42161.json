@@ -16,6 +16,7 @@
     "https://arbitrum-one-rpc.publicnode.com",
     "wss://arbitrum-one-rpc.publicnode.com",
     "https://rpc.satelink.network/rpc/arbitrum",
+    "https://xrpc.sh/arbitrum",
     "https://xrpc.cl/arbitrum",
     "https://arbitrum-one-rpc.blockreq.com/v1/rpc/public",
     "wss://arbitrum-one-rpc.blockreq.com/v1/rpc/public",
@@ -39,6 +40,12 @@
     {
       "name": "Codex Scan",
       "url": "https://scan.codex.io/arb",
+      "standard": "EIP3091"
+    },
+    {
+      "name": "XRPC Arbitrum Explorer",
+      "url": "https://scan-arb.xrpc.sh",
+      "icon": "blockscout",
       "standard": "EIP3091"
     }
   ],
