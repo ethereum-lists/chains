@@ -1,0 +1,17 @@
+{
+  "name": "Kin Testnet",
+  "chain": "KYN",
+  "icon": "kin",
+  "rpc": ["https://rpc.kinidentity.com"],
+  "features": [{ "name": "EIP155" }, { "name": "EIP1559" }],
+  "faucets": [],
+  "nativeCurrency": {
+    "name": "KYN",
+    "symbol": "KYN",
+    "decimals": 18
+  },
+  "infoURL": "https://kinidentity.com",
+  "shortName": "kyn-testnet",
+  "chainId": 596596,
+  "networkId": 596596
+}
