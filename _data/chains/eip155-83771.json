@@ -1,0 +1,28 @@
+{
+  "name": "Terracoin Testnet",
+  "title": "Terracoin Testnet",
+  "chain": "TER",
+  "rpc": [
+    "https://testnet-rpc.terracoin.cc",
+    "wss://testnet-rpc.terracoin.cc/ws"
+  ],
+  "features": [{ "name": "EIP155" }, { "name": "EIP1559" }],
+  "faucets": ["https://testnet.terracoin.cc/en/faucet"],
+  "nativeCurrency": {
+    "name": "Terracoin",
+    "symbol": "TER",
+    "decimals": 18
+  },
+  "infoURL": "https://testnet.terracoin.cc",
+  "shortName": "ter-testnet",
+  "chainId": 83771,
+  "networkId": 83771,
+  "slip44": 1,
+  "explorers": [
+    {
+      "name": "Terracoin Block Explorer",
+      "url": "https://testnet-explorer.terracoin.cc",
+      "standard": "EIP3091"
+    }
+  ]
+}
