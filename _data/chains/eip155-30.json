@@ -4,7 +4,8 @@
   "rpc": [
     "https://public-node.rsk.co",
     "https://mycrypto.rsk.co",
-    "https://rpc.swiftnodes.io/rpc/rootstock?key=${SWIFTNODES_API_KEY}"
+    "https://rpc.swiftnodes.io/rpc/rootstock?key=${SWIFTNODES_API_KEY}",
+    "https://api.blockvectra.com/v1/rootstock_mainnet/public"
   ],
   "faucets": [],
   "icon": "rootstock",
