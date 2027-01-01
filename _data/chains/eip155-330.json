@@ -1,0 +1,23 @@
+{
+  "name": "PNX Mainnet",
+  "chain": "PNX",
+  "icon": "pnx",
+  "rpc": ["https://rpc.pnxchain.com"],
+  "faucets": [],
+  "nativeCurrency": {
+    "name": "PNX",
+    "symbol": "PNX",
+    "decimals": 18
+  },
+  "infoURL": "https://pnxchain.com",
+  "shortName": "pnx",
+  "chainId": 330,
+  "networkId": 330,
+  "explorers": [
+    {
+      "name": "PNXScan",
+      "url": "https://pnxscan.io",
+      "standard": "EIP3091"
+    }
+  ]
+}
