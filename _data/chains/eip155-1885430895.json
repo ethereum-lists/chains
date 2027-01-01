@@ -1,0 +1,23 @@
+{
+  "name": "PADO Mainnet",
+  "chain": "PADO",
+  "rpc": ["https://rpc.pado.trade"],
+  "faucets": [],
+  "nativeCurrency": {
+    "name": "PADO",
+    "symbol": "PADO",
+    "decimals": 18
+  },
+  "infoURL": "https://wallet.pado.trade",
+  "shortName": "pado",
+  "chainId": 1885430895,
+  "networkId": 1885430895,
+  "icon": "pado",
+  "explorers": [
+    {
+      "name": "PADO Explorer",
+      "url": "https://scan.pado.trade",
+      "standard": "EIP3091"
+    }
+  ]
+}
