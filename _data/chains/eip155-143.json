@@ -4,9 +4,17 @@
   "icon": "monad",
   "rpc": [
     "https://rpc.monad.xyz",
-    "https://rpc.swiftnodes.io/rpc/monad?key=${SWIFTNODES_API_KEY}"
+    "https://rpc.swiftnodes.io/rpc/monad?key=${SWIFTNODES_API_KEY}",
+    "https://holosol.xyz/evm/monad"
   ],
-  "features": [{ "name": "EIP155" }, { "name": "EIP1559" }],
+  "features": [
+    {
+      "name": "EIP155"
+    },
+    {
+      "name": "EIP1559"
+    }
+  ],
   "faucets": [],
   "nativeCurrency": {
     "name": "Monad",
