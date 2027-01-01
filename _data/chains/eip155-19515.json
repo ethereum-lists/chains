@@ -3,7 +3,7 @@
   "chain": "SEC",
   "icon": "secIcon",
   "rpc": ["https://testnet-rpc.secexplorer.io"],
-  "faucets": ["https://faucet.secexplorer.io"],
+  "faucets": [],
   "nativeCurrency": {
     "name": "SEP",
     "symbol": "SEP",
@@ -13,11 +13,5 @@
   "shortName": "SEPt",
   "chainId": 19515,
   "networkId": 19515,
-  "explorers": [
-    {
-      "name": "SEC Testnet Explorer",
-      "url": "https://testnet.secexplorer.io",
-      "standard": "EIP3091"
-    }
-  ]
+  "explorers": []
 }
