@@ -1,0 +1,23 @@
+{
+  "name": "Qedem Testnet",
+  "chain": "QDM",
+  "rpc": ["https://rpc.qedem.net"],
+  "faucets": ["https://faucet.qedem.net"],
+  "nativeCurrency": {
+    "name": "Qedem",
+    "symbol": "QDM",
+    "decimals": 18
+  },
+  "infoURL": "https://qedem.org",
+  "shortName": "tqdm",
+  "chainId": 16180339,
+  "networkId": 16180339,
+  "slip44": 1,
+  "explorers": [
+    {
+      "name": "Qedem Testnet Explorer",
+      "url": "https://explorer.qedem.net",
+      "standard": "EIP3091"
+    }
+  ]
+}
