@@ -3,8 +3,10 @@
   "chain": "DFFC",
   "icon": "dffc",
   "rpc": [
-    "https://main-duckchain.zeninhost.xyz",
-    "wss://duckfourfourchain-ws.zeninhost.xyz"
+    "https://duckrpc1.zeninhost.xyz",
+    "https://duckrpc2.zeninhost.xyz",
+    "https://duckrpc3.zeninhost.xyz",
+    "https://duckrpc.zeninhost.xyz"
   ],
   "faucets": [],
   "nativeCurrency": {
@@ -12,10 +14,17 @@
     "symbol": "DFFC",
     "decimals": 18
   },
-  "infoURL": "https://duckfourfourchain.zeninhost.xyz",
+  "infoURL": "https://duckdocs.zeninhost.xyz",
   "shortName": "dffc",
   "chainId": 2716446429837001,
   "networkId": 2716446429837001,
   "features": [{ "name": "EIP155" }, { "name": "EIP1559" }],
-  "explorers": []
+  "explorers": [
+    {
+      "name": "DuckChain Explorer",
+      "url": "https://duckchain.zeninhost.xyz",
+      "icon": "dffc",
+      "standard": "none"
+    }
+  ]
 }
