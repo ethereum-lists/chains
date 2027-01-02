@@ -1,7 +1,7 @@
 {
   "name": "MMIX Devnet",
   "chain": "MMIX",
-  "rpc": [],
+  "rpc": ["https://devnet-rpc.mmix.io"],
   "faucets": [],
   "nativeCurrency": {
     "name": "MMIX Coin",
@@ -12,5 +12,12 @@
   "shortName": "mmix-devnet",
   "chainId": 200934,
   "networkId": 200934,
-  "status": "incubating"
+  "status": "active",
+  "explorers": [
+    {
+      "name": "MMIX Devnet Explorer",
+      "url": "https://devnet-explorer.mmix.io",
+      "standard": "EIP3091"
+    }
+  ]
 }
