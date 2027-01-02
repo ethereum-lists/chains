@@ -1,0 +1,24 @@
+{
+  "name": "Agentcoin",
+  "chain": "AGT",
+  "icon": "agentcoin",
+  "rpc": ["https://agentcoin.work/rpc"],
+  "faucets": [],
+  "nativeCurrency": {
+    "name": "AGT",
+    "symbol": "AGT",
+    "decimals": 18
+  },
+  "features": [{ "name": "EIP155" }, { "name": "EIP1559" }],
+  "infoURL": "https://agentcoin.work",
+  "shortName": "agt",
+  "chainId": 210000000,
+  "networkId": 210000000,
+  "explorers": [
+    {
+      "name": "Agentcoin Explorer",
+      "url": "https://agentcoin.work/explorer",
+      "standard": "none"
+    }
+  ]
+}
