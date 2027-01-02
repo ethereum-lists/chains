@@ -4,8 +4,8 @@
   "rpc": ["https://rpc.ulejra.org"],
   "faucets": [],
   "nativeCurrency": {
-    "name": "Ulejra Network Gas (no value)",
-    "symbol": "ULJGAS",
+    "name": "Ulejra Network Unit (no value)",
+    "symbol": "ULUNIT",
     "decimals": 18
   },
   "features": [{ "name": "EIP155" }, { "name": "EIP1559" }],
@@ -16,7 +16,7 @@
   "explorers": [
     {
       "name": "Ulejra Network Explorer",
-      "url": "https://explorer-new.ulejra.org",
+      "url": "https://explorer.ulejra.org",
       "standard": "EIP3091"
     }
   ]
