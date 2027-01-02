@@ -2,7 +2,12 @@
   "name": "DuckFourFourChain",
   "chain": "DFFC",
   "icon": "dffc",
-  "rpc": ["https://duckrpc.zeninhost.xyz"],
+  "rpc": [
+    "https://duckrpc1.zeninhost.xyz",
+    "https://duckrpc2.zeninhost.xyz",
+    "https://duckrpc3.zeninhost.xyz",
+    "https://duckrpc.zeninhost.xyz"
+  ],
   "faucets": [],
   "nativeCurrency": {
     "name": "DuckFourFourCoin",
