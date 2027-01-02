@@ -1,0 +1,21 @@
+{
+  "name": "Prividium 20250714",
+  "chain": "Prividium",
+  "rpc": [],
+  "faucets": [],
+  "nativeCurrency": {
+    "name": "Ether",
+    "symbol": "ETH",
+    "decimals": 18
+  },
+  "features": [{ "name": "EIP155" }],
+  "infoURL": "https://prividium.com",
+  "shortName": "prividium-20250714",
+  "chainId": 20250714,
+  "networkId": 20250714,
+  "explorers": [],
+  "parent": {
+    "type": "L2",
+    "chain": "eip155-1"
+  }
+}
