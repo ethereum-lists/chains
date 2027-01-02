@@ -1,0 +1,28 @@
+{
+  "name": "SovereignGlobalWealthChain / Kronos Apex",
+  "chain": "JOC3",
+  "network": "mainnet",
+  "rpc": [
+    "https://four8b-5.onrender.com/rpc"
+  ],
+  "faucets": [
+    "https://four8b-5.onrender.com/api/rpc/faucet",
+    "https://four8b-5.onrender.com/faucet"
+  ],
+  "nativeCurrency": {
+    "name": "Sovereign Global Wealth Token",
+    "symbol": "JOC3",
+    "decimals": 18
+  },
+  "infoURL": "https://four8b-5.onrender.com",
+  "shortName": "joc3",
+  "chainId": 7773001,
+  "networkId": 7773001,
+  "explorers": [
+    {
+      "name": "SovereignGlobalWealthChain Explorer",
+      "url": "https://four8b-5.onrender.com/explorer",
+      "standard": "EIP3091"
+    }
+  ]
+}
