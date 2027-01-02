@@ -1,0 +1,25 @@
+{
+  "name": "AnyChain Mainnet",
+  "chain": "ANC",
+  "icon": "anychain",
+  "rpc": ["https://mainnet.anychainscan.org"],
+  "features": [{ "name": "EIP155" }, { "name": "EIP1559" }],
+  "faucets": [],
+  "nativeCurrency": {
+    "name": "AnyChain",
+    "symbol": "ANC",
+    "decimals": 18
+  },
+  "infoURL": "https://anychain.network",
+  "shortName": "anc",
+  "chainId": 5108,
+  "networkId": 5108,
+  "explorers": [
+    {
+      "name": "AnyChain Explorer",
+      "url": "https://anychainscan.com",
+      "icon": "anychain",
+      "standard": "EIP3091"
+    }
+  ]
+}
