@@ -4,7 +4,8 @@
   "rpc": [
     "https://evm-rpc.sei-apis.com",
     "wss://evm-ws.sei-apis.com",
-    "https://rpc.swiftnodes.io/rpc/sei?key=${SWIFTNODES_API_KEY}"
+    "https://rpc.swiftnodes.io/rpc/sei?key=${SWIFTNODES_API_KEY}",
+    "https://moltnode.ag/sei"
   ],
   "faucets": [],
   "nativeCurrency": {

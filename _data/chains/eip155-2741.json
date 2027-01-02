@@ -1,7 +1,10 @@
 {
   "name": "Abstract",
   "chain": "Abstract",
-  "rpc": ["https://api.mainnet.abs.xyz"],
+  "rpc": [
+    "https://api.mainnet.abs.xyz",
+    "https://moltnode.ag/abstract"
+  ],
   "faucets": [],
   "nativeCurrency": {
     "name": "Ether",
