@@ -1,7 +1,7 @@
 {
   "name": "LOG Chain",
   "chain": "LOG",
-  "rpc": ["https://rpc.uselog.xyz"],
+  "rpc": ["https://rpc.uselog.xyz", "wss://ws.uselog.xyz"],
   "faucets": [],
   "nativeCurrency": {
     "name": "LOG",
@@ -15,6 +15,12 @@
   "networkId": 76401,
   "icon": "logchain",
   "explorers": [
+    {
+      "name": "LOG Scan (Blockscout)",
+      "url": "https://scan.uselog.xyz",
+      "icon": "blockscout",
+      "standard": "EIP3091"
+    },
     {
       "name": "LOG Chain Explorer",
       "url": "https://explorer.uselog.xyz",
