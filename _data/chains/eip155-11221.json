@@ -1,7 +1,8 @@
 {
   "name": "Shine Chain",
+  "status": "deprecated",
   "chain": "SC20",
-  "rpc": ["https://rpc.shinescan.io"],
+  "rpc": [],
   "faucets": [],
   "nativeCurrency": {
     "name": "Shine",
@@ -12,13 +13,5 @@
   "shortName": "SC20",
   "chainId": 11221,
   "networkId": 11221,
-  "icon": "shine",
-  "explorers": [
-    {
-      "name": "shinescan",
-      "url": "https://shinescan.io",
-      "icon": "shine",
-      "standard": "none"
-    }
-  ]
+  "icon": "shine"
 }
