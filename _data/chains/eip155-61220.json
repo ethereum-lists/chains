@@ -1,0 +1,16 @@
+{
+  "name": "Fab Chain",
+  "chain": "fabChain",
+  "rpc": ["https://rpc.fab.quest"],
+  "faucets": [],
+  "nativeCurrency": {
+    "name": "Fab Coin",
+    "symbol": "FAB",
+    "decimals": 18
+  },
+  "infoURL": "https://www.fab.quest",
+  "shortName": "fabChain",
+  "chainId": 61220,
+  "networkId": 61220,
+  "icon": "fabchain"
+}
