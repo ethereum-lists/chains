@@ -1,0 +1,23 @@
+{
+  "name": "WindPay Chain",
+  "chain": "WIND",
+  "rpc": ["https://rpc.windpay.org/rpc"],
+  "faucets": [],
+  "nativeCurrency": {
+    "name": "Wind",
+    "symbol": "WIND",
+    "decimals": 18
+  },
+  "features": [{ "name": "EIP155" }, { "name": "EIP1559" }],
+  "infoURL": "https://windpay.org",
+  "shortName": "wind",
+  "chainId": 5552020,
+  "networkId": 5552020,
+  "explorers": [
+    {
+      "name": "WindPay Explorer",
+      "url": "https://explorer.windpay.org",
+      "standard": "EIP3091"
+    }
+  ]
+}
