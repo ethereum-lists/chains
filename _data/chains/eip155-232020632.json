@@ -1,0 +1,22 @@
+{
+  "name": "LOBO Network Testnet",
+  "chain": "LOBO",
+  "rpc": ["https://rpc-testnet.lobo.network"],
+  "faucets": [],
+  "nativeCurrency": {
+    "name": "LOBO",
+    "symbol": "LOBO",
+    "decimals": 18
+  },
+  "infoURL": "https://explorer-testnet.lobo.network",
+  "shortName": "lobotest",
+  "chainId": 232020632,
+  "networkId": 232020632,
+  "explorers": [
+    {
+      "name": "LOBO Explorer",
+      "url": "https://explorer-testnet.lobo.network",
+      "standard": "none"
+    }
+  ]
+}
